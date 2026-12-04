@@ -1,6 +1,5 @@
 __pycache__/
 *.pyc
-.claude/settings.local.json
 .pytest_cache/
 # experiment models (the shipped model is models/decider.pkl); rebuild with run.py --title-tier
 models/decider_*.pkl
