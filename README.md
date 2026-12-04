@@ -166,5 +166,4 @@ it ask Gemini about new titles, add `GEMINI_API_KEY = "..."` under the app's **S
 | `tests/` | Title traps, no-peeking, determinism, the Gemini plumbing (no network) and app smoke tests |
 | `reports/` | `metrics.json` (product), `metrics_rules.json`, `EVAL.md`, real-data results, `jev_vs_gemini.md` |
 
-Built with Claude Code as the main engineer: it wrote the generator, engine, evaluation and app, and every change
-was judged on held-out metrics. The version-by-version log is section 7 of the approach document.
+
