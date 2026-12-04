@@ -1,0 +1,521 @@
+company_id,industry,true_headcount,observed_active
+C0000,Professional Services,337,281
+C0001,Logistics,163,132
+C0002,Retail,180,143
+C0003,Software,148,127
+C0004,Retail,324,292
+C0005,Education,177,158
+C0006,Banking,247,205
+C0007,Manufacturing,198,159
+C0008,Manufacturing,201,167
+C0009,Logistics,168,147
+C0010,Professional Services,340,274
+C0011,Professional Services,200,172
+C0012,Logistics,278,225
+C0013,Fintech,224,192
+C0014,Fintech,196,165
+C0015,Banking,176,154
+C0016,Professional Services,162,131
+C0017,Manufacturing,179,136
+C0018,Professional Services,167,147
+C0019,Logistics,144,132
+C0020,Mining,221,160
+C0021,Healthcare,474,404
+C0022,Retail,179,126
+C0023,Software,262,234
+C0024,Logistics,191,177
+C0025,Healthcare,143,121
+C0026,Logistics,272,219
+C0027,Education,154,130
+C0028,Fintech,188,166
+C0029,Fintech,216,173
+C0030,Healthcare,234,198
+C0031,Education,195,157
+C0032,Fintech,204,156
+C0033,Professional Services,369,308
+C0034,Retail,250,197
+C0035,Professional Services,290,256
+C0036,Logistics,399,352
+C0037,Mining,167,135
+C0038,Retail,241,188
+C0039,Fintech,165,137
+C0040,Healthcare,305,276
+C0041,Healthcare,760,607
+C0042,Software,231,180
+C0043,Manufacturing,258,215
+C0044,Retail,176,156
+C0045,Healthcare,304,252
+C0046,Software,150,115
+C0047,Education,340,266
+C0048,Software,327,285
+C0049,Manufacturing,190,153
+C0050,Education,204,186
+C0051,Education,249,213
+C0052,Software,283,210
+C0053,Professional Services,193,176
+C0054,Logistics,167,127
+C0055,Logistics,156,119
+C0056,Mining,193,171
+C0057,Professional Services,169,146
+C0058,Mining,158,143
+C0059,Mining,180,156
+C0060,Banking,156,145
+C0061,Healthcare,187,133
+C0062,Fintech,239,193
+C0063,Logistics,198,181
+C0064,Software,339,291
+C0065,Software,177,163
+C0066,Professional Services,231,205
+C0067,Retail,180,150
+C0068,Manufacturing,201,166
+C0069,Logistics,190,145
+C0070,Professional Services,241,186
+C0071,Manufacturing,184,142
+C0072,Mining,259,235
+C0073,Software,161,140
+C0074,Software,213,176
+C0075,Mining,196,176
+C0076,Retail,373,311
+C0077,Healthcare,167,135
+C0078,Software,225,182
+C0079,Manufacturing,141,109
+C0080,Mining,161,150
+C0081,Fintech,425,385
+C0082,Fintech,219,174
+C0083,Education,192,174
+C0084,Education,186,154
+C0085,Mining,194,174
+C0086,Software,230,190
+C0087,Retail,234,204
+C0088,Manufacturing,189,157
+C0089,Mining,392,322
+C0090,Software,467,399
+C0091,Education,340,285
+C0092,Professional Services,251,193
+C0093,Mining,222,162
+C0094,Manufacturing,173,147
+C0095,Software,325,251
+C0096,Retail,340,279
+C0097,Manufacturing,380,299
+C0098,Manufacturing,487,431
+C0099,Fintech,198,180
+C0100,Healthcare,307,235
+C0101,Mining,161,118
+C0102,Fintech,218,179
+C0103,Logistics,190,175
+C0104,Professional Services,278,224
+C0105,Logistics,216,167
+C0106,Fintech,171,157
+C0107,Mining,186,154
+C0108,Mining,269,208
+C0109,Software,408,342
+C0110,Professional Services,275,211
+C0111,Retail,155,141
+C0112,Software,178,156
+C0113,Professional Services,291,230
+C0114,Logistics,183,165
+C0115,Mining,221,204
+C0116,Software,220,169
+C0117,Manufacturing,202,185
+C0118,Manufacturing,161,122
+C0119,Software,291,235
+C0120,Software,1225,968
+C0121,Retail,185,159
+C0122,Logistics,428,392
+C0123,Professional Services,230,179
+C0124,Fintech,203,167
+C0125,Logistics,205,174
+C0126,Banking,156,123
+C0127,Healthcare,162,136
+C0128,Education,257,200
+C0129,Professional Services,266,206
+C0130,Healthcare,385,336
+C0131,Retail,998,909
+C0132,Software,328,283
+C0133,Logistics,195,146
+C0134,Logistics,295,235
+C0135,Retail,204,178
+C0136,Manufacturing,161,136
+C0137,Healthcare,177,154
+C0138,Software,150,124
+C0139,Software,170,133
+C0140,Fintech,209,183
+C0141,Retail,291,233
+C0142,Mining,192,157
+C0143,Manufacturing,222,182
+C0144,Logistics,258,222
+C0145,Healthcare,419,343
+C0146,Retail,409,374
+C0147,Mining,163,153
+C0148,Software,244,210
+C0149,Manufacturing,148,117
+C0150,Manufacturing,148,125
+C0151,Professional Services,155,140
+C0152,Logistics,187,165
+C0153,Software,380,307
+C0154,Healthcare,229,177
+C0155,Banking,156,131
+C0156,Education,207,166
+C0157,Logistics,201,164
+C0158,Software,314,262
+C0159,Software,201,181
+C0160,Professional Services,210,180
+C0161,Education,165,154
+C0162,Banking,334,241
+C0163,Professional Services,563,482
+C0164,Fintech,180,142
+C0165,Logistics,186,147
+C0166,Manufacturing,158,139
+C0167,Professional Services,173,140
+C0168,Retail,525,482
+C0169,Retail,284,225
+C0170,Fintech,191,153
+C0171,Retail,212,184
+C0172,Software,179,148
+C0173,Education,192,176
+C0174,Software,191,152
+C0175,Banking,328,275
+C0176,Fintech,213,170
+C0177,Logistics,222,192
+C0178,Banking,401,342
+C0179,Mining,223,198
+C0180,Software,181,144
+C0181,Manufacturing,195,161
+C0182,Professional Services,159,112
+C0183,Retail,209,190
+C0184,Manufacturing,198,160
+C0185,Professional Services,193,173
+C0186,Manufacturing,206,182
+C0187,Fintech,363,318
+C0188,Mining,180,154
+C0189,Retail,1107,927
+C0190,Manufacturing,225,205
+C0191,Manufacturing,146,114
+C0192,Manufacturing,155,139
+C0193,Education,168,130
+C0194,Software,263,204
+C0195,Logistics,666,602
+C0196,Banking,217,180
+C0197,Fintech,174,159
+C0198,Healthcare,168,145
+C0199,Healthcare,200,185
+C0200,Retail,257,229
+C0201,Healthcare,320,281
+C0202,Retail,266,189
+C0203,Mining,301,246
+C0204,Professional Services,243,224
+C0205,Fintech,184,161
+C0206,Logistics,232,181
+C0207,Healthcare,174,158
+C0208,Retail,209,199
+C0209,Mining,180,135
+C0210,Fintech,223,170
+C0211,Mining,179,151
+C0212,Education,179,135
+C0213,Mining,182,145
+C0214,Education,211,160
+C0215,Professional Services,295,245
+C0216,Healthcare,290,264
+C0217,Education,176,143
+C0218,Manufacturing,502,453
+C0219,Mining,158,145
+C0220,Banking,180,160
+C0221,Logistics,158,139
+C0222,Software,169,140
+C0223,Healthcare,262,227
+C0224,Software,196,164
+C0225,Healthcare,246,207
+C0226,Software,276,219
+C0227,Healthcare,283,214
+C0228,Retail,191,145
+C0229,Professional Services,203,171
+C0230,Fintech,190,165
+C0231,Fintech,354,286
+C0232,Retail,165,126
+C0233,Healthcare,270,237
+C0234,Software,308,279
+C0235,Mining,313,259
+C0236,Professional Services,149,133
+C0237,Education,187,156
+C0238,Manufacturing,166,147
+C0239,Software,265,232
+C0240,Mining,250,221
+C0241,Banking,262,201
+C0242,Manufacturing,189,159
+C0243,Professional Services,180,140
+C0244,Retail,162,125
+C0245,Software,212,181
+C0246,Fintech,203,174
+C0247,Banking,231,191
+C0248,Professional Services,139,108
+C0249,Education,162,141
+C0250,Logistics,217,163
+C0251,Education,231,207
+C0252,Mining,334,289
+C0253,Fintech,210,174
+C0254,Banking,198,156
+C0255,Banking,209,182
+C0256,Professional Services,180,166
+C0257,Fintech,206,185
+C0258,Fintech,201,154
+C0259,Education,315,298
+C0260,Professional Services,209,186
+C0261,Retail,148,128
+C0262,Healthcare,200,149
+C0263,Manufacturing,145,127
+C0264,Logistics,238,211
+C0265,Logistics,156,138
+C0266,Retail,268,224
+C0267,Healthcare,162,146
+C0268,Mining,262,197
+C0269,Logistics,371,340
+C0270,Fintech,175,149
+C0271,Professional Services,160,135
+C0272,Software,167,130
+C0273,Mining,156,129
+C0274,Healthcare,169,138
+C0275,Professional Services,194,160
+C0276,Education,278,243
+C0277,Mining,482,420
+C0278,Healthcare,158,147
+C0279,Software,261,212
+C0280,Fintech,154,135
+C0281,Healthcare,241,200
+C0282,Mining,138,112
+C0283,Healthcare,155,120
+C0284,Software,153,132
+C0285,Fintech,225,187
+C0286,Logistics,226,205
+C0287,Software,238,216
+C0288,Software,290,257
+C0289,Logistics,302,266
+C0290,Retail,322,291
+C0291,Logistics,164,123
+C0292,Software,192,154
+C0293,Fintech,220,191
+C0294,Software,166,124
+C0295,Professional Services,266,236
+C0296,Professional Services,224,194
+C0297,Software,164,142
+C0298,Fintech,212,173
+C0299,Banking,441,357
+C0300,Mining,210,186
+C0301,Retail,209,172
+C0302,Retail,162,147
+C0303,Manufacturing,142,130
+C0304,Retail,163,147
+C0305,Education,429,380
+C0306,Logistics,170,145
+C0307,Education,254,196
+C0308,Banking,211,195
+C0309,Software,274,216
+C0310,Healthcare,880,666
+C0311,Software,151,124
+C0312,Software,247,214
+C0313,Logistics,262,229
+C0314,Banking,236,214
+C0315,Fintech,283,253
+C0316,Fintech,614,548
+C0317,Software,141,109
+C0318,Education,292,236
+C0319,Software,199,165
+C0320,Software,219,178
+C0321,Software,192,175
+C0322,Education,250,223
+C0323,Banking,200,157
+C0324,Education,405,348
+C0325,Retail,217,186
+C0326,Mining,183,146
+C0327,Mining,154,140
+C0328,Professional Services,234,190
+C0329,Manufacturing,213,180
+C0330,Manufacturing,445,382
+C0331,Mining,206,160
+C0332,Healthcare,245,196
+C0333,Retail,177,169
+C0334,Retail,226,198
+C0335,Education,186,170
+C0336,Manufacturing,261,192
+C0337,Software,192,159
+C0338,Healthcare,199,169
+C0339,Software,195,177
+C0340,Logistics,179,153
+C0341,Retail,172,151
+C0342,Software,189,158
+C0343,Banking,145,110
+C0344,Logistics,245,220
+C0345,Banking,227,190
+C0346,Manufacturing,279,249
+C0347,Education,207,159
+C0348,Mining,160,118
+C0349,Healthcare,203,167
+C0350,Mining,194,175
+C0351,Software,285,227
+C0352,Banking,189,149
+C0353,Manufacturing,224,185
+C0354,Retail,185,156
+C0355,Retail,189,156
+C0356,Logistics,211,190
+C0357,Software,259,210
+C0358,Software,229,189
+C0359,Healthcare,414,343
+C0360,Software,147,114
+C0361,Healthcare,429,368
+C0362,Mining,161,149
+C0363,Software,175,163
+C0364,Software,175,153
+C0365,Professional Services,319,253
+C0366,Manufacturing,213,171
+C0367,Professional Services,163,137
+C0368,Software,218,191
+C0369,Professional Services,437,389
+C0370,Mining,240,211
+C0371,Retail,216,167
+C0372,Retail,181,154
+C0373,Healthcare,182,167
+C0374,Education,202,153
+C0375,Healthcare,214,184
+C0376,Healthcare,307,232
+C0377,Retail,193,180
+C0378,Logistics,219,171
+C0379,Professional Services,239,202
+C0380,Education,202,174
+C0381,Professional Services,177,158
+C0382,Fintech,177,146
+C0383,Manufacturing,450,381
+C0384,Software,275,221
+C0385,Software,253,180
+C0386,Healthcare,188,158
+C0387,Software,217,178
+C0388,Mining,157,119
+C0389,Software,302,262
+C0390,Mining,147,111
+C0391,Logistics,205,156
+C0392,Mining,238,185
+C0393,Software,162,134
+C0394,Healthcare,154,127
+C0395,Education,249,202
+C0396,Software,679,600
+C0397,Professional Services,254,219
+C0398,Software,145,113
+C0399,Software,297,265
+C0400,Education,221,175
+C0401,Logistics,174,150
+C0402,Fintech,159,140
+C0403,Logistics,269,183
+C0404,Education,457,390
+C0405,Mining,220,171
+C0406,Healthcare,231,190
+C0407,Software,273,230
+C0408,Software,188,168
+C0409,Manufacturing,210,154
+C0410,Fintech,189,174
+C0411,Software,199,182
+C0412,Banking,216,201
+C0413,Fintech,169,147
+C0414,Software,183,150
+C0415,Fintech,301,223
+C0416,Manufacturing,245,201
+C0417,Software,323,263
+C0418,Education,188,164
+C0419,Manufacturing,222,184
+C0420,Retail,183,157
+C0421,Professional Services,163,143
+C0422,Fintech,232,207
+C0423,Manufacturing,407,325
+C0424,Fintech,321,284
+C0425,Professional Services,312,276
+C0426,Healthcare,238,187
+C0427,Software,158,128
+C0428,Retail,366,294
+C0429,Software,145,128
+C0430,Logistics,228,191
+C0431,Healthcare,159,128
+C0432,Fintech,181,164
+C0433,Software,179,156
+C0434,Mining,233,196
+C0435,Manufacturing,162,133
+C0436,Healthcare,185,175
+C0437,Banking,211,160
+C0438,Professional Services,175,136
+C0439,Manufacturing,410,336
+C0440,Manufacturing,276,255
+C0441,Software,237,214
+C0442,Education,499,428
+C0443,Banking,303,246
+C0444,Logistics,504,400
+C0445,Software,177,135
+C0446,Healthcare,169,140
+C0447,Logistics,535,450
+C0448,Software,184,162
+C0449,Software,154,134
+C0450,Software,152,124
+C0451,Fintech,186,173
+C0452,Manufacturing,160,134
+C0453,Manufacturing,322,266
+C0454,Retail,175,136
+C0455,Retail,297,268
+C0456,Logistics,326,275
+C0457,Healthcare,155,125
+C0458,Manufacturing,158,118
+C0459,Mining,642,578
+C0460,Retail,279,250
+C0461,Fintech,204,183
+C0462,Fintech,161,145
+C0463,Mining,142,121
+C0464,Logistics,158,148
+C0465,Banking,149,126
+C0466,Mining,456,426
+C0467,Fintech,195,176
+C0468,Education,227,212
+C0469,Professional Services,183,149
+C0470,Mining,237,195
+C0471,Mining,144,112
+C0472,Logistics,203,168
+C0473,Logistics,253,203
+C0474,Software,162,146
+C0475,Professional Services,220,194
+C0476,Retail,184,142
+C0477,Healthcare,171,149
+C0478,Software,738,679
+C0479,Banking,160,136
+C0480,Healthcare,273,207
+C0481,Manufacturing,637,536
+C0482,Fintech,388,347
+C0483,Software,197,161
+C0484,Logistics,191,183
+C0485,Healthcare,161,133
+C0486,Mining,412,372
+C0487,Professional Services,180,136
+C0488,Software,200,171
+C0489,Software,225,180
+C0490,Software,160,135
+C0491,Manufacturing,265,244
+C0492,Professional Services,156,143
+C0493,Retail,155,119
+C0494,Software,150,113
+C0495,Healthcare,261,234
+C0496,Education,149,131
+C0497,Banking,266,246
+C0498,Software,1087,922
+C0499,Manufacturing,327,268
+C0500,Healthcare,759,652
+C0501,Logistics,184,155
+C0502,Software,223,192
+C0503,Fintech,167,152
+C0504,Software,156,132
+C0505,Mining,560,468
+C0506,Retail,252,218
+C0507,Banking,254,204
+C0508,Software,168,146
+C0509,Healthcare,415,351
+C0510,Professional Services,180,140
+C0511,Software,174,142
+C0512,Retail,202,176
+C0513,Retail,202,189
+C0514,Professional Services,171,134
+C0515,Manufacturing,139,113
+C0516,Healthcare,158,147
+C0517,Software,156,115
+C0518,Healthcare,405,328
+C0519,Retail,153,115

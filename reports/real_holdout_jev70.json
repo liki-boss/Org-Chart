@@ -1,0 +1,330 @@
+{
+ "adapted": false,
+ "llm": true,
+ "model": "decider_jev70.pkl",
+ "sources": {
+  "uk_organogram": {
+   "source": "uk_organogram",
+   "organisations": 4,
+   "records": 1459,
+   "unknown_level_share": 0.1626,
+   "summary": {
+    "records": 1459,
+    "with_true_manager": 1455,
+    "edges": 220,
+    "direct_edges": 40,
+    "indirect_edges": 180,
+    "direct_precision": 0.1,
+    "direct_lineage_precision": 0.15,
+    "indirect_precision": 0.1667,
+    "edge_precision": 0.1636,
+    "wrong_edges": 184,
+    "wrong_per_100_people": 12.6114,
+    "exact_coverage": 0.0027,
+    "lineage_coverage": 0.0247,
+    "abstained_with_true_manager": 1235,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "ci95": {
+    "edge_precision": [
+     0.0357,
+     0.25
+    ],
+    "wrong_per_100_people": [
+     1.5152,
+     19.947
+    ],
+    "lineage_coverage": [
+     0.0028,
+     0.0631
+    ],
+    "companies": 4
+   },
+   "curve": [
+    {
+     "threshold": 0.5,
+     "edge_precision": 0.209,
+     "lineage_coverage": 0.0481,
+     "wrong_per_100_people": 18.1631
+    },
+    {
+     "threshold": 0.6,
+     "edge_precision": 0.216,
+     "lineage_coverage": 0.0426,
+     "wrong_per_100_people": 15.4215
+    },
+    {
+     "threshold": 0.7,
+     "edge_precision": 0.2047,
+     "lineage_coverage": 0.0357,
+     "wrong_per_100_people": 13.8451
+    },
+    {
+     "threshold": 0.8,
+     "edge_precision": 0.1636,
+     "lineage_coverage": 0.0241,
+     "wrong_per_100_people": 12.2687
+    },
+    {
+     "threshold": 0.9,
+     "edge_precision": 0.2349,
+     "lineage_coverage": 0.0241,
+     "wrong_per_100_people": 7.8136
+    },
+    {
+     "threshold": 0.78,
+     "edge_precision": 0.1636,
+     "lineage_coverage": 0.0247,
+     "wrong_per_100_people": 12.6114
+    }
+   ],
+   "per_organisation": {
+    "Cabinet Office": {
+     "records": 423,
+     "with_true_manager": 422,
+     "edges": 130,
+     "direct_edges": 32,
+     "indirect_edges": 98,
+     "direct_precision": 0.0625,
+     "direct_lineage_precision": 0.125,
+     "indirect_precision": 0.2755,
+     "edge_precision": 0.2385,
+     "wrong_edges": 99,
+     "wrong_per_100_people": 23.4043,
+     "exact_coverage": 0.0047,
+     "lineage_coverage": 0.0735,
+     "abstained_with_true_manager": 292,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "Department for Education": {
+     "records": 240,
+     "with_true_manager": 239,
+     "edges": 6,
+     "direct_edges": 6,
+     "indirect_edges": 0,
+     "direct_precision": 0.3333,
+     "direct_lineage_precision": 0.3333,
+     "indirect_precision": null,
+     "edge_precision": 0.3333,
+     "wrong_edges": 4,
+     "wrong_per_100_people": 1.6667,
+     "exact_coverage": 0.0084,
+     "lineage_coverage": 0.0084,
+     "abstained_with_true_manager": 233,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "HM Treasury": {
+     "records": 156,
+     "with_true_manager": 155,
+     "edges": 2,
+     "direct_edges": 2,
+     "indirect_edges": 0,
+     "direct_precision": 0.0,
+     "direct_lineage_precision": 0.0,
+     "indirect_precision": null,
+     "edge_precision": 0.0,
+     "wrong_edges": 2,
+     "wrong_per_100_people": 1.2821,
+     "exact_coverage": 0.0,
+     "lineage_coverage": 0.0,
+     "abstained_with_true_manager": 153,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "HM Revenue and Customs": {
+     "records": 640,
+     "with_true_manager": 639,
+     "edges": 82,
+     "direct_edges": 0,
+     "indirect_edges": 82,
+     "direct_precision": null,
+     "direct_lineage_precision": null,
+     "indirect_precision": 0.0366,
+     "edge_precision": 0.0366,
+     "wrong_edges": 79,
+     "wrong_per_100_people": 12.3438,
+     "exact_coverage": 0.0,
+     "lineage_coverage": 0.0047,
+     "abstained_with_true_manager": 557,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    }
+   },
+   "wrong_examples": [
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    }
+   ]
+  },
+  "adventureworks": {
+   "source": "adventureworks",
+   "organisations": 1,
+   "records": 290,
+   "unknown_level_share": 0.0571,
+   "summary": {
+    "records": 290,
+    "with_true_manager": 289,
+    "edges": 227,
+    "direct_edges": 203,
+    "indirect_edges": 24,
+    "direct_precision": 0.0837,
+    "direct_lineage_precision": 0.9951,
+    "indirect_precision": 0.8333,
+    "edge_precision": 0.978,
+    "wrong_edges": 5,
+    "wrong_per_100_people": 1.7241,
+    "exact_coverage": 0.0588,
+    "lineage_coverage": 0.7682,
+    "abstained_with_true_manager": 62,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "ci95": null,
+   "curve": [
+    {
+     "threshold": 0.5,
+     "edge_precision": 0.8821,
+     "lineage_coverage": 0.8028,
+     "wrong_per_100_people": 10.6897
+    },
+    {
+     "threshold": 0.6,
+     "edge_precision": 0.9134,
+     "lineage_coverage": 0.8028,
+     "wrong_per_100_people": 7.5862
+    },
+    {
+     "threshold": 0.7,
+     "edge_precision": 0.9277,
+     "lineage_coverage": 0.7993,
+     "wrong_per_100_people": 6.2069
+    },
+    {
+     "threshold": 0.8,
+     "edge_precision": 0.9956,
+     "lineage_coverage": 0.782,
+     "wrong_per_100_people": 0.3448
+    },
+    {
+     "threshold": 0.9,
+     "edge_precision": 0.9955,
+     "lineage_coverage": 0.7682,
+     "wrong_per_100_people": 0.3448
+    },
+    {
+     "threshold": 0.78,
+     "edge_precision": 0.978,
+     "lineage_coverage": 0.7682,
+     "wrong_per_100_people": 1.7241
+    }
+   ],
+   "per_organisation": {
+    "Adventure Works Cycles": {
+     "records": 290,
+     "with_true_manager": 289,
+     "edges": 227,
+     "direct_edges": 203,
+     "indirect_edges": 24,
+     "direct_precision": 0.0837,
+     "direct_lineage_precision": 0.9951,
+     "indirect_precision": 0.8333,
+     "edge_precision": 0.978,
+     "wrong_edges": 5,
+     "wrong_per_100_people": 1.7241,
+     "exact_coverage": 0.0588,
+     "lineage_coverage": 0.7682,
+     "abstained_with_true_manager": 62,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    }
+   },
+   "wrong_examples": [
+    {
+     "person": "Document Control Manager",
+     "kind": "direct",
+     "chosen": "Vice President of Engineering"
+    },
+    {
+     "person": "Sales Representative",
+     "kind": "indirect",
+     "chosen": "North American Sales Manager"
+    },
+    {
+     "person": "Sales Representative",
+     "kind": "indirect",
+     "chosen": "North American Sales Manager"
+    },
+    {
+     "person": "Sales Representative",
+     "kind": "indirect",
+     "chosen": "North American Sales Manager"
+    },
+    {
+     "person": "Sales Representative",
+     "kind": "indirect",
+     "chosen": "North American Sales Manager"
+    }
+   ]
+  }
+ }
+}

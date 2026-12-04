@@ -1,0 +1,990 @@
+{
+ "tune_orgs": [
+  "Cabinet Office",
+  "Department for Education",
+  "HM Treasury",
+  "HM Revenue and Customs"
+ ],
+ "test_orgs": [
+  "Department for Digital, Culture, Media and Sport",
+  "Department for Environment Food & Rural Affairs",
+  "Department for Energy Security and Net Zero",
+  "Department for Transport",
+  "Department for Work & Pensions",
+  "Foreign, Commonweath & Development Office",
+  "Home Office",
+  "Ministry of Justice"
+ ],
+ "frozen": {
+  "source": "uk_test_frozen",
+  "organisations": 8,
+  "records": 2048,
+  "unknown_level_share": 0.1292,
+  "summary": {
+   "records": 2048,
+   "with_true_manager": 2040,
+   "edges": 188,
+   "direct_edges": 169,
+   "indirect_edges": 19,
+   "direct_precision": 0.0355,
+   "direct_lineage_precision": 0.0592,
+   "indirect_precision": 0.0526,
+   "edge_precision": 0.0585,
+   "wrong_edges": 177,
+   "wrong_per_100_people": 8.6426,
+   "exact_coverage": 0.0029,
+   "lineage_coverage": 0.0054,
+   "abstained_with_true_manager": 1852,
+   "nontree_records": 0,
+   "nontree_correctly_excluded": 0
+  },
+  "ci95": {
+   "edge_precision": [
+    0.0,
+    0.3288
+   ],
+   "wrong_per_100_people": [
+    1.714,
+    16.8842
+   ],
+   "lineage_coverage": [
+    0.0,
+    0.0148
+   ],
+   "companies": 8
+  },
+  "curve": [
+   {
+    "threshold": 0.5,
+    "edge_precision": 0.0566,
+    "lineage_coverage": 0.0103,
+    "wrong_per_100_people": 17.0898
+   },
+   {
+    "threshold": 0.6,
+    "edge_precision": 0.0579,
+    "lineage_coverage": 0.0103,
+    "wrong_per_100_people": 16.6992
+   },
+   {
+    "threshold": 0.7,
+    "edge_precision": 0.0427,
+    "lineage_coverage": 0.0069,
+    "wrong_per_100_people": 15.332
+   },
+   {
+    "threshold": 0.8,
+    "edge_precision": 0.0591,
+    "lineage_coverage": 0.0054,
+    "wrong_per_100_people": 8.5449
+   },
+   {
+    "threshold": 0.9,
+    "edge_precision": 0.0667,
+    "lineage_coverage": 0.0054,
+    "wrong_per_100_people": 7.5195
+   },
+   {
+    "threshold": 0.79,
+    "edge_precision": 0.0585,
+    "lineage_coverage": 0.0054,
+    "wrong_per_100_people": 8.6426
+   }
+  ],
+  "per_organisation": {
+   "Department for Digital, Culture, Media and Sport": {
+    "records": 79,
+    "with_true_manager": 78,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 78,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Environment Food & Rural Affairs": {
+    "records": 236,
+    "with_true_manager": 235,
+    "edges": 46,
+    "direct_edges": 39,
+    "indirect_edges": 7,
+    "direct_precision": 0.0,
+    "direct_lineage_precision": 0.0,
+    "indirect_precision": 0.0,
+    "edge_precision": 0.0,
+    "wrong_edges": 46,
+    "wrong_per_100_people": 19.4915,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 189,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Energy Security and Net Zero": {
+    "records": 223,
+    "with_true_manager": 222,
+    "edges": 9,
+    "direct_edges": 8,
+    "indirect_edges": 1,
+    "direct_precision": 0.375,
+    "direct_lineage_precision": 0.875,
+    "indirect_precision": 1.0,
+    "edge_precision": 0.8889,
+    "wrong_edges": 1,
+    "wrong_per_100_people": 0.4484,
+    "exact_coverage": 0.0135,
+    "lineage_coverage": 0.036,
+    "abstained_with_true_manager": 213,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Transport": {
+    "records": 231,
+    "with_true_manager": 230,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 230,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Work & Pensions": {
+    "records": 339,
+    "with_true_manager": 338,
+    "edges": 97,
+    "direct_edges": 87,
+    "indirect_edges": 10,
+    "direct_precision": 0.0345,
+    "direct_lineage_precision": 0.0345,
+    "indirect_precision": 0.0,
+    "edge_precision": 0.0309,
+    "wrong_edges": 94,
+    "wrong_per_100_people": 27.7286,
+    "exact_coverage": 0.0089,
+    "lineage_coverage": 0.0089,
+    "abstained_with_true_manager": 241,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Foreign, Commonweath & Development Office": {
+    "records": 149,
+    "with_true_manager": 148,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 148,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Home Office": {
+    "records": 453,
+    "with_true_manager": 452,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 452,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Ministry of Justice": {
+    "records": 338,
+    "with_true_manager": 337,
+    "edges": 36,
+    "direct_edges": 35,
+    "indirect_edges": 1,
+    "direct_precision": 0.0,
+    "direct_lineage_precision": 0.0,
+    "indirect_precision": 0.0,
+    "edge_precision": 0.0,
+    "wrong_edges": 36,
+    "wrong_per_100_people": 10.6509,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 301,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   }
+  },
+  "wrong_examples": [
+   {
+    "person": "DEF COMMERCIAL DIRECTORATE",
+    "kind": "direct",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF ENABLING PROGRAMMES",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF GCS STRATEGY, PARTNERSHIPS AND OPERATIONS DIRECTORATE",
+    "kind": "direct",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF Strat Business Relationship Man",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "EQ Portfolio Office",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF IBC DIRECTORATE SUPPORT",
+    "kind": "indirect",
+    "chosen": "DEF MARINE DIRECTOR AND SUPPORT"
+   },
+   {
+    "person": "DEF ENABLING PROGRAMMES",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF EUDP PROGRAMME MANAGEMENT AND PMO",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF EUDP PROGRAMME MANAGEMENT AND PMO",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF CENTRAL ANALYTICAL RESPONSE IMPROVEMENT AND SUPPORT",
+    "kind": "direct",
+    "chosen": "DEF OFFICE OF THE CHIEF DATA OFFICER"
+   }
+  ]
+ },
+ "recalibrated_95": {
+  "source": "recalibrated_95",
+  "organisations": 8,
+  "records": 2048,
+  "unknown_level_share": 0.1292,
+  "summary": {
+   "records": 2048,
+   "with_true_manager": 2040,
+   "edges": 0,
+   "direct_edges": 0,
+   "indirect_edges": 0,
+   "direct_precision": null,
+   "direct_lineage_precision": null,
+   "indirect_precision": null,
+   "edge_precision": null,
+   "wrong_edges": 0,
+   "wrong_per_100_people": 0.0,
+   "exact_coverage": 0.0,
+   "lineage_coverage": 0.0,
+   "abstained_with_true_manager": 2040,
+   "nontree_records": 0,
+   "nontree_correctly_excluded": 0
+  },
+  "ci95": {
+   "edge_precision": [
+    0.0,
+    0.0
+   ],
+   "wrong_per_100_people": [
+    0.0,
+    0.0
+   ],
+   "lineage_coverage": [
+    0.0,
+    0.0
+   ],
+   "companies": 8
+  },
+  "curve": [
+   {
+    "threshold": 0.5,
+    "edge_precision": 0.0625,
+    "lineage_coverage": 0.0005,
+    "wrong_per_100_people": 0.7324
+   },
+   {
+    "threshold": 0.6,
+    "edge_precision": 0.0909,
+    "lineage_coverage": 0.0005,
+    "wrong_per_100_people": 0.4883
+   },
+   {
+    "threshold": 0.7,
+    "edge_precision": 0.0,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.3418
+   },
+   {
+    "threshold": 0.8,
+    "edge_precision": 0.0,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.1465
+   },
+   {
+    "threshold": 0.9,
+    "edge_precision": null,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.0
+   },
+   {
+    "threshold": 0.99,
+    "edge_precision": null,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.0
+   }
+  ],
+  "per_organisation": {
+   "Department for Digital, Culture, Media and Sport": {
+    "records": 79,
+    "with_true_manager": 78,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 78,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Environment Food & Rural Affairs": {
+    "records": 236,
+    "with_true_manager": 235,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 235,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Energy Security and Net Zero": {
+    "records": 223,
+    "with_true_manager": 222,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 222,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Transport": {
+    "records": 231,
+    "with_true_manager": 230,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 230,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Work & Pensions": {
+    "records": 339,
+    "with_true_manager": 338,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 338,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Foreign, Commonweath & Development Office": {
+    "records": 149,
+    "with_true_manager": 148,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 148,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Home Office": {
+    "records": 453,
+    "with_true_manager": 452,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 452,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Ministry of Justice": {
+    "records": 338,
+    "with_true_manager": 337,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 337,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   }
+  },
+  "wrong_examples": [],
+  "thresholds": {
+   "direct": 0.99,
+   "indirect": 0.99,
+   "target": 0.95
+  }
+ },
+ "recalibrated_90": {
+  "source": "recalibrated_90",
+  "organisations": 8,
+  "records": 2048,
+  "unknown_level_share": 0.1292,
+  "summary": {
+   "records": 2048,
+   "with_true_manager": 2040,
+   "edges": 0,
+   "direct_edges": 0,
+   "indirect_edges": 0,
+   "direct_precision": null,
+   "direct_lineage_precision": null,
+   "indirect_precision": null,
+   "edge_precision": null,
+   "wrong_edges": 0,
+   "wrong_per_100_people": 0.0,
+   "exact_coverage": 0.0,
+   "lineage_coverage": 0.0,
+   "abstained_with_true_manager": 2040,
+   "nontree_records": 0,
+   "nontree_correctly_excluded": 0
+  },
+  "ci95": {
+   "edge_precision": [
+    0.0,
+    0.0
+   ],
+   "wrong_per_100_people": [
+    0.0,
+    0.0
+   ],
+   "lineage_coverage": [
+    0.0,
+    0.0
+   ],
+   "companies": 8
+  },
+  "curve": [
+   {
+    "threshold": 0.5,
+    "edge_precision": 0.0625,
+    "lineage_coverage": 0.0005,
+    "wrong_per_100_people": 0.7324
+   },
+   {
+    "threshold": 0.6,
+    "edge_precision": 0.0909,
+    "lineage_coverage": 0.0005,
+    "wrong_per_100_people": 0.4883
+   },
+   {
+    "threshold": 0.7,
+    "edge_precision": 0.0,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.3418
+   },
+   {
+    "threshold": 0.8,
+    "edge_precision": 0.0,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.1465
+   },
+   {
+    "threshold": 0.9,
+    "edge_precision": null,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.0
+   },
+   {
+    "threshold": 0.99,
+    "edge_precision": null,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.0
+   }
+  ],
+  "per_organisation": {
+   "Department for Digital, Culture, Media and Sport": {
+    "records": 79,
+    "with_true_manager": 78,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 78,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Environment Food & Rural Affairs": {
+    "records": 236,
+    "with_true_manager": 235,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 235,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Energy Security and Net Zero": {
+    "records": 223,
+    "with_true_manager": 222,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 222,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Transport": {
+    "records": 231,
+    "with_true_manager": 230,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 230,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Work & Pensions": {
+    "records": 339,
+    "with_true_manager": 338,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 338,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Foreign, Commonweath & Development Office": {
+    "records": 149,
+    "with_true_manager": 148,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 148,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Home Office": {
+    "records": 453,
+    "with_true_manager": 452,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 452,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Ministry of Justice": {
+    "records": 338,
+    "with_true_manager": 337,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 337,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   }
+  },
+  "wrong_examples": [],
+  "thresholds": {
+   "direct": 0.99,
+   "indirect": 0.99,
+   "target": 0.9
+  }
+ },
+ "recalibrated_85": {
+  "source": "recalibrated_85",
+  "organisations": 8,
+  "records": 2048,
+  "unknown_level_share": 0.1292,
+  "summary": {
+   "records": 2048,
+   "with_true_manager": 2040,
+   "edges": 0,
+   "direct_edges": 0,
+   "indirect_edges": 0,
+   "direct_precision": null,
+   "direct_lineage_precision": null,
+   "indirect_precision": null,
+   "edge_precision": null,
+   "wrong_edges": 0,
+   "wrong_per_100_people": 0.0,
+   "exact_coverage": 0.0,
+   "lineage_coverage": 0.0,
+   "abstained_with_true_manager": 2040,
+   "nontree_records": 0,
+   "nontree_correctly_excluded": 0
+  },
+  "ci95": {
+   "edge_precision": [
+    0.0,
+    0.0
+   ],
+   "wrong_per_100_people": [
+    0.0,
+    0.0
+   ],
+   "lineage_coverage": [
+    0.0,
+    0.0
+   ],
+   "companies": 8
+  },
+  "curve": [
+   {
+    "threshold": 0.5,
+    "edge_precision": 0.0625,
+    "lineage_coverage": 0.0005,
+    "wrong_per_100_people": 0.7324
+   },
+   {
+    "threshold": 0.6,
+    "edge_precision": 0.0909,
+    "lineage_coverage": 0.0005,
+    "wrong_per_100_people": 0.4883
+   },
+   {
+    "threshold": 0.7,
+    "edge_precision": 0.0,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.3418
+   },
+   {
+    "threshold": 0.8,
+    "edge_precision": 0.0,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.1465
+   },
+   {
+    "threshold": 0.9,
+    "edge_precision": null,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.0
+   },
+   {
+    "threshold": 0.99,
+    "edge_precision": null,
+    "lineage_coverage": 0.0,
+    "wrong_per_100_people": 0.0
+   }
+  ],
+  "per_organisation": {
+   "Department for Digital, Culture, Media and Sport": {
+    "records": 79,
+    "with_true_manager": 78,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 78,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Environment Food & Rural Affairs": {
+    "records": 236,
+    "with_true_manager": 235,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 235,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Energy Security and Net Zero": {
+    "records": 223,
+    "with_true_manager": 222,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 222,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Transport": {
+    "records": 231,
+    "with_true_manager": 230,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 230,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Work & Pensions": {
+    "records": 339,
+    "with_true_manager": 338,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 338,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Foreign, Commonweath & Development Office": {
+    "records": 149,
+    "with_true_manager": 148,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 148,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Home Office": {
+    "records": 453,
+    "with_true_manager": 452,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 452,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Ministry of Justice": {
+    "records": 338,
+    "with_true_manager": 337,
+    "edges": 0,
+    "direct_edges": 0,
+    "indirect_edges": 0,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": null,
+    "edge_precision": null,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0,
+    "abstained_with_true_manager": 337,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   }
+  },
+  "wrong_examples": [],
+  "thresholds": {
+   "direct": 0.99,
+   "indirect": 0.99,
+   "target": 0.85
+  }
+ }
+}

@@ -1,0 +1,1173 @@
+{
+ "tune_orgs": [
+  "Cabinet Office",
+  "Department for Education",
+  "HM Treasury",
+  "HM Revenue and Customs"
+ ],
+ "test_orgs": [
+  "Department for Digital, Culture, Media and Sport",
+  "Department for Environment Food & Rural Affairs",
+  "Department for Energy Security and Net Zero",
+  "Department for Transport",
+  "Department for Work & Pensions",
+  "Foreign, Commonweath & Development Office",
+  "Home Office",
+  "Ministry of Justice"
+ ],
+ "frozen": {
+  "source": "uk_test_frozen",
+  "organisations": 8,
+  "records": 2048,
+  "unknown_level_share": 0.1158,
+  "summary": {
+   "records": 2048,
+   "with_true_manager": 2040,
+   "edges": 1032,
+   "direct_edges": 158,
+   "indirect_edges": 874,
+   "direct_precision": 0.3165,
+   "direct_lineage_precision": 0.462,
+   "indirect_precision": 0.8444,
+   "edge_precision": 0.7859,
+   "wrong_edges": 221,
+   "wrong_per_100_people": 10.791,
+   "exact_coverage": 0.0245,
+   "lineage_coverage": 0.3975,
+   "abstained_with_true_manager": 1009,
+   "nontree_records": 0,
+   "nontree_correctly_excluded": 0
+  },
+  "ci95": {
+   "edge_precision": [
+    0.5447,
+    0.9289
+   ],
+   "wrong_per_100_people": [
+    4.7802,
+    16.0924
+   ],
+   "lineage_coverage": [
+    0.1837,
+    0.653
+   ],
+   "companies": 8
+  },
+  "curve": [
+   {
+    "threshold": 0.5,
+    "edge_precision": 0.601,
+    "lineage_coverage": 0.426,
+    "wrong_per_100_people": 28.1738
+   },
+   {
+    "threshold": 0.6,
+    "edge_precision": 0.6692,
+    "lineage_coverage": 0.4392,
+    "wrong_per_100_people": 21.6309
+   },
+   {
+    "threshold": 0.7,
+    "edge_precision": 0.7277,
+    "lineage_coverage": 0.4113,
+    "wrong_per_100_people": 15.332
+   },
+   {
+    "threshold": 0.8,
+    "edge_precision": 0.7829,
+    "lineage_coverage": 0.3941,
+    "wrong_per_100_people": 10.8887
+   },
+   {
+    "threshold": 0.9,
+    "edge_precision": 0.8027,
+    "lineage_coverage": 0.3809,
+    "wrong_per_100_people": 9.3262
+   },
+   {
+    "threshold": 0.78,
+    "edge_precision": 0.7859,
+    "lineage_coverage": 0.3975,
+    "wrong_per_100_people": 10.791
+   }
+  ],
+  "per_organisation": {
+   "Department for Digital, Culture, Media and Sport": {
+    "records": 79,
+    "with_true_manager": 78,
+    "edges": 20,
+    "direct_edges": 3,
+    "indirect_edges": 17,
+    "direct_precision": 1.0,
+    "direct_lineage_precision": 1.0,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0385,
+    "lineage_coverage": 0.2564,
+    "abstained_with_true_manager": 58,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Environment Food & Rural Affairs": {
+    "records": 236,
+    "with_true_manager": 235,
+    "edges": 75,
+    "direct_edges": 54,
+    "indirect_edges": 21,
+    "direct_precision": 0.0185,
+    "direct_lineage_precision": 0.1667,
+    "indirect_precision": 0.8571,
+    "edge_precision": 0.36,
+    "wrong_edges": 48,
+    "wrong_per_100_people": 20.339,
+    "exact_coverage": 0.0043,
+    "lineage_coverage": 0.1149,
+    "abstained_with_true_manager": 160,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Energy Security and Net Zero": {
+    "records": 223,
+    "with_true_manager": 222,
+    "edges": 77,
+    "direct_edges": 27,
+    "indirect_edges": 50,
+    "direct_precision": 0.4815,
+    "direct_lineage_precision": 0.5185,
+    "indirect_precision": 0.7,
+    "edge_precision": 0.6364,
+    "wrong_edges": 28,
+    "wrong_per_100_people": 12.5561,
+    "exact_coverage": 0.0586,
+    "lineage_coverage": 0.2207,
+    "abstained_with_true_manager": 145,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Transport": {
+    "records": 231,
+    "with_true_manager": 230,
+    "edges": 115,
+    "direct_edges": 21,
+    "indirect_edges": 94,
+    "direct_precision": 0.5714,
+    "direct_lineage_precision": 0.5714,
+    "indirect_precision": 0.7234,
+    "edge_precision": 0.6957,
+    "wrong_edges": 35,
+    "wrong_per_100_people": 15.1515,
+    "exact_coverage": 0.0522,
+    "lineage_coverage": 0.3478,
+    "abstained_with_true_manager": 116,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Work & Pensions": {
+    "records": 339,
+    "with_true_manager": 338,
+    "edges": 155,
+    "direct_edges": 10,
+    "indirect_edges": 145,
+    "direct_precision": 0.7,
+    "direct_lineage_precision": 1.0,
+    "indirect_precision": 0.6759,
+    "edge_precision": 0.6968,
+    "wrong_edges": 47,
+    "wrong_per_100_people": 13.8643,
+    "exact_coverage": 0.0207,
+    "lineage_coverage": 0.3195,
+    "abstained_with_true_manager": 183,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Foreign, Commonweath & Development Office": {
+    "records": 149,
+    "with_true_manager": 148,
+    "edges": 49,
+    "direct_edges": 7,
+    "indirect_edges": 42,
+    "direct_precision": 1.0,
+    "direct_lineage_precision": 1.0,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0473,
+    "lineage_coverage": 0.3311,
+    "abstained_with_true_manager": 99,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Home Office": {
+    "records": 453,
+    "with_true_manager": 452,
+    "edges": 434,
+    "direct_edges": 10,
+    "indirect_edges": 424,
+    "direct_precision": 0.4,
+    "direct_lineage_precision": 1.0,
+    "indirect_precision": 0.9976,
+    "edge_precision": 0.9977,
+    "wrong_edges": 1,
+    "wrong_per_100_people": 0.2208,
+    "exact_coverage": 0.0088,
+    "lineage_coverage": 0.958,
+    "abstained_with_true_manager": 18,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Ministry of Justice": {
+    "records": 338,
+    "with_true_manager": 337,
+    "edges": 107,
+    "direct_edges": 26,
+    "indirect_edges": 81,
+    "direct_precision": 0.1154,
+    "direct_lineage_precision": 0.3077,
+    "indirect_precision": 0.4568,
+    "edge_precision": 0.4206,
+    "wrong_edges": 62,
+    "wrong_per_100_people": 18.3432,
+    "exact_coverage": 0.0089,
+    "lineage_coverage": 0.1335,
+    "abstained_with_true_manager": 230,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   }
+  },
+  "wrong_examples": [
+   {
+    "person": "DEF COMMERCIAL DIRECTORATE",
+    "kind": "direct",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF ENABLING PROGRAMMES",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF GCS STRATEGY, PARTNERSHIPS AND OPERATIONS DIRECTORATE",
+    "kind": "direct",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF Strat Business Relationship Man",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "EQ Portfolio Office",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF IBC DIRECTORATE SUPPORT",
+    "kind": "indirect",
+    "chosen": "DEF MARINE DIRECTOR AND SUPPORT"
+   },
+   {
+    "person": "DEF ENABLING PROGRAMMES",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF EUDP PROGRAMME MANAGEMENT AND PMO",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF EUDP PROGRAMME MANAGEMENT AND PMO",
+    "kind": "direct",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF CENTRAL ANALYTICAL RESPONSE IMPROVEMENT AND SUPPORT",
+    "kind": "direct",
+    "chosen": "DEF OFFICE OF THE CHIEF DATA OFFICER"
+   }
+  ]
+ },
+ "recalibrated_95": {
+  "source": "recalibrated_95",
+  "organisations": 8,
+  "records": 2048,
+  "unknown_level_share": 0.1158,
+  "summary": {
+   "records": 2048,
+   "with_true_manager": 2040,
+   "edges": 651,
+   "direct_edges": 0,
+   "indirect_edges": 651,
+   "direct_precision": null,
+   "direct_lineage_precision": null,
+   "indirect_precision": 0.9601,
+   "edge_precision": 0.9601,
+   "wrong_edges": 26,
+   "wrong_per_100_people": 1.2695,
+   "exact_coverage": 0.0,
+   "lineage_coverage": 0.3064,
+   "abstained_with_true_manager": 1389,
+   "nontree_records": 0,
+   "nontree_correctly_excluded": 0
+  },
+  "ci95": {
+   "edge_precision": [
+    0.7536,
+    0.9981
+   ],
+   "wrong_per_100_people": [
+    0.0885,
+    2.743
+   ],
+   "lineage_coverage": [
+    0.0737,
+    0.6043
+   ],
+   "companies": 8
+  },
+  "curve": [
+   {
+    "threshold": 0.5,
+    "edge_precision": 0.7961,
+    "lineage_coverage": 0.3789,
+    "wrong_per_100_people": 9.668
+   },
+   {
+    "threshold": 0.6,
+    "edge_precision": 0.8112,
+    "lineage_coverage": 0.3559,
+    "wrong_per_100_people": 8.252
+   },
+   {
+    "threshold": 0.7,
+    "edge_precision": 0.8563,
+    "lineage_coverage": 0.3446,
+    "wrong_per_100_people": 5.7617
+   },
+   {
+    "threshold": 0.8,
+    "edge_precision": 0.8728,
+    "lineage_coverage": 0.3397,
+    "wrong_per_100_people": 4.9316
+   },
+   {
+    "threshold": 0.9,
+    "edge_precision": 0.9077,
+    "lineage_coverage": 0.323,
+    "wrong_per_100_people": 3.2715
+   },
+   {
+    "threshold": 0.99,
+    "edge_precision": 0.9601,
+    "lineage_coverage": 0.3064,
+    "wrong_per_100_people": 1.2695
+   }
+  ],
+  "per_organisation": {
+   "Department for Digital, Culture, Media and Sport": {
+    "records": 79,
+    "with_true_manager": 78,
+    "edges": 20,
+    "direct_edges": 0,
+    "indirect_edges": 20,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.2564,
+    "abstained_with_true_manager": 58,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Environment Food & Rural Affairs": {
+    "records": 236,
+    "with_true_manager": 235,
+    "edges": 38,
+    "direct_edges": 0,
+    "indirect_edges": 38,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.7105,
+    "edge_precision": 0.7105,
+    "wrong_edges": 11,
+    "wrong_per_100_people": 4.661,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.1149,
+    "abstained_with_true_manager": 197,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Energy Security and Net Zero": {
+    "records": 223,
+    "with_true_manager": 222,
+    "edges": 16,
+    "direct_edges": 0,
+    "indirect_edges": 16,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.9375,
+    "edge_precision": 0.9375,
+    "wrong_edges": 1,
+    "wrong_per_100_people": 0.4484,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0676,
+    "abstained_with_true_manager": 206,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Transport": {
+    "records": 231,
+    "with_true_manager": 230,
+    "edges": 8,
+    "direct_edges": 0,
+    "indirect_edges": 8,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.875,
+    "edge_precision": 0.875,
+    "wrong_edges": 1,
+    "wrong_per_100_people": 0.4329,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0304,
+    "abstained_with_true_manager": 222,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Work & Pensions": {
+    "records": 339,
+    "with_true_manager": 338,
+    "edges": 69,
+    "direct_edges": 0,
+    "indirect_edges": 69,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.2041,
+    "abstained_with_true_manager": 269,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Foreign, Commonweath & Development Office": {
+    "records": 149,
+    "with_true_manager": 148,
+    "edges": 49,
+    "direct_edges": 0,
+    "indirect_edges": 49,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.3311,
+    "abstained_with_true_manager": 99,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Home Office": {
+    "records": 453,
+    "with_true_manager": 452,
+    "edges": 432,
+    "direct_edges": 0,
+    "indirect_edges": 432,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.9558,
+    "abstained_with_true_manager": 20,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Ministry of Justice": {
+    "records": 338,
+    "with_true_manager": 337,
+    "edges": 19,
+    "direct_edges": 0,
+    "indirect_edges": 19,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.3158,
+    "edge_precision": 0.3158,
+    "wrong_edges": 13,
+    "wrong_per_100_people": 3.8462,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0178,
+    "abstained_with_true_manager": 318,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   }
+  },
+  "wrong_examples": [
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "EQ Portfolio Office",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF SHARED SERVICES CONTRACT MANAGEMENT",
+    "kind": "indirect",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "DEF SYNERGY DEFRA",
+    "kind": "indirect",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "Director Clean Energy Investment",
+    "kind": "indirect",
+    "chosen": "Director General Energy Markets & Supply and SRO Clean Energy Superpower Mission"
+   }
+  ],
+  "thresholds": {
+   "direct": 0.99,
+   "indirect": 0.99,
+   "target": 0.95
+  }
+ },
+ "recalibrated_90": {
+  "source": "recalibrated_90",
+  "organisations": 8,
+  "records": 2048,
+  "unknown_level_share": 0.1158,
+  "summary": {
+   "records": 2048,
+   "with_true_manager": 2040,
+   "edges": 651,
+   "direct_edges": 0,
+   "indirect_edges": 651,
+   "direct_precision": null,
+   "direct_lineage_precision": null,
+   "indirect_precision": 0.9601,
+   "edge_precision": 0.9601,
+   "wrong_edges": 26,
+   "wrong_per_100_people": 1.2695,
+   "exact_coverage": 0.0,
+   "lineage_coverage": 0.3064,
+   "abstained_with_true_manager": 1389,
+   "nontree_records": 0,
+   "nontree_correctly_excluded": 0
+  },
+  "ci95": {
+   "edge_precision": [
+    0.7536,
+    0.9981
+   ],
+   "wrong_per_100_people": [
+    0.0885,
+    2.743
+   ],
+   "lineage_coverage": [
+    0.0737,
+    0.6043
+   ],
+   "companies": 8
+  },
+  "curve": [
+   {
+    "threshold": 0.5,
+    "edge_precision": 0.7961,
+    "lineage_coverage": 0.3789,
+    "wrong_per_100_people": 9.668
+   },
+   {
+    "threshold": 0.6,
+    "edge_precision": 0.8112,
+    "lineage_coverage": 0.3559,
+    "wrong_per_100_people": 8.252
+   },
+   {
+    "threshold": 0.7,
+    "edge_precision": 0.8563,
+    "lineage_coverage": 0.3446,
+    "wrong_per_100_people": 5.7617
+   },
+   {
+    "threshold": 0.8,
+    "edge_precision": 0.8728,
+    "lineage_coverage": 0.3397,
+    "wrong_per_100_people": 4.9316
+   },
+   {
+    "threshold": 0.9,
+    "edge_precision": 0.9077,
+    "lineage_coverage": 0.323,
+    "wrong_per_100_people": 3.2715
+   },
+   {
+    "threshold": 0.99,
+    "edge_precision": 0.9601,
+    "lineage_coverage": 0.3064,
+    "wrong_per_100_people": 1.2695
+   }
+  ],
+  "per_organisation": {
+   "Department for Digital, Culture, Media and Sport": {
+    "records": 79,
+    "with_true_manager": 78,
+    "edges": 20,
+    "direct_edges": 0,
+    "indirect_edges": 20,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.2564,
+    "abstained_with_true_manager": 58,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Environment Food & Rural Affairs": {
+    "records": 236,
+    "with_true_manager": 235,
+    "edges": 38,
+    "direct_edges": 0,
+    "indirect_edges": 38,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.7105,
+    "edge_precision": 0.7105,
+    "wrong_edges": 11,
+    "wrong_per_100_people": 4.661,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.1149,
+    "abstained_with_true_manager": 197,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Energy Security and Net Zero": {
+    "records": 223,
+    "with_true_manager": 222,
+    "edges": 16,
+    "direct_edges": 0,
+    "indirect_edges": 16,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.9375,
+    "edge_precision": 0.9375,
+    "wrong_edges": 1,
+    "wrong_per_100_people": 0.4484,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0676,
+    "abstained_with_true_manager": 206,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Transport": {
+    "records": 231,
+    "with_true_manager": 230,
+    "edges": 8,
+    "direct_edges": 0,
+    "indirect_edges": 8,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.875,
+    "edge_precision": 0.875,
+    "wrong_edges": 1,
+    "wrong_per_100_people": 0.4329,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0304,
+    "abstained_with_true_manager": 222,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Work & Pensions": {
+    "records": 339,
+    "with_true_manager": 338,
+    "edges": 69,
+    "direct_edges": 0,
+    "indirect_edges": 69,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.2041,
+    "abstained_with_true_manager": 269,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Foreign, Commonweath & Development Office": {
+    "records": 149,
+    "with_true_manager": 148,
+    "edges": 49,
+    "direct_edges": 0,
+    "indirect_edges": 49,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.3311,
+    "abstained_with_true_manager": 99,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Home Office": {
+    "records": 453,
+    "with_true_manager": 452,
+    "edges": 432,
+    "direct_edges": 0,
+    "indirect_edges": 432,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.9558,
+    "abstained_with_true_manager": 20,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Ministry of Justice": {
+    "records": 338,
+    "with_true_manager": 337,
+    "edges": 19,
+    "direct_edges": 0,
+    "indirect_edges": 19,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.3158,
+    "edge_precision": 0.3158,
+    "wrong_edges": 13,
+    "wrong_per_100_people": 3.8462,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0178,
+    "abstained_with_true_manager": 318,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   }
+  },
+  "wrong_examples": [
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "EQ Portfolio Office",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF SHARED SERVICES CONTRACT MANAGEMENT",
+    "kind": "indirect",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "DEF SYNERGY DEFRA",
+    "kind": "indirect",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "Director Clean Energy Investment",
+    "kind": "indirect",
+    "chosen": "Director General Energy Markets & Supply and SRO Clean Energy Superpower Mission"
+   }
+  ],
+  "thresholds": {
+   "direct": 0.99,
+   "indirect": 0.99,
+   "target": 0.9
+  }
+ },
+ "recalibrated_85": {
+  "source": "recalibrated_85",
+  "organisations": 8,
+  "records": 2048,
+  "unknown_level_share": 0.1158,
+  "summary": {
+   "records": 2048,
+   "with_true_manager": 2040,
+   "edges": 687,
+   "direct_edges": 0,
+   "indirect_edges": 687,
+   "direct_precision": null,
+   "direct_lineage_precision": null,
+   "indirect_precision": 0.9287,
+   "edge_precision": 0.9287,
+   "wrong_edges": 49,
+   "wrong_per_100_people": 2.3926,
+   "exact_coverage": 0.0,
+   "lineage_coverage": 0.3127,
+   "abstained_with_true_manager": 1353,
+   "nontree_records": 0,
+   "nontree_correctly_excluded": 0
+  },
+  "ci95": {
+   "edge_precision": [
+    0.6643,
+    0.991
+   ],
+   "wrong_per_100_people": [
+    0.3264,
+    4.6355
+   ],
+   "lineage_coverage": [
+    0.0829,
+    0.6044
+   ],
+   "companies": 8
+  },
+  "curve": [
+   {
+    "threshold": 0.5,
+    "edge_precision": 0.7961,
+    "lineage_coverage": 0.3789,
+    "wrong_per_100_people": 9.668
+   },
+   {
+    "threshold": 0.6,
+    "edge_precision": 0.8112,
+    "lineage_coverage": 0.3559,
+    "wrong_per_100_people": 8.252
+   },
+   {
+    "threshold": 0.7,
+    "edge_precision": 0.8563,
+    "lineage_coverage": 0.3446,
+    "wrong_per_100_people": 5.7617
+   },
+   {
+    "threshold": 0.8,
+    "edge_precision": 0.8728,
+    "lineage_coverage": 0.3397,
+    "wrong_per_100_people": 4.9316
+   },
+   {
+    "threshold": 0.9,
+    "edge_precision": 0.9077,
+    "lineage_coverage": 0.323,
+    "wrong_per_100_people": 3.2715
+   },
+   {
+    "threshold": 0.97,
+    "edge_precision": 0.9287,
+    "lineage_coverage": 0.3127,
+    "wrong_per_100_people": 2.3926
+   }
+  ],
+  "per_organisation": {
+   "Department for Digital, Culture, Media and Sport": {
+    "records": 79,
+    "with_true_manager": 78,
+    "edges": 20,
+    "direct_edges": 0,
+    "indirect_edges": 20,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.2564,
+    "abstained_with_true_manager": 58,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Environment Food & Rural Affairs": {
+    "records": 236,
+    "with_true_manager": 235,
+    "edges": 46,
+    "direct_edges": 0,
+    "indirect_edges": 46,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.587,
+    "edge_precision": 0.587,
+    "wrong_edges": 19,
+    "wrong_per_100_people": 8.0508,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.1149,
+    "abstained_with_true_manager": 189,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Energy Security and Net Zero": {
+    "records": 223,
+    "with_true_manager": 222,
+    "edges": 17,
+    "direct_edges": 0,
+    "indirect_edges": 17,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.8824,
+    "edge_precision": 0.8824,
+    "wrong_edges": 2,
+    "wrong_per_100_people": 0.8969,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0676,
+    "abstained_with_true_manager": 205,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Transport": {
+    "records": 231,
+    "with_true_manager": 230,
+    "edges": 35,
+    "direct_edges": 0,
+    "indirect_edges": 35,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.5714,
+    "edge_precision": 0.5714,
+    "wrong_edges": 15,
+    "wrong_per_100_people": 6.4935,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.087,
+    "abstained_with_true_manager": 195,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Department for Work & Pensions": {
+    "records": 339,
+    "with_true_manager": 338,
+    "edges": 69,
+    "direct_edges": 0,
+    "indirect_edges": 69,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.2041,
+    "abstained_with_true_manager": 269,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Foreign, Commonweath & Development Office": {
+    "records": 149,
+    "with_true_manager": 148,
+    "edges": 49,
+    "direct_edges": 0,
+    "indirect_edges": 49,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.3311,
+    "abstained_with_true_manager": 99,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Home Office": {
+    "records": 453,
+    "with_true_manager": 452,
+    "edges": 432,
+    "direct_edges": 0,
+    "indirect_edges": 432,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.9558,
+    "abstained_with_true_manager": 20,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "Ministry of Justice": {
+    "records": 338,
+    "with_true_manager": 337,
+    "edges": 19,
+    "direct_edges": 0,
+    "indirect_edges": 19,
+    "direct_precision": null,
+    "direct_lineage_precision": null,
+    "indirect_precision": 0.3158,
+    "edge_precision": 0.3158,
+    "wrong_edges": 13,
+    "wrong_per_100_people": 3.8462,
+    "exact_coverage": 0.0,
+    "lineage_coverage": 0.0178,
+    "abstained_with_true_manager": 318,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   }
+  },
+  "wrong_examples": [
+   {
+    "person": "DEF COMMERCIAL DIRECTORATE",
+    "kind": "indirect",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF GCS STRATEGY, PARTNERSHIPS AND OPERATIONS DIRECTORATE",
+    "kind": "indirect",
+    "chosen": "Office of the Director of Analysis"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF Strat Business Relationship Man",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "EQ Portfolio Office",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF NOISE, INDUSTRIAL POLLUTION & AGRICULTURE",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF EU EXIT CHEMICALS (REACH)",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   },
+   {
+    "person": "DEF DDTS - CROSS CUTTING NON-TECHNICAL",
+    "kind": "indirect",
+    "chosen": "DEF CTO BMO AND SLT"
+   }
+  ],
+  "thresholds": {
+   "direct": 0.99,
+   "indirect": 0.97,
+   "target": 0.85
+  }
+ }
+}

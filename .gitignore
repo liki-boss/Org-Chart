@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.claude/settings.local.json
+.pytest_cache/
+# experiment models (the shipped model is models/decider.pkl); rebuild with run.py --title-tier
+models/decider_*.pkl
+# Streamlit secrets (the Gemini key) are set in the host's settings, never committed
+.streamlit/secrets.toml
+# local tooling, caches and editor settings: not part of the project
+.claude/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+Thumbs.db
+# console logs from past runs (every number they show is in reports/*.json and reports/EVAL.md)
+reports/*log.txt
+# live Gemini checks depend on the day's quota and vary run to run; the README records the results
+reports/gemini_eval_live*.json

@@ -1,0 +1,304 @@
+{
+ "adapted": false,
+ "llm": true,
+ "model": "decider_jev.pkl",
+ "sources": {
+  "uk_organogram": {
+   "source": "uk_organogram",
+   "organisations": 4,
+   "records": 1459,
+   "unknown_level_share": 0.1516,
+   "summary": {
+    "records": 1459,
+    "with_true_manager": 1455,
+    "edges": 230,
+    "direct_edges": 39,
+    "indirect_edges": 191,
+    "direct_precision": 0.1282,
+    "direct_lineage_precision": 0.1538,
+    "indirect_precision": 0.2042,
+    "edge_precision": 0.1957,
+    "wrong_edges": 185,
+    "wrong_per_100_people": 12.6799,
+    "exact_coverage": 0.0034,
+    "lineage_coverage": 0.0309,
+    "abstained_with_true_manager": 1226,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "ci95": {
+    "edge_precision": [
+     0.1224,
+     0.2857
+    ],
+    "wrong_per_100_people": [
+     1.2626,
+     19.2843
+    ],
+    "lineage_coverage": [
+     0.0051,
+     0.0631
+    ],
+    "companies": 4
+   },
+   "curve": [
+    {
+     "threshold": 0.5,
+     "edge_precision": 0.2,
+     "lineage_coverage": 0.0536,
+     "wrong_per_100_people": 21.3845
+    },
+    {
+     "threshold": 0.6,
+     "edge_precision": 0.2151,
+     "lineage_coverage": 0.0529,
+     "wrong_per_100_people": 19.2598
+    },
+    {
+     "threshold": 0.7,
+     "edge_precision": 0.2188,
+     "lineage_coverage": 0.0495,
+     "wrong_per_100_people": 17.6148
+    },
+    {
+     "threshold": 0.8,
+     "edge_precision": 0.1917,
+     "lineage_coverage": 0.0316,
+     "wrong_per_100_people": 13.2968
+    },
+    {
+     "threshold": 0.9,
+     "edge_precision": 0.2134,
+     "lineage_coverage": 0.0241,
+     "wrong_per_100_people": 8.8417
+    },
+    {
+     "threshold": 0.81,
+     "edge_precision": 0.1957,
+     "lineage_coverage": 0.0309,
+     "wrong_per_100_people": 12.6799
+    }
+   ],
+   "per_organisation": {
+    "Cabinet Office": {
+     "records": 423,
+     "with_true_manager": 422,
+     "edges": 127,
+     "direct_edges": 19,
+     "indirect_edges": 108,
+     "direct_precision": 0.1053,
+     "direct_lineage_precision": 0.1579,
+     "indirect_precision": 0.2593,
+     "edge_precision": 0.2441,
+     "wrong_edges": 96,
+     "wrong_per_100_people": 22.695,
+     "exact_coverage": 0.0047,
+     "lineage_coverage": 0.0735,
+     "abstained_with_true_manager": 296,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "Department for Education": {
+     "records": 240,
+     "with_true_manager": 239,
+     "edges": 5,
+     "direct_edges": 5,
+     "indirect_edges": 0,
+     "direct_precision": 0.4,
+     "direct_lineage_precision": 0.4,
+     "indirect_precision": null,
+     "edge_precision": 0.4,
+     "wrong_edges": 3,
+     "wrong_per_100_people": 1.25,
+     "exact_coverage": 0.0084,
+     "lineage_coverage": 0.0084,
+     "abstained_with_true_manager": 234,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "HM Treasury": {
+     "records": 156,
+     "with_true_manager": 155,
+     "edges": 2,
+     "direct_edges": 2,
+     "indirect_edges": 0,
+     "direct_precision": 0.0,
+     "direct_lineage_precision": 0.0,
+     "indirect_precision": null,
+     "edge_precision": 0.0,
+     "wrong_edges": 2,
+     "wrong_per_100_people": 1.2821,
+     "exact_coverage": 0.0,
+     "lineage_coverage": 0.0,
+     "abstained_with_true_manager": 153,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "HM Revenue and Customs": {
+     "records": 640,
+     "with_true_manager": 639,
+     "edges": 96,
+     "direct_edges": 13,
+     "indirect_edges": 83,
+     "direct_precision": 0.0769,
+     "direct_lineage_precision": 0.0769,
+     "indirect_precision": 0.1325,
+     "edge_precision": 0.125,
+     "wrong_edges": 84,
+     "wrong_per_100_people": 13.125,
+     "exact_coverage": 0.0016,
+     "lineage_coverage": 0.0188,
+     "abstained_with_true_manager": 543,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    }
+   },
+   "wrong_examples": [
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    },
+    {
+     "person": "REDACTED",
+     "kind": "indirect",
+     "chosen": "Chief Information Security Officer"
+    }
+   ]
+  },
+  "adventureworks": {
+   "source": "adventureworks",
+   "organisations": 1,
+   "records": 290,
+   "unknown_level_share": 0.0556,
+   "summary": {
+    "records": 290,
+    "with_true_manager": 289,
+    "edges": 226,
+    "direct_edges": 200,
+    "indirect_edges": 26,
+    "direct_precision": 0.085,
+    "direct_lineage_precision": 1.0,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0588,
+    "lineage_coverage": 0.782,
+    "abstained_with_true_manager": 63,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "ci95": null,
+   "curve": [
+    {
+     "threshold": 0.5,
+     "edge_precision": 0.9094,
+     "lineage_coverage": 0.7993,
+     "wrong_per_100_people": 7.931
+    },
+    {
+     "threshold": 0.6,
+     "edge_precision": 0.983,
+     "lineage_coverage": 0.7993,
+     "wrong_per_100_people": 1.3793
+    },
+    {
+     "threshold": 0.7,
+     "edge_precision": 0.983,
+     "lineage_coverage": 0.7993,
+     "wrong_per_100_people": 1.3793
+    },
+    {
+     "threshold": 0.8,
+     "edge_precision": 1.0,
+     "lineage_coverage": 0.782,
+     "wrong_per_100_people": 0.0
+    },
+    {
+     "threshold": 0.9,
+     "edge_precision": 1.0,
+     "lineage_coverage": 0.7612,
+     "wrong_per_100_people": 0.0
+    },
+    {
+     "threshold": 0.81,
+     "edge_precision": 1.0,
+     "lineage_coverage": 0.782,
+     "wrong_per_100_people": 0.0
+    }
+   ],
+   "per_organisation": {
+    "Adventure Works Cycles": {
+     "records": 290,
+     "with_true_manager": 289,
+     "edges": 226,
+     "direct_edges": 200,
+     "indirect_edges": 26,
+     "direct_precision": 0.085,
+     "direct_lineage_precision": 1.0,
+     "indirect_precision": 1.0,
+     "edge_precision": 1.0,
+     "wrong_edges": 0,
+     "wrong_per_100_people": 0.0,
+     "exact_coverage": 0.0588,
+     "lineage_coverage": 0.782,
+     "abstained_with_true_manager": 63,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    }
+   },
+   "wrong_examples": []
+  }
+ }
+}

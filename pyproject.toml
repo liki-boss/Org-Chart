@@ -1,0 +1,20 @@
+[project]
+name = "org-chart-inference"
+version = "1.0.0"
+description = "Infer who reports to whom from messy company directory data, and say how sure we are."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501", "E731"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["inference", "training", "evaluation", "title_tier", "generator", "paths", "export"]

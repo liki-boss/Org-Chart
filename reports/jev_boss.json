@@ -1,0 +1,103 @@
+{
+ "model": "typesafe/jev-1.14",
+ "prompt_version": "boss-jev-v1",
+ "people": 2000,
+ "shortlist_size": 12,
+ "true_manager_in_shortlist": 0.874,
+ "top1_accuracy": {
+  "ours": 0.3795,
+  "jev": 0.3875,
+  "combined": 0.4705
+ },
+ "jev_said_none": 0.262,
+ "agreement": 0.3505,
+ "accuracy_when_both_agree": 0.7204,
+ "calibration_error": {
+  "ours": 0.0228,
+  "jev": 0.1226,
+  "combined": 0.0431
+ },
+ "keep_if_confident": {
+  "ours": {
+   "0.5": {
+    "kept": 0.3055,
+    "precision": 0.7889
+   },
+   "0.7": {
+    "kept": 0.211,
+    "precision": 0.8626
+   },
+   "0.8": {
+    "kept": 0.1695,
+    "precision": 0.8997
+   },
+   "0.9": {
+    "kept": 0.109,
+    "precision": 0.9541
+   },
+   "0.95": {
+    "kept": 0.066,
+    "precision": 0.9848
+   }
+  },
+  "jev": {
+   "0.5": {
+    "kept": 0.5815,
+    "precision": 0.5985
+   },
+   "0.7": {
+    "kept": 0.3775,
+    "precision": 0.6821
+   },
+   "0.8": {
+    "kept": 0.2745,
+    "precision": 0.7286
+   },
+   "0.9": {
+    "kept": 0.163,
+    "precision": 0.8067
+   },
+   "0.95": {
+    "kept": 0.0795,
+    "precision": 0.8994
+   }
+  },
+  "combined": {
+   "0.5": {
+    "kept": 0.3755,
+    "precision": 0.7843
+   },
+   "0.7": {
+    "kept": 0.187,
+    "precision": 0.9251
+   },
+   "0.8": {
+    "kept": 0.1265,
+    "precision": 0.9763
+   },
+   "0.9": {
+    "kept": 0.0625,
+    "precision": 1.0
+   },
+   "0.95": {
+    "kept": 0.03,
+    "precision": 1.0
+   }
+  }
+ },
+ "matched_coverage": {
+  "lines": 237,
+  "share": 0.1185,
+  "ours": 0.9494,
+  "jev": 0.8397,
+  "combined": 0.9831
+ },
+ "hard_cases": {
+  "people": 1763,
+  "note": "people our system did NOT give a solid line to",
+  "ours_top1": 0.3029,
+  "jev_top1": 0.3296,
+  "jev_precision_at_0_9": 0.7293,
+  "jev_share_at_0_9": 0.1299
+ }
+}

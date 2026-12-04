@@ -1,0 +1,438 @@
+{
+ "answers": "saved answers (data/llm_cache.json)",
+ "golden": {
+  "main": 8759,
+  "stress": 3480,
+  "uk_tune": 1459,
+  "uk_test": 2048,
+  "adventureworks": 290
+ },
+ "schema": {
+  "answers": 6553,
+  "well_formed": 1.0,
+  "removed_by_guardrails": {
+   "former_not_in_title": 82,
+   "team_word_not_in_title": 3,
+   "board_not_in_title": 1
+  }
+ },
+ "as_given": {
+  "synthetic": {
+   "records": 12239,
+   "answered": 1.0,
+   "level": {
+    "said_unknown": 0.0687,
+    "exact": 0.6566,
+    "within_one": 0.9164,
+    "manager_vs_worker": 0.9441,
+    "gap_cases": 1394,
+    "gap_exact": 0.3522,
+    "gap_within_one": 0.863
+   },
+   "function": {
+    "exact": 0.8075,
+    "gap_cases": 4068,
+    "gap_exact": 0.7188
+   },
+   "has_left": {
+    "flags": 167,
+    "precision": 0.521,
+    "recall": 0.2076
+   },
+   "board": {
+    "flags": 137,
+    "precision": 0.9562,
+    "recall": 1.0
+   }
+  },
+  "synthetic_by_source": {
+   "main": {
+    "records": 8759,
+    "answered": 1.0,
+    "level": {
+     "said_unknown": 0.0667,
+     "exact": 0.6487,
+     "within_one": 0.9179,
+     "manager_vs_worker": 0.9454,
+     "gap_cases": 952,
+     "gap_exact": 0.3445,
+     "gap_within_one": 0.8634
+    },
+    "function": {
+     "exact": 0.8108,
+     "gap_cases": 3068,
+     "gap_exact": 0.7275
+    },
+    "has_left": {
+     "flags": 93,
+     "precision": 0.4516,
+     "recall": 0.1953
+    },
+    "board": {
+     "flags": 111,
+     "precision": 1.0,
+     "recall": 1.0
+    }
+   },
+   "stress": {
+    "records": 3480,
+    "answered": 1.0,
+    "level": {
+     "said_unknown": 0.0737,
+     "exact": 0.6764,
+     "within_one": 0.9126,
+     "manager_vs_worker": 0.941,
+     "gap_cases": 442,
+     "gap_exact": 0.3688,
+     "gap_within_one": 0.862
+    },
+    "function": {
+     "exact": 0.7994,
+     "gap_cases": 1000,
+     "gap_exact": 0.692
+    },
+    "has_left": {
+     "flags": 74,
+     "precision": 0.6081,
+     "recall": 0.2206
+    },
+    "board": {
+     "flags": 26,
+     "precision": 0.7692,
+     "recall": 1.0
+    }
+   }
+  },
+  "real": {
+   "adventureworks": {
+    "people": 290,
+    "hard_titles": 34,
+    "asked": 34,
+    "gemini": {
+     "people": 34,
+     "share": 1.0,
+     "pairs": 383,
+     "concordant": 0.6684,
+     "reversed": 0.0757,
+     "tied": 0.2559,
+     "right_when_ordered": 0.8982
+    },
+    "rules": {
+     "people": 280,
+     "share": 0.9655,
+     "pairs": 20285,
+     "concordant": 0.5146,
+     "reversed": 0.1158,
+     "tied": 0.3696,
+     "right_when_ordered": 0.8163
+    },
+    "system": {
+     "people": 290,
+     "share": 1.0,
+     "pairs": 21439,
+     "concordant": 0.5183,
+     "reversed": 0.1151,
+     "tied": 0.3667,
+     "right_when_ordered": 0.8183
+    }
+   },
+   "uk_test": {
+    "people": 2048,
+    "hard_titles": 1477,
+    "asked": 3,
+    "gemini": {
+     "people": 0,
+     "share": 0.0
+    },
+    "rules": {
+     "people": 1891,
+     "share": 0.9233,
+     "pairs": 740234,
+     "concordant": 0.132,
+     "reversed": 0.0649,
+     "tied": 0.8031,
+     "right_when_ordered": 0.6706,
+     "senior_band": 0.9032
+    },
+    "system": {
+     "people": 1891,
+     "share": 0.9233,
+     "pairs": 740234,
+     "concordant": 0.132,
+     "reversed": 0.0649,
+     "tied": 0.8031,
+     "right_when_ordered": 0.6706,
+     "senior_band": 0.9032
+    }
+   },
+   "uk_tune": {
+    "people": 1459,
+    "hard_titles": 806,
+    "asked": 806,
+    "gemini": {
+     "people": 729,
+     "share": 0.9045,
+     "pairs": 85874,
+     "concordant": 0.4475,
+     "reversed": 0.0815,
+     "tied": 0.4709,
+     "right_when_ordered": 0.8459,
+     "senior_band": 0.8971
+    },
+    "rules": {
+     "people": 1303,
+     "share": 0.8931,
+     "pairs": 288155,
+     "concordant": 0.2522,
+     "reversed": 0.0835,
+     "tied": 0.6643,
+     "right_when_ordered": 0.7513,
+     "senior_band": 0.8427
+    },
+    "system": {
+     "people": 1382,
+     "share": 0.9472,
+     "pairs": 316336,
+     "concordant": 0.2842,
+     "reversed": 0.0904,
+     "tied": 0.6254,
+     "right_when_ordered": 0.7587,
+     "senior_band": 0.8256
+    }
+   }
+  }
+ },
+ "after_guardrails": {
+  "synthetic": {
+   "records": 12239,
+   "answered": 1.0,
+   "level": {
+    "said_unknown": 0.0687,
+    "exact": 0.6566,
+    "within_one": 0.9164,
+    "manager_vs_worker": 0.9441,
+    "gap_cases": 1394,
+    "gap_exact": 0.3522,
+    "gap_within_one": 0.863
+   },
+   "function": {
+    "exact": 0.8075,
+    "gap_cases": 4068,
+    "gap_exact": 0.7188
+   },
+   "has_left": {
+    "flags": 85,
+    "precision": 1.0,
+    "recall": 0.2029
+   },
+   "board": {
+    "flags": 137,
+    "precision": 0.9562,
+    "recall": 1.0
+   }
+  },
+  "synthetic_by_source": {
+   "main": {
+    "records": 8759,
+    "answered": 1.0,
+    "level": {
+     "said_unknown": 0.0667,
+     "exact": 0.6487,
+     "within_one": 0.9179,
+     "manager_vs_worker": 0.9454,
+     "gap_cases": 952,
+     "gap_exact": 0.3445,
+     "gap_within_one": 0.8634
+    },
+    "function": {
+     "exact": 0.8108,
+     "gap_cases": 3068,
+     "gap_exact": 0.7275
+    },
+    "has_left": {
+     "flags": 40,
+     "precision": 1.0,
+     "recall": 0.186
+    },
+    "board": {
+     "flags": 111,
+     "precision": 1.0,
+     "recall": 1.0
+    }
+   },
+   "stress": {
+    "records": 3480,
+    "answered": 1.0,
+    "level": {
+     "said_unknown": 0.0737,
+     "exact": 0.6764,
+     "within_one": 0.9126,
+     "manager_vs_worker": 0.941,
+     "gap_cases": 442,
+     "gap_exact": 0.3688,
+     "gap_within_one": 0.862
+    },
+    "function": {
+     "exact": 0.7994,
+     "gap_cases": 1000,
+     "gap_exact": 0.692
+    },
+    "has_left": {
+     "flags": 45,
+     "precision": 1.0,
+     "recall": 0.2206
+    },
+    "board": {
+     "flags": 26,
+     "precision": 0.7692,
+     "recall": 1.0
+    }
+   }
+  },
+  "real": {
+   "adventureworks": {
+    "people": 290,
+    "hard_titles": 34,
+    "asked": 34,
+    "gemini": {
+     "people": 34,
+     "share": 1.0,
+     "pairs": 383,
+     "concordant": 0.6684,
+     "reversed": 0.0757,
+     "tied": 0.2559,
+     "right_when_ordered": 0.8982
+    },
+    "rules": {
+     "people": 280,
+     "share": 0.9655,
+     "pairs": 20285,
+     "concordant": 0.5146,
+     "reversed": 0.1158,
+     "tied": 0.3696,
+     "right_when_ordered": 0.8163
+    },
+    "system": {
+     "people": 290,
+     "share": 1.0,
+     "pairs": 21439,
+     "concordant": 0.5183,
+     "reversed": 0.1151,
+     "tied": 0.3667,
+     "right_when_ordered": 0.8183
+    }
+   },
+   "uk_test": {
+    "people": 2048,
+    "hard_titles": 1477,
+    "asked": 3,
+    "gemini": {
+     "people": 0,
+     "share": 0.0
+    },
+    "rules": {
+     "people": 1891,
+     "share": 0.9233,
+     "pairs": 740234,
+     "concordant": 0.132,
+     "reversed": 0.0649,
+     "tied": 0.8031,
+     "right_when_ordered": 0.6706,
+     "senior_band": 0.9032
+    },
+    "system": {
+     "people": 1891,
+     "share": 0.9233,
+     "pairs": 740234,
+     "concordant": 0.132,
+     "reversed": 0.0649,
+     "tied": 0.8031,
+     "right_when_ordered": 0.6706,
+     "senior_band": 0.9032
+    }
+   },
+   "uk_tune": {
+    "people": 1459,
+    "hard_titles": 806,
+    "asked": 806,
+    "gemini": {
+     "people": 729,
+     "share": 0.9045,
+     "pairs": 85874,
+     "concordant": 0.4475,
+     "reversed": 0.0815,
+     "tied": 0.4709,
+     "right_when_ordered": 0.8459,
+     "senior_band": 0.8971
+    },
+    "rules": {
+     "people": 1303,
+     "share": 0.8931,
+     "pairs": 288155,
+     "concordant": 0.2522,
+     "reversed": 0.0835,
+     "tied": 0.6643,
+     "right_when_ordered": 0.7513,
+     "senior_band": 0.8427
+    },
+    "system": {
+     "people": 1382,
+     "share": 0.9472,
+     "pairs": 316336,
+     "concordant": 0.2842,
+     "reversed": 0.0904,
+     "tied": 0.6254,
+     "right_when_ordered": 0.7587,
+     "senior_band": 0.8256
+    }
+   }
+  }
+ },
+ "gates": {
+  "well_formed": {
+   "value": 1.0,
+   "floor": 0.99,
+   "passed": true
+  },
+  "answered": {
+   "value": 1.0,
+   "floor": 0.95,
+   "passed": true
+  },
+  "gap_level_within_one": {
+   "value": 0.863,
+   "floor": 0.82,
+   "passed": true
+  },
+  "manager_vs_worker": {
+   "value": 0.9441,
+   "floor": 0.92,
+   "passed": true
+  },
+  "gap_function_exact": {
+   "value": 0.7188,
+   "floor": 0.66,
+   "passed": true
+  },
+  "has_left_precision": {
+   "value": 1.0,
+   "floor": 0.9,
+   "passed": true
+  },
+  "board_precision": {
+   "value": 0.9562,
+   "floor": 0.9,
+   "passed": true
+  },
+  "uk_senior_band": {
+   "value": 0.8971,
+   "floor": 0.85,
+   "passed": true
+  },
+  "uk_order_at_least_rules": {
+   "value": 0.8459,
+   "floor": 0.7513,
+   "passed": true
+  }
+ }
+}

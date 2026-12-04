@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Org Chart Inference: reporting lines from job titles</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232f5bd3'/><path d='M16 7v6M9 19v-3h14v3M9 19v4M23 19v4M16 13v3' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round'/><circle cx='16' cy='7' r='2.6' fill='white'/><circle cx='9' cy='24' r='2.6' fill='white'/><circle cx='23' cy='24' r='2.6' fill='white'/></svg>">
+<link rel="stylesheet" href="style.css?v=8">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <div class="title">Org Chart Inference</div>
+      <div class="subtitle">Reporting lines inferred from job titles, each with a confidence. When it isn't sure, it leaves the line out.</div>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-view="chart" role="tab">Org chart</button>
+    <button class="tab" data-view="eval" role="tab">How well it works</button>
+    <button class="tab" data-view="about" role="tab">Approach</button>
+  </nav>
+</header>
+
+<main id="chartview" class="view">
+  <aside class="sidebar">
+    <input id="csearch" type="search" placeholder="Search companies…" autocomplete="off">
+    <div class="filters">
+      <select id="findustry"><option value="">All industries</option></select>
+      <label class="check"><input type="checkbox" id="testonly"> Held-out test companies only</label>
+    </div>
+    <div id="ccount" class="muted small"></div>
+    <div id="clist" class="clist"></div>
+  </aside>
+
+  <section class="center">
+    <div id="chead" class="chead"></div>
+    <div class="toolbar">
+      <form id="askform" class="ask">
+        <input id="ask" type="text" autocomplete="off" placeholder="Ask: who runs the data team? · who does the Head of Security report to? · economic buyer above …">
+        <button type="submit">Ask</button>
+      </form>
+      <div class="controls">
+        <label class="thr">Show lines with confidence ≥ <b id="thrv"></b>
+          <input id="thr" type="range" min="0.30" max="0.99" step="0.01"></label>
+        <label class="check"><input type="checkbox" id="truth"> Check against hidden truth</label>
+        <span class="btns">
+          <button id="expand" title="Expand every node">Expand all</button>
+          <button id="collapse" title="Collapse to the leadership team">Collapse</button>
+          <button id="fit" title="Fit the chart to the window">Fit</button>
+        </span>
+      </div>
+    </div>
+    <div id="suggest" class="suggest"></div>
+    <div id="answer" class="answer" hidden></div>
+    <div id="stage" class="stage">
+      <svg id="svg"></svg>
+      <div id="legend" class="legend"></div>
+      <div id="loading" class="loading" hidden>Loading…</div>
+    </div>
+  </section>
+
+  <aside class="panel">
+    <div class="ptabs">
+      <button class="ptab active" data-p="person">Person</button>
+      <button class="ptab" data-p="unresolved">No manager <span id="nunres" class="pill"></span></button>
+      <button class="ptab" data-p="excluded">Excluded <span id="nexcl" class="pill"></span></button>
+      <button class="ptab" data-p="review">Review <span id="nrev" class="pill"></span></button>
+    </div>
+    <div id="p-person" class="pbody"><p class="muted">Click anyone in the chart to see their record, how their manager was chosen and the alternatives considered.</p></div>
+    <div id="p-unresolved" class="pbody" hidden></div>
+    <div id="p-excluded" class="pbody" hidden></div>
+    <div id="p-review" class="pbody" hidden></div>
+  </aside>
+</main>
+
+<main id="evalview" class="view doc" hidden></main>
+<main id="aboutview" class="view doc" hidden></main>
+
+<script src="app.js?v=8"></script>
+</body>
+</html>

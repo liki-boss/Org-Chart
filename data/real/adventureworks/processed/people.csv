@@ -1,0 +1,291 @@
+record_id,company_id,full_name,title,department,location,start_date,end_date,last_updated,headline,source
+AW00-1,AW00,Employee 1,Chief Executive Officer,,,2009-01-14,,2014-06-30,,hr_system
+AW00-2,AW00,Employee 2,Vice President of Engineering,,,2008-01-31,,2014-06-30,,hr_system
+AW00-3,AW00,Employee 3,Engineering Manager,,,2007-11-11,,2014-06-30,,hr_system
+AW00-4,AW00,Employee 4,Senior Tool Designer,,,2007-12-05,,2014-06-30,,hr_system
+AW00-5,AW00,Employee 5,Design Engineer,,,2008-01-06,,2014-06-30,,hr_system
+AW00-6,AW00,Employee 6,Design Engineer,,,2008-01-24,,2014-06-30,,hr_system
+AW00-7,AW00,Employee 7,Research and Development Manager,,,2009-02-08,,2014-06-30,,hr_system
+AW00-8,AW00,Employee 8,Research and Development Engineer,,,2008-12-29,,2014-06-30,,hr_system
+AW00-9,AW00,Employee 9,Research and Development Engineer,,,2009-01-16,,2014-06-30,,hr_system
+AW00-10,AW00,Employee 10,Research and Development Manager,,,2009-05-03,,2014-06-30,,hr_system
+AW00-11,AW00,Employee 11,Senior Tool Designer,,,2010-12-05,,2014-06-30,,hr_system
+AW00-12,AW00,Employee 12,Tool Designer,,,2007-12-11,,2014-06-30,,hr_system
+AW00-13,AW00,Employee 13,Tool Designer,,,2010-12-23,,2014-06-30,,hr_system
+AW00-14,AW00,Employee 14,Senior Design Engineer,,,2010-12-30,,2014-06-30,,hr_system
+AW00-15,AW00,Employee 15,Design Engineer,,,2011-01-18,,2014-06-30,,hr_system
+AW00-16,AW00,Employee 16,Marketing Manager,,,2007-12-20,,2014-06-30,,hr_system
+AW00-17,AW00,Employee 17,Marketing Assistant,,,2007-01-26,,2014-06-30,,hr_system
+AW00-18,AW00,Employee 18,Marketing Specialist,,,2011-02-07,,2014-06-30,,hr_system
+AW00-19,AW00,Employee 19,Marketing Assistant,,,2011-02-14,,2014-06-30,,hr_system
+AW00-20,AW00,Employee 20,Marketing Assistant,,,2011-01-07,,2014-06-30,,hr_system
+AW00-21,AW00,Employee 21,Marketing Specialist,,,2009-03-02,,2014-06-30,,hr_system
+AW00-22,AW00,Employee 22,Marketing Specialist,,,2008-12-12,,2014-06-30,,hr_system
+AW00-23,AW00,Employee 23,Marketing Specialist,,,2009-01-12,,2014-06-30,,hr_system
+AW00-24,AW00,Employee 24,Marketing Specialist,,,2009-01-18,,2014-06-30,,hr_system
+AW00-25,AW00,Employee 25,Vice President of Production,,,2009-02-03,,2014-06-30,,hr_system
+AW00-26,AW00,Employee 26,Production Control Manager,,,2008-12-01,,2014-06-30,,hr_system
+AW00-27,AW00,Employee 27,Production Supervisor - WC60,,,2008-02-27,,2014-06-30,,hr_system
+AW00-28,AW00,Employee 28,Production Technician - WC60,,,2006-06-30,,2014-06-30,,hr_system
+AW00-29,AW00,Employee 29,Production Technician - WC60,,,2009-01-23,,2014-06-30,,hr_system
+AW00-30,AW00,Employee 30,Production Technician - WC60,,,2009-01-29,,2014-06-30,,hr_system
+AW00-31,AW00,Employee 31,Production Technician - WC60,,,2009-01-04,,2014-06-30,,hr_system
+AW00-32,AW00,Employee 32,Production Technician - WC60,,,2008-12-29,,2014-06-30,,hr_system
+AW00-33,AW00,Employee 33,Production Technician - WC60,,,2008-12-17,,2014-06-30,,hr_system
+AW00-34,AW00,Employee 34,Production Technician - WC60,,,2009-02-16,,2014-06-30,,hr_system
+AW00-35,AW00,Employee 35,Production Technician - WC60,,,2009-02-08,,2014-06-30,,hr_system
+AW00-36,AW00,Employee 36,Production Technician - WC60,,,2009-02-10,,2014-06-30,,hr_system
+AW00-37,AW00,Employee 37,Production Technician - WC60,,,2009-03-07,,2014-06-30,,hr_system
+AW00-38,AW00,Employee 38,Production Technician - WC60,,,2010-01-16,,2014-06-30,,hr_system
+AW00-39,AW00,Employee 39,Production Technician - WC60,,,2010-02-05,,2014-06-30,,hr_system
+AW00-40,AW00,Employee 40,Production Supervisor - WC60,,,2007-12-26,,2014-06-30,,hr_system
+AW00-41,AW00,Employee 41,Production Technician - WC60,,,2009-01-21,,2014-06-30,,hr_system
+AW00-42,AW00,Employee 42,Production Technician - WC60,,,2008-12-27,,2014-06-30,,hr_system
+AW00-43,AW00,Employee 43,Production Technician - WC60,,,2009-01-02,,2014-06-30,,hr_system
+AW00-44,AW00,Employee 44,Production Technician - WC60,,,2008-12-08,,2014-06-30,,hr_system
+AW00-45,AW00,Employee 45,Production Technician - WC60,,,2009-02-26,,2014-06-30,,hr_system
+AW00-46,AW00,Employee 46,Production Technician - WC60,,,2009-02-08,,2014-06-30,,hr_system
+AW00-47,AW00,Employee 47,Production Supervisor - WC10,,,2009-02-22,,2014-06-30,,hr_system
+AW00-48,AW00,Employee 48,Production Technician - WC10,,,2008-01-06,,2014-06-30,,hr_system
+AW00-49,AW00,Employee 49,Production Technician - WC10,,,2008-01-07,,2014-06-30,,hr_system
+AW00-50,AW00,Employee 50,Production Technician - WC10,,,2008-02-02,,2014-06-30,,hr_system
+AW00-51,AW00,Employee 51,Production Technician - WC10,,,2008-02-20,,2014-06-30,,hr_system
+AW00-52,AW00,Employee 52,Production Technician - WC10,,,2008-03-10,,2014-06-30,,hr_system
+AW00-53,AW00,Employee 53,Production Technician - WC10,,,2008-03-28,,2014-06-30,,hr_system
+AW00-54,AW00,Employee 54,Production Technician - WC10,,,2010-01-01,,2014-06-30,,hr_system
+AW00-55,AW00,Employee 55,Production Supervisor - WC50,,,2008-02-08,,2014-06-30,,hr_system
+AW00-56,AW00,Employee 56,Production Technician - WC50,,,2009-02-05,,2014-06-30,,hr_system
+AW00-57,AW00,Employee 57,Production Technician - WC50,,,2009-02-23,,2014-06-30,,hr_system
+AW00-58,AW00,Employee 58,Production Technician - WC50,,,2008-12-05,,2014-06-30,,hr_system
+AW00-59,AW00,Employee 59,Production Technician - WC50,,,2008-12-24,,2014-06-30,,hr_system
+AW00-60,AW00,Employee 60,Production Technician - WC50,,,2009-01-11,,2014-06-30,,hr_system
+AW00-61,AW00,Employee 61,Production Technician - WC50,,,2009-01-18,,2014-06-30,,hr_system
+AW00-62,AW00,Employee 62,Production Supervisor - WC60,,,2008-03-17,,2014-06-30,,hr_system
+AW00-63,AW00,Employee 63,Production Technician - WC60,,,2010-01-29,,2014-06-30,,hr_system
+AW00-64,AW00,Employee 64,Production Technician - WC60,,,2010-02-23,,2014-06-30,,hr_system
+AW00-65,AW00,Employee 65,Production Technician - WC60,,,2010-02-23,,2014-06-30,,hr_system
+AW00-66,AW00,Employee 66,Production Technician - WC60,,,2009-12-22,,2014-06-30,,hr_system
+AW00-67,AW00,Employee 67,Production Technician - WC60,,,2009-03-05,,2014-06-30,,hr_system
+AW00-68,AW00,Employee 68,Production Technician - WC60,,,2009-12-03,,2014-06-30,,hr_system
+AW00-69,AW00,Employee 69,Production Technician - WC60,,,2009-02-15,,2014-06-30,,hr_system
+AW00-70,AW00,Employee 70,Production Technician - WC60,,,2008-12-15,,2014-06-30,,hr_system
+AW00-71,AW00,Employee 71,Production Supervisor - WC30,,,2009-02-15,,2014-06-30,,hr_system
+AW00-72,AW00,Employee 72,Production Technician - WC30,,,2008-12-01,,2014-06-30,,hr_system
+AW00-73,AW00,Employee 73,Production Technician - WC30,,,2008-12-19,,2014-06-30,,hr_system
+AW00-74,AW00,Employee 74,Production Technician - WC30,,,2009-01-07,,2014-06-30,,hr_system
+AW00-75,AW00,Employee 75,Production Technician - WC30,,,2009-01-26,,2014-06-30,,hr_system
+AW00-76,AW00,Employee 76,Production Technician - WC30,,,2009-02-12,,2014-06-30,,hr_system
+AW00-77,AW00,Employee 77,Production Technician - WC30,,,2009-03-03,,2014-06-30,,hr_system
+AW00-78,AW00,Employee 78,Production Supervisor - WC40,,,2008-12-15,,2014-06-30,,hr_system
+AW00-79,AW00,Employee 79,Production Technician - WC40,,,2010-01-24,,2014-06-30,,hr_system
+AW00-80,AW00,Employee 80,Production Technician - WC40,,,2010-01-17,,2014-06-30,,hr_system
+AW00-81,AW00,Employee 81,Production Technician - WC40,,,2009-12-29,,2014-06-30,,hr_system
+AW00-82,AW00,Employee 82,Production Technician - WC40,,,2010-03-03,,2014-06-30,,hr_system
+AW00-83,AW00,Employee 83,Production Technician - WC40,,,2010-02-12,,2014-06-30,,hr_system
+AW00-84,AW00,Employee 84,Production Technician - WC40,,,2010-02-05,,2014-06-30,,hr_system
+AW00-85,AW00,Employee 85,Production Technician - WC40,,,2009-12-11,,2014-06-30,,hr_system
+AW00-86,AW00,Employee 86,Production Technician - WC40,,,2009-01-05,,2014-06-30,,hr_system
+AW00-87,AW00,Employee 87,Production Supervisor - WC10,,,2008-12-22,,2014-06-30,,hr_system
+AW00-88,AW00,Employee 88,Production Technician - WC10,,,2009-12-18,,2014-06-30,,hr_system
+AW00-89,AW00,Employee 89,Production Technician - WC10,,,2010-02-01,,2014-06-30,,hr_system
+AW00-90,AW00,Employee 90,Production Technician - WC10,,,2010-02-20,,2014-06-30,,hr_system
+AW00-91,AW00,Employee 91,Production Technician - WC10,,,2010-01-12,,2014-06-30,,hr_system
+AW00-92,AW00,Employee 92,Production Technician - WC10,,,2010-03-10,,2014-06-30,,hr_system
+AW00-93,AW00,Employee 93,Production Supervisor - WC50,,,2008-12-27,,2014-06-30,,hr_system
+AW00-94,AW00,Employee 94,Production Technician - WC50,,,2008-12-12,,2014-06-30,,hr_system
+AW00-95,AW00,Employee 95,Production Technician - WC50,,,2008-12-19,,2014-06-30,,hr_system
+AW00-96,AW00,Employee 96,Production Technician - WC50,,,2009-03-02,,2014-06-30,,hr_system
+AW00-97,AW00,Employee 97,Production Technician - WC50,,,2009-02-10,,2014-06-30,,hr_system
+AW00-98,AW00,Employee 98,Production Technician - WC50,,,2009-02-11,,2014-06-30,,hr_system
+AW00-99,AW00,Employee 99,Production Technician - WC50,,,2009-01-06,,2014-06-30,,hr_system
+AW00-100,AW00,Employee 100,Production Technician - WC50,,,2009-01-12,,2014-06-30,,hr_system
+AW00-101,AW00,Employee 101,Production Technician - WC50,,,2009-01-25,,2014-06-30,,hr_system
+AW00-102,AW00,Employee 102,Production Supervisor - WC10,,,2008-12-03,,2014-06-30,,hr_system
+AW00-103,AW00,Employee 103,Production Technician - WC10,,,2009-12-06,,2014-06-30,,hr_system
+AW00-104,AW00,Employee 104,Production Technician - WC10,,,2009-12-25,,2014-06-30,,hr_system
+AW00-105,AW00,Employee 105,Production Technician - WC10,,,2009-12-25,,2014-06-30,,hr_system
+AW00-106,AW00,Employee 106,Production Technician - WC10,,,2010-02-27,,2014-06-30,,hr_system
+AW00-107,AW00,Employee 107,Production Technician - WC10,,,2010-02-08,,2014-06-30,,hr_system
+AW00-108,AW00,Employee 108,Production Supervisor - WC50,,,2008-12-08,,2014-06-30,,hr_system
+AW00-109,AW00,Employee 109,Production Technician - WC50,,,2008-12-07,,2014-06-30,,hr_system
+AW00-110,AW00,Employee 110,Production Technician - WC50,,,2008-12-14,,2014-06-30,,hr_system
+AW00-111,AW00,Employee 111,Production Technician - WC50,,,2008-12-17,,2014-06-30,,hr_system
+AW00-112,AW00,Employee 112,Production Technician - WC50,,,2009-01-01,,2014-06-30,,hr_system
+AW00-113,AW00,Employee 113,Production Technician - WC50,,,2008-12-25,,2014-06-30,,hr_system
+AW00-114,AW00,Employee 114,Production Technician - WC50,,,2009-01-13,,2014-06-30,,hr_system
+AW00-115,AW00,Employee 115,Production Technician - WC50,,,2009-01-20,,2014-06-30,,hr_system
+AW00-116,AW00,Employee 116,Production Technician - WC50,,,2009-01-31,,2014-06-30,,hr_system
+AW00-117,AW00,Employee 117,Production Technician - WC50,,,2009-02-18,,2014-06-30,,hr_system
+AW00-118,AW00,Employee 118,Production Technician - WC50,,,2009-02-13,,2014-06-30,,hr_system
+AW00-119,AW00,Employee 119,Production Technician - WC50,,,2009-02-25,,2014-06-30,,hr_system
+AW00-120,AW00,Employee 120,Production Technician - WC50,,,2009-03-04,,2014-06-30,,hr_system
+AW00-121,AW00,Employee 121,Shipping and Receiving Supervisor,,,2009-01-02,,2014-06-30,,hr_system
+AW00-122,AW00,Employee 122,Stocker,,,2008-12-07,,2014-06-30,,hr_system
+AW00-123,AW00,Employee 123,Shipping and Receiving Clerk,,,2008-12-07,,2014-06-30,,hr_system
+AW00-124,AW00,Employee 124,Stocker,,,2008-12-26,,2014-06-30,,hr_system
+AW00-125,AW00,Employee 125,Shipping and Receiving Clerk,,,2009-01-20,,2014-06-30,,hr_system
+AW00-126,AW00,Employee 126,Stocker,,,2009-02-26,,2014-06-30,,hr_system
+AW00-127,AW00,Employee 127,Production Supervisor - WC40,,,2009-01-03,,2014-06-30,,hr_system
+AW00-128,AW00,Employee 128,Production Technician - WC40,,,2008-12-04,,2014-06-30,,hr_system
+AW00-129,AW00,Employee 129,Production Technician - WC40,,,2008-12-22,,2014-06-30,,hr_system
+AW00-130,AW00,Employee 130,Production Technician - WC40,,,2009-02-13,,2014-06-30,,hr_system
+AW00-131,AW00,Employee 131,Production Technician - WC40,,,2009-02-15,,2014-06-30,,hr_system
+AW00-132,AW00,Employee 132,Production Technician - WC40,,,2009-02-22,,2014-06-30,,hr_system
+AW00-133,AW00,Employee 133,Production Technician - WC40,,,2009-01-10,,2014-06-30,,hr_system
+AW00-134,AW00,Employee 134,Production Supervisor - WC20,,,2009-01-14,,2014-06-30,,hr_system
+AW00-135,AW00,Employee 135,Production Technician - WC20,,,2008-12-04,,2014-06-30,,hr_system
+AW00-136,AW00,Employee 136,Production Technician - WC20,,,2009-12-11,,2014-06-30,,hr_system
+AW00-137,AW00,Employee 137,Production Technician - WC20,,,2009-02-23,,2014-06-30,,hr_system
+AW00-138,AW00,Employee 138,Production Technician - WC20,,,2009-02-04,,2014-06-30,,hr_system
+AW00-139,AW00,Employee 139,Production Technician - WC20,,,2010-01-06,,2014-06-30,,hr_system
+AW00-140,AW00,Employee 140,Production Technician - WC20,,,2010-01-22,,2014-06-30,,hr_system
+AW00-141,AW00,Employee 141,Production Technician - WC20,,,2010-01-24,,2014-06-30,,hr_system
+AW00-142,AW00,Employee 142,Production Technician - WC20,,,2010-03-04,,2014-06-30,,hr_system
+AW00-143,AW00,Employee 143,Production Technician - WC20,,,2010-02-13,,2014-06-30,,hr_system
+AW00-144,AW00,Employee 144,Production Technician - WC20,,,2009-01-17,,2014-06-30,,hr_system
+AW00-145,AW00,Employee 145,Production Supervisor - WC30,,,2009-01-27,,2014-06-30,,hr_system
+AW00-146,AW00,Employee 146,Production Technician - WC30,,,2008-12-07,,2014-06-30,,hr_system
+AW00-147,AW00,Employee 147,Production Technician - WC30,,,2008-12-26,,2014-06-30,,hr_system
+AW00-148,AW00,Employee 148,Production Technician - WC30,,,2009-01-14,,2014-06-30,,hr_system
+AW00-149,AW00,Employee 149,Production Technician - WC30,,,2009-01-31,,2014-06-30,,hr_system
+AW00-150,AW00,Employee 150,Production Technician - WC30,,,2009-02-26,,2014-06-30,,hr_system
+AW00-151,AW00,Employee 151,Production Technician - WC30,,,2009-02-19,,2014-06-30,,hr_system
+AW00-152,AW00,Employee 152,Production Supervisor - WC20,,,2009-02-01,,2014-06-30,,hr_system
+AW00-153,AW00,Employee 153,Production Technician - WC20,,,2008-12-16,,2014-06-30,,hr_system
+AW00-154,AW00,Employee 154,Production Technician - WC20,,,2008-12-23,,2014-06-30,,hr_system
+AW00-155,AW00,Employee 155,Production Technician - WC20,,,2009-01-04,,2014-06-30,,hr_system
+AW00-156,AW00,Employee 156,Production Technician - WC20,,,2009-01-11,,2014-06-30,,hr_system
+AW00-157,AW00,Employee 157,Production Technician - WC20,,,2009-02-03,,2014-06-30,,hr_system
+AW00-158,AW00,Employee 158,Production Technician - WC20,,,2009-03-07,,2014-06-30,,hr_system
+AW00-159,AW00,Employee 159,Production Technician - WC20,,,2009-02-16,,2014-06-30,,hr_system
+AW00-160,AW00,Employee 160,Production Supervisor - WC45,,,2009-01-21,,2014-06-30,,hr_system
+AW00-161,AW00,Employee 161,Production Technician - WC45,,,2008-12-15,,2014-06-30,,hr_system
+AW00-162,AW00,Employee 162,Production Technician - WC45,,,2009-01-03,,2014-06-30,,hr_system
+AW00-163,AW00,Employee 163,Production Technician - WC45,,,2009-02-08,,2014-06-30,,hr_system
+AW00-164,AW00,Employee 164,Production Technician - WC45,,,2009-03-06,,2014-06-30,,hr_system
+AW00-165,AW00,Employee 165,Production Technician - WC45,,,2009-01-22,,2014-06-30,,hr_system
+AW00-166,AW00,Employee 166,Production Supervisor - WC30,,,2009-02-21,,2014-06-30,,hr_system
+AW00-167,AW00,Employee 167,Production Technician - WC30,,,2008-12-02,,2014-06-30,,hr_system
+AW00-168,AW00,Employee 168,Production Technician - WC30,,,2008-12-07,,2014-06-30,,hr_system
+AW00-169,AW00,Employee 169,Production Technician - WC30,,,2008-12-14,,2014-06-30,,hr_system
+AW00-170,AW00,Employee 170,Production Technician - WC30,,,2008-12-21,,2014-06-30,,hr_system
+AW00-171,AW00,Employee 171,Production Technician - WC30,,,2009-01-02,,2014-06-30,,hr_system
+AW00-172,AW00,Employee 172,Production Technician - WC30,,,2009-01-16,,2014-06-30,,hr_system
+AW00-173,AW00,Employee 173,Production Technician - WC30,,,2009-01-21,,2014-06-30,,hr_system
+AW00-174,AW00,Employee 174,Production Technician - WC30,,,2009-01-27,,2014-06-30,,hr_system
+AW00-175,AW00,Employee 175,Production Technician - WC30,,,2009-02-02,,2014-06-30,,hr_system
+AW00-176,AW00,Employee 176,Production Technician - WC30,,,2009-02-14,,2014-06-30,,hr_system
+AW00-177,AW00,Employee 177,Production Technician - WC30,,,2009-02-21,,2014-06-30,,hr_system
+AW00-178,AW00,Employee 178,Production Technician - WC30,,,2009-03-03,,2014-06-30,,hr_system
+AW00-179,AW00,Employee 179,Production Technician - WC30,,,2009-03-05,,2014-06-30,,hr_system
+AW00-180,AW00,Employee 180,Production Supervisor - WC20,,,2009-02-20,,2014-06-30,,hr_system
+AW00-181,AW00,Employee 181,Production Technician - WC20,,,2008-12-09,,2014-06-30,,hr_system
+AW00-182,AW00,Employee 182,Production Technician - WC20,,,2008-12-28,,2014-06-30,,hr_system
+AW00-183,AW00,Employee 183,Production Technician - WC20,,,2009-01-22,,2014-06-30,,hr_system
+AW00-184,AW00,Employee 184,Production Technician - WC20,,,2009-02-09,,2014-06-30,,hr_system
+AW00-185,AW00,Employee 185,Production Technician - WC20,,,2009-02-28,,2014-06-30,,hr_system
+AW00-186,AW00,Employee 186,Production Supervisor - WC45,,,2009-02-08,,2014-06-30,,hr_system
+AW00-187,AW00,Employee 187,Production Technician - WC45,,,2008-12-09,,2014-06-30,,hr_system
+AW00-188,AW00,Employee 188,Production Technician - WC45,,,2008-12-27,,2014-06-30,,hr_system
+AW00-189,AW00,Employee 189,Production Technician - WC45,,,2009-01-15,,2014-06-30,,hr_system
+AW00-190,AW00,Employee 190,Production Technician - WC45,,,2009-02-02,,2014-06-30,,hr_system
+AW00-191,AW00,Employee 191,Production Technician - WC45,,,2009-02-26,,2014-06-30,,hr_system
+AW00-192,AW00,Employee 192,Production Supervisor - WC40,,,2009-03-05,,2014-06-30,,hr_system
+AW00-193,AW00,Employee 193,Production Technician - WC40,,,2008-12-06,,2014-06-30,,hr_system
+AW00-194,AW00,Employee 194,Production Technician - WC40,,,2008-12-12,,2014-06-30,,hr_system
+AW00-195,AW00,Employee 195,Production Technician - WC40,,,2008-12-17,,2014-06-30,,hr_system
+AW00-196,AW00,Employee 196,Production Technician - WC40,,,2008-12-24,,2014-06-30,,hr_system
+AW00-197,AW00,Employee 197,Production Technician - WC40,,,2008-12-31,,2014-06-30,,hr_system
+AW00-198,AW00,Employee 198,Production Technician - WC40,,,2009-01-04,,2014-06-30,,hr_system
+AW00-199,AW00,Employee 199,Production Technician - WC40,,,2009-01-12,,2014-06-30,,hr_system
+AW00-200,AW00,Employee 200,Production Technician - WC40,,,2009-01-17,,2014-06-30,,hr_system
+AW00-201,AW00,Employee 201,Production Technician - WC40,,,2009-01-29,,2014-06-30,,hr_system
+AW00-202,AW00,Employee 202,Production Technician - WC40,,,2009-02-05,,2014-06-30,,hr_system
+AW00-203,AW00,Employee 203,Production Technician - WC40,,,2009-02-24,,2014-06-30,,hr_system
+AW00-204,AW00,Employee 204,Production Technician - WC40,,,2009-03-08,,2014-06-30,,hr_system
+AW00-205,AW00,Employee 205,Production Supervisor - WC45,,,2009-02-26,,2014-06-30,,hr_system
+AW00-206,AW00,Employee 206,Production Technician - WC45,,,2008-12-02,,2014-06-30,,hr_system
+AW00-207,AW00,Employee 207,Production Technician - WC45,,,2008-12-02,,2014-06-30,,hr_system
+AW00-208,AW00,Employee 208,Production Technician - WC45,,,2009-01-08,,2014-06-30,,hr_system
+AW00-209,AW00,Employee 209,Production Technician - WC45,,,2009-01-27,,2014-06-30,,hr_system
+AW00-210,AW00,Employee 210,Production Technician - WC45,,,2009-02-20,,2014-06-30,,hr_system
+AW00-211,AW00,Employee 211,Quality Assurance Manager,,,2009-02-28,,2014-06-30,,hr_system
+AW00-212,AW00,Employee 212,Quality Assurance Supervisor,,,2008-12-09,,2014-06-30,,hr_system
+AW00-213,AW00,Employee 213,Quality Assurance Technician,,,2010-02-23,,2014-06-30,,hr_system
+AW00-214,AW00,Employee 214,Quality Assurance Technician,,,2009-02-02,,2014-06-30,,hr_system
+AW00-215,AW00,Employee 215,Quality Assurance Technician,,,2009-01-15,,2014-06-30,,hr_system
+AW00-216,AW00,Employee 216,Quality Assurance Technician,,,2008-12-28,,2014-06-30,,hr_system
+AW00-217,AW00,Employee 217,Document Control Manager,,,2009-01-04,,2014-06-30,,hr_system
+AW00-218,AW00,Employee 218,Control Specialist,,,2008-12-16,,2014-06-30,,hr_system
+AW00-219,AW00,Employee 219,Document Control Assistant,,,2009-01-22,,2014-06-30,,hr_system
+AW00-220,AW00,Employee 220,Document Control Assistant,,,2009-02-09,,2014-06-30,,hr_system
+AW00-221,AW00,Employee 221,Control Specialist,,,2009-03-06,,2014-06-30,,hr_system
+AW00-222,AW00,Employee 222,Master Scheduler,,,2008-12-12,,2014-06-30,,hr_system
+AW00-223,AW00,Employee 223,Scheduling Assistant,,,2009-01-26,,2014-06-30,,hr_system
+AW00-224,AW00,Employee 224,Scheduling Assistant,,,2009-01-07,,2014-06-30,,hr_system
+AW00-225,AW00,Employee 225,Scheduling Assistant,,,2009-02-13,,2014-06-30,,hr_system
+AW00-226,AW00,Employee 226,Scheduling Assistant,,,2009-03-03,,2014-06-30,,hr_system
+AW00-227,AW00,Employee 227,Facilities Manager,,,2009-12-02,,2014-06-30,,hr_system
+AW00-228,AW00,Employee 228,Maintenance Supervisor,,,2008-12-14,,2014-06-30,,hr_system
+AW00-229,AW00,Employee 229,Janitor,,,2010-02-16,,2014-06-30,,hr_system
+AW00-230,AW00,Employee 230,Janitor,,,2010-03-05,,2014-06-30,,hr_system
+AW00-231,AW00,Employee 231,Janitor,,,2010-03-07,,2014-06-30,,hr_system
+AW00-232,AW00,Employee 232,Janitor,,,2010-01-27,,2014-06-30,,hr_system
+AW00-233,AW00,Employee 233,Facilities Administrative Assistant,,,2009-12-21,,2014-06-30,,hr_system
+AW00-234,AW00,Employee 234,Chief Financial Officer,,,2009-01-31,,2014-06-30,,hr_system
+AW00-235,AW00,Employee 235,Human Resources Manager,,,2008-12-06,,2014-06-30,,hr_system
+AW00-236,AW00,Employee 236,Human Resources Administrative Assistant,,,2009-02-25,,2014-06-30,,hr_system
+AW00-237,AW00,Employee 237,Human Resources Administrative Assistant,,,2009-02-06,,2014-06-30,,hr_system
+AW00-238,AW00,Employee 238,Recruiter,,,2009-01-01,,2014-06-30,,hr_system
+AW00-239,AW00,Employee 239,Benefits Specialist,,,2008-12-25,,2014-06-30,,hr_system
+AW00-240,AW00,Employee 240,Recruiter,,,2008-12-13,,2014-06-30,,hr_system
+AW00-241,AW00,Employee 241,Accounts Manager,,,2009-01-30,,2014-06-30,,hr_system
+AW00-242,AW00,Employee 242,Accounts Receivable Specialist,,,2008-12-18,,2014-06-30,,hr_system
+AW00-243,AW00,Employee 243,Accounts Receivable Specialist,,,2009-01-06,,2014-06-30,,hr_system
+AW00-244,AW00,Employee 244,Accounts Receivable Specialist,,,2009-01-24,,2014-06-30,,hr_system
+AW00-245,AW00,Employee 245,Accountant,,,2009-02-18,,2014-06-30,,hr_system
+AW00-246,AW00,Employee 246,Accounts Payable Specialist,,,2009-02-11,,2014-06-30,,hr_system
+AW00-247,AW00,Employee 247,Accounts Payable Specialist,,,2009-03-01,,2014-06-30,,hr_system
+AW00-248,AW00,Employee 248,Accountant,,,2009-03-08,,2014-06-30,,hr_system
+AW00-249,AW00,Employee 249,Finance Manager,,,2008-12-25,,2014-06-30,,hr_system
+AW00-250,AW00,Employee 250,Purchasing Manager,,,2011-02-25,,2014-06-30,,hr_system
+AW00-251,AW00,Employee 251,Buyer,,,2009-02-10,,2014-06-30,,hr_system
+AW00-252,AW00,Employee 252,Buyer,,,2009-02-28,,2014-06-30,,hr_system
+AW00-253,AW00,Employee 253,Buyer,,,2009-12-17,,2014-06-30,,hr_system
+AW00-254,AW00,Employee 254,Buyer,,,2010-01-04,,2014-06-30,,hr_system
+AW00-255,AW00,Employee 255,Buyer,,,2010-01-11,,2014-06-30,,hr_system
+AW00-256,AW00,Employee 256,Buyer,,,2010-01-23,,2014-06-30,,hr_system
+AW00-257,AW00,Employee 257,Buyer,,,2010-01-27,,2014-06-30,,hr_system
+AW00-258,AW00,Employee 258,Buyer,,,2010-01-31,,2014-06-30,,hr_system
+AW00-259,AW00,Employee 259,Buyer,,,2010-03-09,,2014-06-30,,hr_system
+AW00-260,AW00,Employee 260,Purchasing Assistant,,,2010-12-06,,2014-06-30,,hr_system
+AW00-261,AW00,Employee 261,Purchasing Assistant,,,2010-12-25,,2014-06-30,,hr_system
+AW00-262,AW00,Employee 262,Assistant to the Chief Financial Officer,,,2009-01-12,,2014-06-30,,hr_system
+AW00-263,AW00,Employee 263,Information Services Manager,,,2008-12-11,,2014-06-30,,hr_system
+AW00-264,AW00,Employee 264,Network Manager,,,2009-02-04,,2014-06-30,,hr_system
+AW00-265,AW00,Employee 265,Network Administrator,,,2008-12-04,,2014-06-30,,hr_system
+AW00-266,AW00,Employee 266,Network Administrator,,,2009-02-23,,2014-06-30,,hr_system
+AW00-267,AW00,Employee 267,Application Specialist,,,2009-02-16,,2014-06-30,,hr_system
+AW00-268,AW00,Employee 268,Application Specialist,,,2009-02-03,,2014-06-30,,hr_system
+AW00-269,AW00,Employee 269,Application Specialist,,,2009-01-11,,2014-06-30,,hr_system
+AW00-270,AW00,Employee 270,Database Administrator,,,2009-01-17,,2014-06-30,,hr_system
+AW00-271,AW00,Employee 271,Database Administrator,,,2009-01-22,,2014-06-30,,hr_system
+AW00-272,AW00,Employee 272,Application Specialist,,,2008-12-23,,2014-06-30,,hr_system
+AW00-273,AW00,Employee 273,Vice President of Sales,,,2011-02-15,,2014-06-30,,hr_system
+AW00-274,AW00,Employee 274,North American Sales Manager,,,2011-01-04,,2014-06-30,,hr_system
+AW00-275,AW00,Employee 275,Sales Representative,,,2011-05-31,,2014-06-30,,hr_system
+AW00-276,AW00,Employee 276,Sales Representative,,,2011-05-31,,2014-06-30,,hr_system
+AW00-277,AW00,Employee 277,Sales Representative,,,2011-05-31,,2014-06-30,,hr_system
+AW00-278,AW00,Employee 278,Sales Representative,,,2011-05-31,,2014-06-30,,hr_system
+AW00-279,AW00,Employee 279,Sales Representative,,,2011-05-31,,2014-06-30,,hr_system
+AW00-280,AW00,Employee 280,Sales Representative,,,2011-05-31,,2014-06-30,,hr_system
+AW00-281,AW00,Employee 281,Sales Representative,,,2011-05-31,,2014-06-30,,hr_system
+AW00-282,AW00,Employee 282,Sales Representative,,,2011-05-31,,2014-06-30,,hr_system
+AW00-283,AW00,Employee 283,Sales Representative,,,2011-05-31,,2014-06-30,,hr_system
+AW00-284,AW00,Employee 284,Sales Representative,,,2012-09-30,,2014-06-30,,hr_system
+AW00-285,AW00,Employee 285,Pacific Sales Manager,,,2013-03-14,,2014-06-30,,hr_system
+AW00-286,AW00,Employee 286,Sales Representative,,,2013-05-30,,2014-06-30,,hr_system
+AW00-287,AW00,Employee 287,European Sales Manager,,,2012-04-16,,2014-06-30,,hr_system
+AW00-288,AW00,Employee 288,Sales Representative,,,2013-05-30,,2014-06-30,,hr_system
+AW00-289,AW00,Employee 289,Sales Representative,,,2012-05-30,,2014-06-30,,hr_system
+AW00-290,AW00,Employee 290,Sales Representative,,,2012-05-30,,2014-06-30,,hr_system

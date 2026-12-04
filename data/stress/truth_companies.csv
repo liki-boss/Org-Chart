@@ -1,0 +1,121 @@
+company_id,industry,true_headcount,observed_active
+S0000,Retail,250,200
+S0001,Fintech,211,149
+S0002,Healthcare,218,126
+S0003,Fintech,456,293
+S0004,Healthcare,188,128
+S0005,Software,184,100
+S0006,Healthcare,154,126
+S0007,Education,147,101
+S0008,Software,155,126
+S0009,Logistics,228,173
+S0010,Logistics,320,248
+S0011,Banking,601,328
+S0012,Logistics,144,100
+S0013,Education,279,148
+S0014,Retail,140,100
+S0015,Retail,236,147
+S0016,Education,174,146
+S0017,Fintech,194,158
+S0018,Mining,204,114
+S0019,Professional Services,169,134
+S0020,Logistics,151,123
+S0021,Logistics,250,155
+S0022,Manufacturing,275,208
+S0023,Education,228,177
+S0024,Logistics,270,172
+S0025,Healthcare,244,184
+S0026,Software,540,346
+S0027,Retail,144,100
+S0028,Retail,914,730
+S0029,Software,210,143
+S0030,Mining,328,166
+S0031,Banking,238,146
+S0032,Healthcare,155,111
+S0033,Logistics,160,102
+S0034,Software,324,258
+S0035,Logistics,153,109
+S0036,Software,787,612
+S0037,Fintech,162,100
+S0038,Education,303,233
+S0039,Banking,229,147
+S0040,Banking,195,129
+S0041,Professional Services,317,233
+S0042,Software,149,121
+S0043,Mining,729,520
+S0044,Manufacturing,168,124
+S0045,Banking,265,159
+S0046,Fintech,165,100
+S0047,Software,249,168
+S0048,Logistics,181,135
+S0049,Mining,458,266
+S0050,Education,198,153
+S0051,Professional Services,203,164
+S0052,Manufacturing,269,153
+S0053,Education,281,217
+S0054,Fintech,252,189
+S0055,Professional Services,145,100
+S0056,Retail,167,100
+S0057,Education,334,238
+S0058,Banking,273,161
+S0059,Manufacturing,257,147
+S0060,Logistics,172,126
+S0061,Professional Services,1503,1053
+S0062,Logistics,400,275
+S0063,Professional Services,162,100
+S0064,Software,153,100
+S0065,Software,147,106
+S0066,Professional Services,238,143
+S0067,Manufacturing,158,122
+S0068,Software,146,103
+S0069,Software,198,132
+S0070,Banking,221,128
+S0071,Retail,184,113
+S0072,Healthcare,321,212
+S0073,Retail,363,220
+S0074,Software,161,127
+S0075,Fintech,212,122
+S0076,Software,253,179
+S0077,Retail,1162,785
+S0078,Banking,166,128
+S0079,Healthcare,152,100
+S0080,Logistics,171,116
+S0081,Manufacturing,167,113
+S0082,Banking,353,248
+S0083,Banking,218,154
+S0084,Healthcare,161,114
+S0085,Education,142,100
+S0086,Professional Services,152,119
+S0087,Professional Services,213,144
+S0088,Manufacturing,181,135
+S0089,Retail,161,100
+S0090,Retail,272,209
+S0091,Retail,264,152
+S0092,Banking,217,147
+S0093,Fintech,253,160
+S0094,Healthcare,165,129
+S0095,Mining,253,155
+S0096,Professional Services,253,180
+S0097,Logistics,162,115
+S0098,Retail,192,125
+S0099,Manufacturing,266,143
+S0100,Retail,161,100
+S0101,Banking,275,199
+S0102,Software,193,145
+S0103,Professional Services,160,106
+S0104,Fintech,187,141
+S0105,Retail,163,100
+S0106,Fintech,205,138
+S0107,Professional Services,275,196
+S0108,Retail,198,103
+S0109,Banking,345,223
+S0110,Manufacturing,713,583
+S0111,Manufacturing,222,157
+S0112,Software,244,163
+S0113,Professional Services,239,146
+S0114,Professional Services,267,149
+S0115,Professional Services,186,117
+S0116,Software,208,151
+S0117,Healthcare,1292,706
+S0118,Mining,176,124
+S0119,Logistics,146,117

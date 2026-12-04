@@ -1,0 +1,521 @@
+company_id,name,domain,industry,hq,country,employee_band,founded
+C0000,Vertex Consulting Pte Ltd,vertexconsulting.sg,Consulting,Singapore,SG,201-500,2020
+C0001,Sakura Transport Group,sakuratransport.com.au,Freight & Logistics,Brisbane,AU,51-200,1998
+C0002,Harvest Outfitters Ltd,harvestoutfitters.co.nz,Retail Apparel,AKL,NZ,201-500,2015
+C0003,Copper Software Holdings,coppersoftware.com.au,Software,Perth,AU,51-200,2023
+C0004,Pinnacle Outfitters Pty. Ltd.,pinnacleoutfitters.com.au,Retail Apparel,Brisbane,AU,201-500,2018
+C0005,Blue Institute Pty Ltd,blueinstitute.com.au,Education Management,MEL,AU,201-500,
+C0006,Basalt Mutual Holdings,basaltmutual.com.au,Banking & Finance,Perth WA,AU,201-500,2015
+C0007,Basalt Industries Holdings,basaltindustries.com.au,Machinery,Greater Melbourne Area,AU,201-500,2020
+C0008,Tidal Manufacturing Pty Ltd,tidalmanufacturing.com.au,Industrial Automation,Brisbane,AU,51-200,2023
+C0009,Granite Express Limited,graniteexpress.co.nz,Warehousing,"Wellington, Wellington, New Zealand",NZ,51-200,2001
+C0010,Wattle & Associates Pte Ltd,wattleassociates.sg,Management Consulting,"Central Region, Singapore",SG,201-500,2019
+C0011,Pacific & Associates Pte. Ltd.,pacificassociates.sg,Professional Services,"Central Region, Singapore",SG,201-500,2003
+C0012,Meridian Freight Pty. Ltd.,meridianfreight.com.au,Warehousing,"Melbourne, Victoria, Australia",AU,201-500,2014
+C0013,Northstar Finance Limited,northstarfinance.com.au,Financial Services,MEL,AU,201-500,
+C0014,Sandstone Pay Group,sandstonepay.sg,Financial Services,"Singapore, Singapore",SG,51-200,2018
+C0015,Basalt Savings Bank Group,basaltsavingsbank.sg,Banking,Singapore,SG,51-200,
+C0016,Basalt Advisory Holdings,basaltadvisory.com.au,Management Consulting,Greater Melbourne Area,AU,51-200,2010
+C0017,Summit Fabrication Group,summitfabrication.com.au,Manufacturing,SYD,AU,51-200,2021
+C0018,Iron & Associates Inc,ironassociates.com,Accounting,"San Francisco, California, United States",US,51-200,1998
+C0019,Atlas Logistics Limited,atlaslogistics.com.au,Freight & Logistics,Greater Sydney Area,AU,51-200,2006
+C0020,Copper Metals Pty Ltd,coppermetals.com.au,Mining,Greater Brisbane Area,AU,51-200,2021
+C0021,Harvest Health Ltd,harvesthealth.co.nz,Hospital & Health Care,Wellington,NZ,201-500,2004
+C0022,Opal Home Ltd,opalhome.co.nz,Consumer Goods,AKL,NZ,51-200,2009
+C0023,Tidal Systems Pty Ltd,tidalsystems.com.au,Computer Software,Greater Perth Area,AU,51-200,2018
+C0024,Meridian Distribution Pty Ltd,meridiandistribution.com.au,Transportation/Trucking/Railroad,Adelaide SA,AU,51-200,2017
+C0025,Nimbus Clinics Inc,nimbusclinics.com,Health Care,Greater Seattle Area,US,51-200,2012
+C0026,Jade Express Holdings,jadeexpress.com.au,Logistics & Supply Chain,"Sydney, New South Wales, Australia",AU,201-500,1981
+C0027,Vertex Academy Group,vertexacademy.com.au,Primary/Secondary Education,Adelaide SA,AU,51-200,2023
+C0028,Vertex Pay NZ Ltd,vertexpay.co.nz,Financial Technology,"Auckland, Auckland, New Zealand",NZ,51-200,
+C0029,Ember Ledger Ltd,emberledger.co.uk,Fintech,Greater London,UK,51-200,
+C0030,Sandstone Hospitals plc,sandstonehospitals.co.uk,Healthcare,Greater London,UK,201-500,2017
+C0031,PT Southern Academy,southernacademy.co.id,Higher Education,DKI Jakarta,ID,201-500,2019
+C0032,Ember Money Limited,embermoney.co.nz,Fintech,"Wellington, New Zealand",NZ,51-200,2023
+C0033,Tasman Group Limited,tasmangroup.com.au,Professional Services,Melbourne,AU,201-500,2017
+C0034,Highline Co Limited,highlineco.com.au,Retail,Adelaide,AU,51-200,
+C0035,Orbit Partners Pty. Ltd.,orbitpartners.com.au,Professional Services,Adelaide,AU,201-500,
+C0036,Silver Distribution Group,silverdistribution.com.au,,Perth,AU,201-500,2016
+C0037,Opal Gold Pty Ltd,opalgold.com.au,Mining,Brisbane,AU,51-200,2013
+C0038,Monsoon Co Holdings,monsoonco.com.au,Apparel & Fashion,"Adelaide, South Australia, Australia",AU,201-500,
+C0039,Ember Pay Limited,emberpay.co.nz,,"Wellington, Wellington, New Zealand",NZ,51-200,
+C0040,Red Medical Ltd,redmedical.co.nz,Health Care,Auckland,NZ,201-500,2016
+C0041,Kestrel Hospitals Pty. Ltd.,kestrelhospitals.com.au,Medical Practice,Greater Perth Area,AU,501-1000,2018
+C0042,Orbit Digital Pty Ltd,orbitdigital.com.au,Internet,Brisbane,AU,201-500,2014
+C0043,Echo Manufacturing Limited,echomanufacturing.com.au,Machinery,Greater Perth Area,AU,201-500,
+C0044,Atlas Co NZ Ltd,atlasco.co.nz,Retail,"Auckland, Auckland, New Zealand",NZ,201-500,1985
+C0045,Pacific Health Limited,pacifichealth.com.au,Hospital & Health Care,SYD,AU,201-500,1976
+C0046,Eucalypt Labs Pte. Ltd.,eucalyptlabs.sg,Internet,"Central Region, Singapore",SG,201-500,2008
+C0047,Summit Institute Pvt Ltd,summitinstitute.in,Primary/Secondary Education,Mumbai,IN,201-500,2007
+C0048,Pinnacle Labs Pte. Ltd.,pinnaclelabs.sg,Information Technology & Services,"Central Region, Singapore",SG,201-500,
+C0049,Silver Engineering Pty Ltd,silverengineering.com.au,Machinery,"Sydney, AU",AU,201-500,2022
+C0050,Clear College Pty Ltd,clearcollege.com.au,Primary/Secondary Education,Greater Melbourne Area,AU,201-500,2020
+C0051,Clear Academy Group,clearacademy.com.au,Higher Education,Greater Perth Area,AU,201-500,2009
+C0052,Southern Analytics Group,southernanalytics.com.au,Software,Greater Brisbane Area,AU,201-500,2015
+C0053,Pinnacle Advisory Pty. Ltd.,pinnacleadvisory.com.au,Consulting,SYD,AU,51-200,2016
+C0054,Blue Distribution Group,bluedistribution.com.au,Freight & Logistics,Greater Brisbane Area,AU,51-200,2017
+C0055,Orbit Express Pty. Ltd.,orbitexpress.com.au,Freight & Logistics,"Perth, Western Australia, Australia",AU,51-200,
+C0056,Sakura Minerals Limited,sakuraminerals.com.au,Mining & Resources,Greater Perth Area,AU,51-200,2022
+C0057,Coral & Associates Group,coralassociates.com.au,Management Consulting,"Adelaide, South Australia, Australia",AU,51-200,2023
+C0058,Pacific Gold Pty Ltd,pacificgold.com.au,Mining & Resources,Perth WA,AU,51-200,2017
+C0059,Eucalypt Metals Holdings,eucalyptmetals.com.au,Mining,Perth,AU,51-200,2016
+C0060,Clear Banking Group Group,clearbankinggroup.com.au,Financial Services,"Adelaide, South Australia, Australia",AU,51-200,2008
+C0061,Blue Hospitals Group,bluehospitals.com.au,Medical Practice,"Adelaide, South Australia, Australia",AU,51-200,2000
+C0062,Kestrel Money LLC,kestrelmoney.com,Financial Services,"Seattle, Washington, United States",US,201-500,
+C0063,Saltwater Distribution Holdings,saltwaterdistribution.com.au,Warehousing,Brisbane QLD,AU,201-500,
+C0064,Southern Cloud Pte Ltd,southerncloud.sg,SaaS,"Singapore, Singapore",SG,201-500,2023
+C0065,Ember Data Corp,emberdata.com,Computer Software,"Seattle, WA",US,51-200,2018
+C0066,Kestrel Group Pty Ltd,kestrelgroup.com.au,Professional Services,Perth,AU,201-500,2006
+C0067,Red Co Pty Ltd,redco.com.au,Retail Apparel,"Adelaide, South Australia, Australia",AU,51-200,2015
+C0068,Granite Works Pty Ltd,graniteworks.com.au,Manufacturing,Greater Brisbane Area,AU,51-200,2011
+C0069,Saltwater Logistics Limited,saltwaterlogistics.com.au,Transportation/Trucking/Railroad,Perth WA,AU,201-500,2010
+C0070,Monsoon Partners Inc.,monsoonpartners.com,Accounting,NYC,US,51-200,2003
+C0071,Pacific Fabrication Pty Ltd,pacificfabrication.com.au,Industrial Automation,Adelaide,AU,201-500,
+C0072,Lumen Minerals Limited,lumenminerals.com.au,Mining,"Perth, Western Australia, Australia",AU,51-200,2017
+C0073,Coral Software Limited,coralsoftware.com.au,Internet,Perth WA,AU,51-200,2012
+C0074,Coral Data Pty Ltd,coraldata.com.au,SaaS,"Melbourne, Victoria, Australia",AU,201-500,
+C0075,Sakura Resources Pty. Ltd.,sakuraresources.com.au,Mining & Resources,Greater Brisbane Area,AU,51-200,2020
+C0076,Copper Home Ltd,copperhome.co.nz,Consumer Goods,"Auckland, New Zealand",NZ,201-500,2020
+C0077,Quartz Hospitals Inc,quartzhospitals.com,Healthcare,"Seattle, WA",US,201-500,
+C0078,Bright Software Group,brightsoftware.com.au,Software,"Perth, Western Australia, Australia",AU,201-500,
+C0079,Copper Manufacturing Group,coppermanufacturing.com.au,Industrial Automation,Sydney NSW,AU,51-200,
+C0080,Coral Gold Pty. Ltd.,coralgold.com.au,Mining & Resources,"Brisbane, Queensland, Australia",AU,51-200,2023
+C0081,Jade Ledger Pte. Ltd.,jadeledger.sg,Fintech,"Central Region, Singapore",SG,201-500,2019
+C0082,Lotus Lending JSC,lotuslending.vn,Fintech,"Hanoi, Vietnam",VN,201-500,2012
+C0083,Orbit Grammar School K.K.,orbitgrammarschool.jp,Education Management,Tokyo,JP,201-500,2017
+C0084,Tasman College Ltd,tasmancollege.co.nz,Education,"Wellington, Wellington, New Zealand",NZ,51-200,2016
+C0085,Outback Metals Group,outbackmetals.com.au,Mining & Resources,Perth,AU,201-500,2021
+C0086,Kestrel AI Pty Ltd,kestrelai.com.au,Internet,Greater Sydney Area,AU,201-500,2018
+C0087,Clear Apparel Pty. Ltd.,clearapparel.com.au,Consumer Goods,Brisbane,AU,201-500,2007
+C0088,Lotus Engineering Limited,lotusengineering.com.au,Machinery,"Adelaide, South Australia, Australia",AU,201-500,
+C0089,Bright Minerals Holdings,brightminerals.com.au,Mining,Brisbane,AU,201-500,2022
+C0090,Saltwater Data Ltd,saltwaterdata.co.nz,Software,"Wellington, New Zealand",NZ,201-500,2020
+C0091,Opal Learning Group,opallearning.sg,Higher Education,"Central Region, Singapore",SG,201-500,
+C0092,Saltwater Advisory Inc,saltwateradvisory.com,Consulting,NYC,US,201-500,2018
+C0093,Nimbus Gold Limited,nimbusgold.com.au,Resources,Perth,AU,51-200,2019
+C0094,Harbour Industries Pty Ltd,harbourindustries.com.au,Industrial Automation,Greater Sydney Area,AU,201-500,1967
+C0095,Summit Labs Limited,summitlabs.com.au,Computer Software,Greater Perth Area,AU,201-500,1977
+C0096,Bright Co Limited,brightco.co.nz,Retail,Auckland,NZ,201-500,
+C0097,Northstar Works Group,northstarworks.com.au,Building Materials,"Perth, Western Australia, Australia",AU,201-500,2015
+C0098,Quartz Engineering Pty Ltd,quartzengineering.com.au,Machinery,Adelaide,AU,501-1000,
+C0099,Iron Capital Group,ironcapital.sg,Fintech,"Singapore, Singapore",SG,201-500,2021
+C0100,Outback Hospitals Limited,outbackhospitals.com.au,Medical Practice,SYD,AU,201-500,
+C0101,Sandstone Gold Holdings,sandstonegold.com.au,,"Perth, Western Australia, Australia",AU,51-200,2019
+C0102,Atlas Capital Corp,atlascapital.com,Payments,"Seattle, Washington, United States",US,51-200,
+C0103,Outback Freight Limited,outbackfreight.com.au,Logistics & Supply Chain,Greater Perth Area,AU,201-500,2021
+C0104,Jade Consulting Group,jadeconsulting.com.au,,Melbourne,AU,201-500,
+C0105,Red Logistics Pty Ltd,redlogistics.com.au,Warehousing,Greater Perth Area,AU,201-500,2013
+C0106,"Lumen Money Co., Ltd",lumenmoney.vn,Financial Services,Hanoi,VN,51-200,2020
+C0107,Tasman Gold Limited,tasmangold.com.au,Mining & Metals,"Brisbane, Queensland, Australia",AU,201-500,2022
+C0108,Highline Mining Pty. Ltd.,highlinemining.com.au,Mining & Resources,Brisbane QLD,AU,201-500,2021
+C0109,Highline Systems Tbk,highlinesystems.co.id,Internet,Jakarta,ID,201-500,2013
+C0110,Monsoon Consulting Limited,monsoonconsulting.co.nz,,"Auckland, Auckland, New Zealand",NZ,201-500,2017
+C0111,Tidal Apparel Pty. Ltd.,tidalapparel.com.au,Retail,"Melbourne, Victoria, Australia",AU,51-200,2023
+C0112,Kauri Labs Private Limited,kaurilabs.in,Internet,Mumbai Metropolitan Region,IN,201-500,
+C0113,Wattle Group Ltd,wattlegroup.co.nz,Professional Services,"Auckland, New Zealand",NZ,201-500,2022
+C0114,Copper Freight Pty Ltd,copperfreight.com.au,Warehousing,Perth,AU,51-200,2020
+C0115,Saltwater Minerals Pty. Ltd.,saltwaterminerals.com.au,Mining & Resources,"Brisbane, Queensland, Australia",AU,201-500,2012
+C0116,Kestrel Data Group,kestreldata.com.au,SaaS,SYD,AU,51-200,2022
+C0117,Iron Industries Holdings,ironindustries.com.au,Manufacturing,Melbourne VIC,AU,51-200,1997
+C0118,Lotus Works Pty Ltd,lotusworks.com.au,Machinery,Brisbane QLD,AU,51-200,2020
+C0119,Wattle Digital Inc.,wattledigital.jp,SaaS,東京都,JP,201-500,2007
+C0120,Blue Systems Limited,bluesystems.com.au,Software,"Adelaide, South Australia, Australia",AU,501-1000,
+C0121,Echo Co Pty Ltd,echoco.com.au,Retail Apparel,Perth,AU,201-500,
+C0122,Coral Distribution Pty Ltd,coraldistribution.com.au,Transportation/Trucking/Railroad,Adelaide,AU,201-500,2017
+C0123,Monsoon & Associates Pty Ltd,monsoonassociates.com.au,Accounting,Brisbane QLD,AU,201-500,
+C0124,Tidal Pay Ltd,tidalpay.co.uk,,"London, UK",UK,51-200,2022
+C0125,Iron Distribution Pty. Ltd.,irondistribution.com.au,Warehousing,Melbourne,AU,201-500,
+C0126,Coral Financial Pty Ltd,coralfinancial.com.au,Financial Services,"Adelaide, South Australia, Australia",AU,51-200,2018
+C0127,Tasman Care Pty Ltd,tasmancare.com.au,Healthcare,"Adelaide, South Australia, Australia",AU,201-500,2014
+C0128,Echo Academy Pty. Ltd.,echoacademy.com.au,Education Management,Adelaide,AU,201-500,2009
+C0129,Kauri Advisory Pte. Ltd.,kauriadvisory.sg,Professional Services,"Central Region, Singapore",SG,201-500,1996
+C0130,Orbit Health Pty Ltd,orbithealth.com.au,Hospital & Health Care,Greater Brisbane Area,AU,201-500,2014
+C0131,Nimbus Home Limited,nimbushome.com.au,Retail,Perth,AU,1001-5000,
+C0132,Harvest Data Group,harvestdata.sg,Software,Singapore,SG,201-500,2022
+C0133,Pacific Logistics Group,pacificlogistics.com.au,Warehousing,Adelaide SA,AU,201-500,2017
+C0134,Opal Transport Pty. Ltd.,opaltransport.com.au,Transportation/Trucking/Railroad,Perth WA,AU,201-500,2008
+C0135,Granite Apparel Limited,graniteapparel.com.au,Apparel & Fashion,"Brisbane, Queensland, Australia",AU,51-200,2014
+C0136,PT Nimbus Manufacturing,nimbusmanufacturing.co.id,Machinery,DKI Jakarta,ID,51-200,2012
+C0137,Lotus Care Pte. Ltd.,lotuscare.sg,Medical Practice,"Central Region, Singapore",SG,51-200,
+C0138,Highline Analytics Private Limited,highlineanalytics.in,SaaS,Bangalore,IN,51-200,
+C0139,Clear Data Pty. Ltd.,cleardata.com.au,Information Technology & Services,Melbourne,AU,201-500,2012
+C0140,Saltwater Ledger Ltd,saltwaterledger.co.uk,Financial Services,Greater London,UK,201-500,2022
+C0141,Summit Outfitters Pty Ltd,summitoutfitters.com.au,Retail,Adelaide,AU,201-500,2013
+C0142,Northstar Metals Pty. Ltd.,northstarmetals.com.au,Mining & Resources,Greater Brisbane Area,AU,51-200,2015
+C0143,Eucalypt Industries Holdings,eucalyptindustries.com.au,Machinery,Sydney,AU,201-500,2014
+C0144,Summit Freight Pty Ltd,summitfreight.com.au,Warehousing,Greater Brisbane Area,AU,51-200,2022
+C0145,Clear Health Technologies,clearhealth.in,Medical Practice,Bengaluru,IN,201-500,2007
+C0146,Summit Apparel Group,summitapparel.com.au,Consumer Goods,"Perth, Western Australia, Australia",AU,501-1000,2020
+C0147,Kestrel Gold Pty Ltd,kestrelgold.com.au,Resources,Greater Brisbane Area,AU,51-200,2017
+C0148,Vertex Digital Limited,vertexdigital.com.au,Computer Software,Greater Brisbane Area,AU,201-500,1995
+C0149,Vertex Engineering Limited,vertexengineering.co.nz,Manufacturing,"Wellington, New Zealand",NZ,51-200,2007
+C0150,Kauri Works NZ Ltd,kauriworks.co.nz,Industrial Automation,"Auckland, Auckland, New Zealand",NZ,201-500,2020
+C0151,Red Advisory Pty Ltd,redadvisory.com.au,Management Consulting,Brisbane,AU,51-200,2010
+C0152,Outback Express Pty. Ltd.,outbackexpress.com.au,Freight & Logistics,"Adelaide, South Australia, Australia",AU,201-500,
+C0153,Blue Labs Pty. Ltd.,bluelabs.com.au,Computer Software,Brisbane QLD,AU,201-500,2020
+C0154,Clear Care Pty. Ltd.,clearcare.com.au,Healthcare,MEL,AU,51-200,2014
+C0155,Kauri Bank Pty Ltd,kauribank.com.au,Banking,Greater Sydney Area,AU,51-200,2008
+C0156,Clear Grammar School Holdings,cleargrammarschool.com.au,Education Management,"Sydney, New South Wales, Australia",AU,51-200,2016
+C0157,Bright Distribution Group,brightdistribution.com.au,Logistics & Supply Chain,Perth WA,AU,51-200,1990
+C0158,Saltwater Cloud Pty. Ltd.,saltwatercloud.com.au,Internet,Perth,AU,201-500,2004
+C0159,Red Analytics Group,redanalytics.sg,Computer Software,Singapore,SG,51-200,2019
+C0160,Cobalt Partners LLC,cobaltpartners.com,Management Consulting,"Austin, Texas, United States",US,201-500,2013
+C0161,Iron Institute plc,ironinstitute.co.uk,Education Management,"London, England, United Kingdom",UK,51-200,
+C0162,Red Banking Group Group,redbankinggroup.sg,Investment Banking,"Singapore, Singapore",SG,201-500,2018
+C0163,Cobalt Group Pty Ltd,cobaltgroup.com.au,Consulting,Adelaide,AU,201-500,2017
+C0164,Outback Pay Pvt Ltd,outbackpay.in,,"Pune, Maharashtra, India",IN,201-500,2006
+C0165,Harbour Transport NZ Ltd,harbourtransport.co.nz,Freight & Logistics,"Auckland, Auckland, New Zealand",NZ,201-500,
+C0166,Nimbus Fabrication Holdings,nimbusfabrication.com.au,Manufacturing,"Melbourne, Victoria, Australia",AU,51-200,
+C0167,Blue Group plc,bluegroup.co.uk,Professional Services,"London, UK",UK,51-200,2016
+C0168,Outback Apparel Pty. Ltd.,outbackapparel.com.au,Retail,Brisbane,AU,501-1000,2017
+C0169,Cobalt Living Pty. Ltd.,cobaltliving.com.au,Consumer Goods,MEL,AU,201-500,2015
+C0170,Outback Money Holdings,outbackmoney.com.au,Payments,Adelaide,AU,201-500,2017
+C0171,Tidal Outfitters Holdings,tidaloutfitters.com.au,Retail,"Adelaide, South Australia, Australia",AU,201-500,2010
+C0172,Lotus Analytics Private Limited,lotusanalytics.in,Software,Pune,IN,51-200,
+C0173,Lumen Institute Limited,lumeninstitute.com.au,,SYD,AU,51-200,2022
+C0174,Basalt Digital LLC,basaltdigital.com,Computer Software,"Seattle, WA",US,201-500,2014
+C0175,Jade Mutual Inc.,jademutual.jp,Financial Services,Tokyo,JP,201-500,2017
+C0176,Highline Money Inc,highlinemoney.com,Financial Services,NYC,US,51-200,2018
+C0177,Monsoon Transport Ltd,monsoontransport.co.nz,Warehousing,Auckland,NZ,201-500,2016
+C0178,Eucalypt Financial LLC,eucalyptfinancial.com,Investment Banking,"San Francisco, CA",US,501-1000,2021
+C0179,Opal Minerals Holdings,opalminerals.com.au,Resources,Greater Brisbane Area,AU,51-200,2023
+C0180,Banksia AI Holdings,banksiaai.com.au,SaaS,Melbourne VIC,AU,51-200,2014
+C0181,Kauri Fabrication Holdings,kaurifabrication.com.au,Industrial Automation,Adelaide,AU,201-500,2020
+C0182,Opal Consulting Limited,opalconsulting.com.au,Professional Services,"Brisbane, Queensland, Australia",AU,51-200,1993
+C0183,Blue Apparel Group,blueapparel.com.au,Apparel & Fashion,Perth WA,AU,201-500,
+C0184,Southern Works Pty. Ltd.,southernworks.com.au,Building Materials,Adelaide,AU,201-500,2020
+C0185,Tasman Partners Group,tasmanpartners.sg,Accounting,SG,SG,51-200,
+C0186,Sakura Industries Pty Ltd,sakuraindustries.com.au,,Perth,AU,201-500,2021
+C0187,Iron Finance Group,ironfinance.com.au,Financial Technology,"Adelaide, South Australia, Australia",AU,201-500,
+C0188,Orbit Gold Group,orbitgold.com.au,Resources,Greater Brisbane Area,AU,51-200,2021
+C0189,Ember Living Holdings,emberliving.com.au,Retail,"Sydney, AU",AU,501-1000,2009
+C0190,Echo Fabrication Pty Ltd,echofabrication.com.au,Machinery,"Melbourne, Victoria, Australia",AU,201-500,2009
+C0191,Southern Industries Holdings,southernindustries.com.au,Manufacturing,"Sydney, New South Wales, Australia",AU,51-200,2007
+C0192,Wattle Works Holdings,wattleworks.com.au,Manufacturing,Adelaide,AU,51-200,
+C0193,Kauri Academy Inc.,kauriacademy.com,Education,Austin,US,201-500,
+C0194,Sakura Data Pty Ltd,sakuradata.com.au,Software,Greater Melbourne Area,AU,201-500,2017
+C0195,Sandstone Express Holdings,sandstoneexpress.com.au,Logistics & Supply Chain,Melbourne VIC,AU,501-1000,2023
+C0196,Atlas Financial Pvt Ltd,atlasfinancial.in,Banking & Finance,"Hyderabad, Telangana, India",IN,201-500,2008
+C0197,Summit Lending Limited,summitlending.co.uk,Fintech,London,UK,201-500,2015
+C0198,Harbour Health Holdings,harbourhealth.com.au,Healthcare,Adelaide,AU,201-500,
+C0199,"Highline Health Co., Ltd.",highlinehealth.jp,,Tokyo,JP,201-500,2019
+C0200,Quartz Living Pty Ltd,quartzliving.com.au,Retail,Greater Brisbane Area,AU,201-500,2023
+C0201,Red Care Group,redcare.sg,Health Care,"Central Region, Singapore",SG,201-500,2008
+C0202,Monsoon Living Holdings,monsoonliving.com.au,Consumer Goods,"Sydney, AU",AU,201-500,2021
+C0203,Harvest Metals Holdings,harvestmetals.com.au,Mining & Metals,Perth,AU,201-500,1992
+C0204,Southern Consulting Ltd,southernconsulting.co.nz,Accounting,Wellington,NZ,201-500,
+C0205,Blue Money Ltd,bluemoney.co.uk,Fintech,London,UK,201-500,2021
+C0206,Coral Freight Holdings,coralfreight.com.au,Logistics & Supply Chain,Perth WA,AU,201-500,2022
+C0207,Highline Hospitals Limited,highlinehospitals.com.au,Healthcare,"Adelaide, South Australia, Australia",AU,201-500,2022
+C0208,Quartz Retail Group,quartzretail.com.au,Apparel & Fashion,Brisbane QLD,AU,51-200,2004
+C0209,Wattle Metals Pty Ltd,wattlemetals.com.au,Mining & Metals,Perth,AU,51-200,
+C0210,Jade Money Pty Ltd,jademoney.com.au,Financial Technology,Sydney NSW,AU,201-500,2010
+C0211,Cobalt Resources Group,cobaltresources.com.au,Mining,Greater Perth Area,AU,201-500,
+C0212,Nimbus Grammar School Holdings,nimbusgrammarschool.com.au,Education Management,Sydney NSW,AU,201-500,2003
+C0213,Clear Minerals Holdings,clearminerals.com.au,Mining & Resources,Greater Perth Area,AU,51-200,2011
+C0214,Monsoon Learning Pty Ltd,monsoonlearning.com.au,Education Management,Greater Brisbane Area,AU,201-500,1997
+C0215,Quartz Advisory Ltd,quartzadvisory.co.nz,Accounting,"Wellington, New Zealand",NZ,201-500,2022
+C0216,Vertex Hospitals Corp,vertexhospitals.com,Healthcare,Greater Seattle Area,US,201-500,2022
+C0217,Echo Institute Pte. Ltd.,echoinstitute.sg,Higher Education,"Singapore, Singapore",SG,51-200,1975
+C0218,Pinnacle Industries Group,pinnacleindustries.com.au,Building Materials,Greater Brisbane Area,AU,201-500,
+C0219,Saltwater Mining Group,saltwatermining.com.au,Mining & Resources,Brisbane QLD,AU,51-200,2020
+C0220,Wattle Banking Group LLC,wattlebankinggroup.com,,"San Francisco, California, United States",US,51-200,2023
+C0221,Summit Transport Pty. Ltd.,summittransport.com.au,Transportation/Trucking/Railroad,Perth WA,AU,201-500,
+C0222,PT Sakura Analytics,sakuraanalytics.co.id,Information Technology & Services,Jakarta,ID,51-200,2014
+C0223,Harvest Hospitals K.K.,harvesthospitals.jp,Health Care,Tokyo,JP,201-500,
+C0224,Opal Cloud Pty. Ltd.,opalcloud.com.au,,Greater Brisbane Area,AU,51-200,2010
+C0225,Bright Hospitals Pvt Ltd,brighthospitals.in,,Pune,IN,201-500,2008
+C0226,Cobalt Digital Private Limited,cobaltdigital.in,Computer Software,"Hyderabad, Telangana, India",IN,201-500,2009
+C0227,Kauri Medical Private Limited,kaurimedical.in,Healthcare,Bangalore Urban,IN,201-500,2014
+C0228,Ember Retail Pty Ltd,emberretail.com.au,Retail,Adelaide,AU,51-200,2013
+C0229,Summit & Associates Group,summitassociates.com.au,Consulting,"Perth, Western Australia, Australia",AU,201-500,2015
+C0230,Bright Lending Pty Ltd,brightlending.com.au,Financial Technology,"Perth, Western Australia, Australia",AU,51-200,1989
+C0231,Granite Pay Limited,granitepay.com.au,,"Sydney, AU",AU,201-500,
+C0232,Highline Living Limited,highlineliving.com.au,Retail,Sydney NSW,AU,51-200,
+C0233,Cobalt Hospitals Private Limited,cobalthospitals.in,Healthcare,"Mumbai, Maharashtra, India",IN,51-200,2012
+C0234,Northstar Systems Inc.,northstarsystems.jp,Software,東京都,JP,201-500,1997
+C0235,Saltwater Resources Group,saltwaterresources.com.au,Resources,"Perth, Western Australia, Australia",AU,201-500,2004
+C0236,Echo Consulting Limited,echoconsulting.com.au,Professional Services,"Adelaide, South Australia, Australia",AU,201-500,2003
+C0237,Sandstone Learning Inc,sandstonelearning.com,Primary/Secondary Education,NYC,US,201-500,2017
+C0238,Meridian Fabrication Pty. Ltd.,meridianfabrication.com.au,Machinery,"Melbourne, Victoria, Australia",AU,201-500,2023
+C0239,Monsoon Labs Group,monsoonlabs.sg,Internet,"Central Region, Singapore",SG,201-500,2013
+C0240,Banksia Gold Limited,banksiagold.com.au,Mining & Metals,Brisbane QLD,AU,201-500,2023
+C0241,Kestrel Bank Holdings,kestrelbank.com.au,Investment Banking,Sydney NSW,AU,51-200,2015
+C0242,Northstar Industries Tbk,northstarindustries.co.id,Manufacturing,Jakarta,ID,51-200,2021
+C0243,Kauri Partners Limited,kauripartners.com.au,Management Consulting,"Perth, Western Australia, Australia",AU,51-200,2012
+C0244,Monsoon Home NZ Ltd,monsoonhome.co.nz,,"Wellington, New Zealand",NZ,51-200,2013
+C0245,Atlas AI Technologies,atlasai.in,Software,Pune,IN,201-500,2023
+C0246,Outback Capital Limited,outbackcapital.com.au,Financial Technology,"Adelaide, South Australia, Australia",AU,51-200,2011
+C0247,Ember Financial Inc,emberfinancial.com,Banking & Finance,"Seattle, Washington, United States",US,201-500,2009
+C0248,Clear Consulting Holdings,clearconsulting.com.au,Professional Services,Adelaide,AU,51-200,2010
+C0249,Pacific Institute Inc,pacificinstitute.com,Education,"San Francisco, CA",US,51-200,2015
+C0250,Outback Distribution Limited,outbackdistribution.co.nz,Transportation/Trucking/Railroad,"Wellington, Wellington, New Zealand",NZ,201-500,2018
+C0251,Harbour Learning Pte. Ltd.,harbourlearning.sg,Education,Singapore,SG,201-500,
+C0252,Lumen Gold Pty Ltd,lumengold.com.au,Mining & Resources,Perth WA,AU,201-500,
+C0253,Pacific Money Group,pacificmoney.com.au,Financial Technology,"Sydney, AU",AU,201-500,2022
+C0254,Quartz Financial Limited,quartzfinancial.com.au,Investment Banking,"Adelaide, South Australia, Australia",AU,201-500,2023
+C0255,Saltwater Financial Holdings,saltwaterfinancial.com.au,Banking & Finance,Brisbane,AU,201-500,2017
+C0256,Eucalypt Consulting Pty Ltd,eucalyptconsulting.com.au,Consulting,Greater Sydney Area,AU,201-500,2007
+C0257,Summit Ledger Group,summitledger.com.au,Payments,Melbourne,AU,201-500,2022
+C0258,Southern Finance Pty Ltd,southernfinance.com.au,Payments,"Sydney, New South Wales, Australia",AU,51-200,2015
+C0259,Sakura Academy Pvt Ltd,sakuraacademy.in,Higher Education,Pune,IN,201-500,2005
+C0260,Banksia Consulting Group,banksiaconsulting.com.au,Professional Services,SYD,AU,201-500,2019
+C0261,Pacific Outfitters Pty. Ltd.,pacificoutfitters.com.au,Retail Apparel,"Perth, Western Australia, Australia",AU,51-200,2020
+C0262,Northstar Hospitals Inc.,northstarhospitals.com,Healthcare,NYC,US,201-500,1977
+C0263,Pacific Works Limited,pacificworks.com.au,Machinery,Melbourne VIC,AU,51-200,2008
+C0264,Pinnacle Transport Ltd,pinnacletransport.co.nz,Transportation/Trucking/Railroad,"Auckland, Auckland, New Zealand",NZ,201-500,1966
+C0265,Northstar Distribution Group,northstardistribution.com.au,,Greater Brisbane Area,AU,51-200,
+C0266,Coral Outfitters Limited,coraloutfitters.com.au,Retail,"Adelaide, South Australia, Australia",AU,201-500,2010
+C0267,Kestrel Care Holdings,kestrelcare.com.au,Hospital & Health Care,Adelaide SA,AU,51-200,2017
+C0268,Blue Resources Holdings,blueresources.com.au,Resources,Greater Brisbane Area,AU,201-500,2020
+C0269,Eucalypt Logistics Pty. Ltd.,eucalyptlogistics.com.au,Logistics & Supply Chain,Brisbane QLD,AU,201-500,2010
+C0270,Kestrel Pay Limited,kestrelpay.co.nz,Financial Services,"Wellington, New Zealand",NZ,51-200,2021
+C0271,Kauri Group Pty Ltd,kaurigroup.com.au,Consulting,"Perth, Western Australia, Australia",AU,201-500,1994
+C0272,Silver Analytics plc,silveranalytics.co.uk,Computer Software,"London, UK",UK,201-500,2017
+C0273,Eucalypt Mining Pty Ltd,eucalyptmining.com.au,Mining & Resources,Brisbane QLD,AU,51-200,2016
+C0274,Meridian Care Group,meridiancare.com.au,Healthcare,Sydney,AU,201-500,2021
+C0275,Monsoon Advisory Inc,monsoonadvisory.com,Accounting,NYC,US,51-200,2007
+C0276,Monsoon College Limited,monsooncollege.com.au,Education Management,"Sydney, New South Wales, Australia",AU,201-500,2023
+C0277,Quartz Metals Group,quartzmetals.com.au,Mining & Metals,Perth,AU,201-500,2020
+C0278,Jade Hospitals Private Limited,jadehospitals.in,Healthcare,"Hyderabad, Telangana, India",IN,51-200,2017
+C0279,Iron Digital plc,irondigital.co.uk,Software,London,UK,51-200,2022
+C0280,Iron Ledger Group,ironledger.com.au,,Greater Melbourne Area,AU,201-500,2009
+C0281,Bright Care Pty. Ltd.,brightcare.com.au,Healthcare,Perth,AU,201-500,2019
+C0282,Clear Gold Limited,cleargold.com.au,Mining & Resources,Greater Brisbane Area,AU,51-200,1987
+C0283,"Copper Health Co., Ltd.",copperhealth.jp,Healthcare,Tokyo,JP,51-200,1986
+C0284,Eucalypt Analytics Holdings,eucalyptanalytics.com.au,Information Technology & Services,Perth WA,AU,51-200,2023
+C0285,"Sandstone Money Co., Ltd",sandstonemoney.vn,Financial Technology,Hanoi,VN,201-500,
+C0286,Echo Freight Limited,echofreight.co.nz,Warehousing,"Wellington, Wellington, New Zealand",NZ,51-200,2002
+C0287,Kauri Analytics Limited,kaurianalytics.com.au,,Perth WA,AU,201-500,2018
+C0288,Summit Data Limited,summitdata.com.au,Software,Perth WA,AU,201-500,1993
+C0289,Clear Distribution Pty Ltd,cleardistribution.com.au,Warehousing,Melbourne VIC,AU,201-500,2020
+C0290,Tasman Living Holdings,tasmanliving.com.au,Retail Apparel,Greater Perth Area,AU,201-500,2006
+C0291,Silver Transport Pty. Ltd.,silvertransport.com.au,Logistics & Supply Chain,"Perth, Western Australia, Australia",AU,201-500,2023
+C0292,Orbit Data Group,orbitdata.com.au,SaaS,Greater Sydney Area,AU,201-500,2013
+C0293,Lumen Capital Inc.,lumencapital.jp,Fintech,Tokyo,JP,201-500,2023
+C0294,PT Pinnacle Analytics,pinnacleanalytics.co.id,Internet,"Jakarta Raya, Indonesia",ID,201-500,2013
+C0295,Opal & Associates Pvt Ltd,opalassociates.in,Management Consulting,"Hyderabad, Telangana, India",IN,201-500,
+C0296,Northstar Advisory Ltd,northstaradvisory.co.nz,,"Wellington, Wellington, New Zealand",NZ,201-500,2023
+C0297,Southern Digital Pte Ltd,southerndigital.sg,SaaS,"Central Region, Singapore",SG,51-200,2006
+C0298,Pinnacle Pay Pvt Ltd,pinnaclepay.in,Payments,Pune,IN,51-200,2015
+C0299,Banksia Banking Group Limited,banksiabankinggroup.co.uk,Banking & Finance,London,UK,201-500,2019
+C0300,Echo Mining Group,echomining.com.au,Mining & Resources,Brisbane QLD,AU,201-500,2021
+C0301,Eucalypt Living Holdings,eucalyptliving.com.au,Retail,Sydney,AU,201-500,
+C0302,Orbit Retail Pty Ltd,orbitretail.com.au,Retail,Sydney,AU,51-200,2013
+C0303,Sakura Works Pty Ltd,sakuraworks.com.au,Manufacturing,"Adelaide, South Australia, Australia",AU,51-200,2006
+C0304,Nimbus Outfitters Pty. Ltd.,nimbusoutfitters.com.au,Consumer Goods,Perth WA,AU,51-200,1984
+C0305,Harbour Grammar School Pte. Ltd.,harbourgrammarschool.sg,Education Management,"Central Region, Singapore",SG,501-1000,
+C0306,Southern Express Ltd,southernexpress.co.nz,Warehousing,Auckland,NZ,201-500,2021
+C0307,Copper Learning JSC,copperlearning.vn,Higher Education,"Hanoi, Vietnam",VN,201-500,
+C0308,Ember Bank Group,emberbank.com.au,Financial Services,"Brisbane, Queensland, Australia",AU,201-500,2015
+C0309,Harvest Analytics Group,harvestanalytics.com.au,Internet,Brisbane,AU,201-500,2007
+C0310,Lotus Medical Holdings,lotusmedical.com.au,Medical Practice,Perth,AU,501-1000,2008
+C0311,Pinnacle Digital Limited,pinnacledigital.com.au,Information Technology & Services,"Sydney, New South Wales, Australia",AU,51-200,2010
+C0312,Kestrel Software Holdings,kestrelsoftware.com.au,Computer Software,Melbourne VIC,AU,51-200,2009
+C0313,Blue Transport Holdings,bluetransport.com.au,Warehousing,MEL,AU,201-500,2005
+C0314,Meridian Savings Bank Pvt Ltd,meridiansavingsbank.in,Banking,"Hyderabad, Telangana, India",IN,201-500,2013
+C0315,Blue Ledger NZ Ltd,blueledger.co.nz,Fintech,"Auckland, Auckland, New Zealand",NZ,201-500,2017
+C0316,Red Lending Inc.,redlending.jp,Payments,Tokyo,JP,501-1000,
+C0317,Harbour Analytics Tbk,harbouranalytics.co.id,Software,"Jakarta Raya, Indonesia",ID,51-200,2011
+C0318,Coral Grammar School Holdings,coralgrammarschool.com.au,Higher Education,"Melbourne, Victoria, Australia",AU,201-500,2008
+C0319,Sandstone Digital Corp,sandstonedigital.com,SaaS,"New York, New York, United States",US,201-500,2011
+C0320,Clear Cloud Group,clearcloud.sg,SaaS,"Central Region, Singapore",SG,201-500,2017
+C0321,Wattle Labs NZ Ltd,wattlelabs.co.nz,Internet,"Auckland, Auckland, New Zealand",NZ,201-500,
+C0322,Northstar College Group,northstarcollege.com.au,,MEL,AU,201-500,2000
+C0323,Banksia Mutual Limited,banksiamutual.co.nz,Banking,Wellington,NZ,201-500,2015
+C0324,Basalt Learning Pte. Ltd.,basaltlearning.sg,Education,Singapore,SG,201-500,2017
+C0325,Summit Retail Pty Ltd,summitretail.com.au,Retail,Melbourne,AU,201-500,2013
+C0326,Kestrel Metals Limited,kestrelmetals.com.au,Resources,Brisbane,AU,51-200,
+C0327,Harvest Mining Limited,harvestmining.com.au,Mining,Brisbane,AU,51-200,
+C0328,Pinnacle Consulting Pty Ltd,pinnacleconsulting.com.au,Management Consulting,"Sydney, New South Wales, Australia",AU,201-500,1990
+C0329,Tidal Works Holdings,tidalworks.com.au,Building Materials,"Perth, Western Australia, Australia",AU,201-500,2014
+C0330,Lotus Fabrication Pty. Ltd.,lotusfabrication.com.au,Industrial Automation,"Brisbane, Queensland, Australia",AU,501-1000,2020
+C0331,Kestrel Minerals Pty Ltd,kestrelminerals.com.au,Mining,Perth WA,AU,51-200,2022
+C0332,Silver Clinics Limited,silverclinics.co.uk,Healthcare,"London, England, United Kingdom",UK,201-500,2018
+C0333,Bright Living Pty Ltd,brightliving.com.au,Retail,Sydney NSW,AU,51-200,2014
+C0334,Banksia Outfitters Pty. Ltd.,banksiaoutfitters.com.au,Apparel & Fashion,"Sydney, New South Wales, Australia",AU,51-200,2021
+C0335,Eucalypt Learning Limited,eucalyptlearning.com.au,Education Management,SYD,AU,201-500,
+C0336,Southern Engineering Pty. Ltd.,southernengineering.com.au,Building Materials,SYD,AU,201-500,2023
+C0337,Monsoon Digital Holdings,monsoondigital.com.au,Internet,Brisbane QLD,AU,201-500,
+C0338,Coral Clinics Technologies,coralclinics.in,Medical Practice,Hyderabad,IN,51-200,2019
+C0339,Red AI Technologies,redai.in,SaaS,"Pune, Maharashtra, India",IN,201-500,2018
+C0340,Blue Express Pty Ltd,blueexpress.com.au,,"Melbourne, Victoria, Australia",AU,51-200,2014
+C0341,Silver Co Limited,silverco.com.au,Retail Apparel,Sydney,AU,51-200,2017
+C0342,Lumen Data K.K.,lumendata.jp,Internet,東京都,JP,51-200,2023
+C0343,Sandstone Financial NZ Ltd,sandstonefinancial.co.nz,Banking & Finance,AKL,NZ,51-200,2011
+C0344,Echo Express Group,echoexpress.com.au,Logistics & Supply Chain,Perth,AU,201-500,2001
+C0345,Bright Financial Inc,brightfinancial.com,,"San Francisco, CA",US,51-200,2023
+C0346,Nimbus Works Holdings,nimbusworks.com.au,Manufacturing,SYD,AU,201-500,1998
+C0347,Cobalt College NZ Ltd,cobaltcollege.co.nz,Education,AKL,NZ,51-200,2019
+C0348,Tasman Resources Holdings,tasmanresources.com.au,,Greater Perth Area,AU,51-200,1968
+C0349,Banksia Medical Holdings,banksiamedical.com.au,Hospital & Health Care,Brisbane,AU,201-500,2022
+C0350,Granite Metals Pty Ltd,granitemetals.com.au,Resources,Perth WA,AU,51-200,2008
+C0351,Coral AI Pty Ltd,coralai.com.au,SaaS,"Adelaide, South Australia, Australia",AU,201-500,
+C0352,Banksia Financial LLC,banksiafinancial.com,Investment Banking,New York City Metropolitan Area,US,201-500,2017
+C0353,Wattle Industries Limited,wattleindustries.com.au,Machinery,"Adelaide, South Australia, Australia",AU,51-200,2017
+C0354,Copper Outfitters Limited,copperoutfitters.com.au,Apparel & Fashion,Melbourne VIC,AU,51-200,
+C0355,Atlas Home Limited,atlashome.co.nz,Consumer Goods,"Wellington, Wellington, New Zealand",NZ,201-500,2021
+C0356,Ember Freight Pty. Ltd.,emberfreight.com.au,Freight & Logistics,Adelaide SA,AU,201-500,2012
+C0357,Silver Systems Holdings,silversystems.com.au,Information Technology & Services,Sydney,AU,201-500,1992
+C0358,Clear Analytics Private Limited,clearanalytics.in,Information Technology & Services,"Hyderabad, Telangana, India",IN,201-500,2018
+C0359,Opal Care Pty Ltd,opalcare.com.au,Health Care,Greater Perth Area,AU,201-500,2019
+C0360,Summit Analytics Limited,summitanalytics.co.uk,Internet,London,UK,51-200,2012
+C0361,Blue Care Pty Ltd,bluecare.com.au,Health Care,Brisbane,AU,501-1000,
+C0362,Iron Gold Limited,irongold.com.au,Mining & Resources,Perth WA,AU,51-200,2020
+C0363,Saltwater Software Pty Ltd,saltwatersoftware.com.au,Information Technology & Services,Sydney NSW,AU,51-200,2018
+C0364,Harbour Cloud Holdings,harbourcloud.com.au,SaaS,Greater Brisbane Area,AU,51-200,2020
+C0365,Sakura Group Pty Ltd,sakuragroup.com.au,Professional Services,Greater Melbourne Area,AU,201-500,2020
+C0366,Atlas Engineering Limited,atlasengineering.com.au,Manufacturing,Greater Perth Area,AU,201-500,2020
+C0367,Highline Partners Limited,highlinepartners.com.au,Management Consulting,Adelaide SA,AU,51-200,
+C0368,Cobalt Data Pte Ltd,cobaltdata.sg,Software,"Singapore, Singapore",SG,201-500,2023
+C0369,Nimbus Advisory Technologies,nimbusadvisory.in,Accounting,"Pune, Maharashtra, India",IN,501-1000,2017
+C0370,Cobalt Metals Group,cobaltmetals.com.au,Mining & Metals,"Brisbane, Queensland, Australia",AU,51-200,2018
+C0371,Banksia Apparel Group,banksiaapparel.com.au,Apparel & Fashion,Brisbane,AU,201-500,2023
+C0372,Lumen Living Limited,lumenliving.com.au,Retail,Perth,AU,51-200,1996
+C0373,Saltwater Clinics Pte Ltd,saltwaterclinics.sg,Medical Practice,"Singapore, Singapore",SG,201-500,
+C0374,Granite Grammar School Ltd,granitegrammarschool.co.uk,Higher Education,Greater London,UK,201-500,2009
+C0375,Nimbus Medical Pte. Ltd.,nimbusmedical.sg,Health Care,"Central Region, Singapore",SG,201-500,2019
+C0376,Summit Hospitals NZ Ltd,summithospitals.co.nz,Medical Practice,Wellington,NZ,201-500,2001
+C0377,Tidal Living Limited,tidalliving.com.au,Retail,Perth WA,AU,51-200,2016
+C0378,Blue Freight Holdings,bluefreight.com.au,Logistics & Supply Chain,MEL,AU,201-500,2017
+C0379,Quartz Partners Holdings,quartzpartners.com.au,Accounting,Sydney NSW,AU,201-500,2010
+C0380,Coral Academy Inc,coralacademy.com,Education,"Austin, Texas, United States",US,201-500,2017
+C0381,Lumen & Associates Limited,lumenassociates.com.au,Management Consulting,Sydney NSW,AU,51-200,2016
+C0382,Lumen Finance Inc,lumenfinance.com,Financial Technology,"San Francisco, CA",US,51-200,2004
+C0383,Opal Engineering NZ Ltd,opalengineering.co.nz,Building Materials,Wellington,NZ,201-500,
+C0384,Saltwater Labs Pte Ltd,saltwaterlabs.sg,SaaS,"Central Region, Singapore",SG,201-500,1992
+C0385,Jade Cloud Inc,jadecloud.com,Computer Software,New York City Metropolitan Area,US,201-500,2015
+C0386,Kauri Care NZ Ltd,kauricare.co.nz,Hospital & Health Care,"Auckland, New Zealand",NZ,201-500,
+C0387,Tasman Systems Private Limited,tasmansystems.in,SaaS,Pune,IN,51-200,2004
+C0388,Quartz Resources Holdings,quartzresources.com.au,Mining & Resources,Greater Perth Area,AU,51-200,1998
+C0389,Wattle Cloud Private Limited,wattlecloud.in,Computer Software,Hyderabad,IN,201-500,2013
+C0390,Wattle Minerals Limited,wattleminerals.com.au,Mining,"Brisbane, Queensland, Australia",AU,51-200,2015
+C0391,Jade Logistics Pty Ltd,jadelogistics.com.au,Transportation/Trucking/Railroad,Adelaide,AU,51-200,2020
+C0392,Nimbus Metals Pty Ltd,nimbusmetals.com.au,Mining & Resources,Perth WA,AU,201-500,2022
+C0393,Basalt Software plc,basaltsoftware.co.uk,SaaS,"London, England, United Kingdom",UK,51-200,2021
+C0394,Sakura Health Pvt Ltd,sakurahealth.in,Healthcare,Bombay,IN,51-200,2019
+C0395,Sandstone Academy Limited,sandstoneacademy.com.au,,Brisbane QLD,AU,201-500,2005
+C0396,Orbit Cloud Pty. Ltd.,orbitcloud.com.au,SaaS,Sydney NSW,AU,501-1000,2020
+C0397,Sandstone & Associates JSC,sandstoneassociates.vn,Professional Services,Hanoi,VN,201-500,2016
+C0398,Banksia Cloud Pte Ltd,banksiacloud.sg,SaaS,"Singapore, Singapore",SG,51-200,1985
+C0399,Outback Data Limited,outbackdata.com.au,Software,Greater Brisbane Area,AU,201-500,2001
+C0400,Pacific College Holdings,pacificcollege.com.au,Education,"Adelaide, South Australia, Australia",AU,51-200,2015
+C0401,Clear Transport Pty Ltd,cleartransport.com.au,Transportation/Trucking/Railroad,"Adelaide, South Australia, Australia",AU,51-200,2012
+C0402,Nimbus Ledger Pty. Ltd.,nimbusledger.com.au,Financial Technology,Greater Sydney Area,AU,51-200,
+C0403,Sakura Distribution Limited,sakuradistribution.com.au,Freight & Logistics,Greater Melbourne Area,AU,201-500,2017
+C0404,Blue College Joint Stock Company,bluecollege.vn,Higher Education,"Hanoi, Vietnam",VN,201-500,1966
+C0405,Ember Metals Pty Ltd,embermetals.com.au,Mining & Metals,Brisbane,AU,201-500,2019
+C0406,Ember Care Pvt Ltd,embercare.in,Hospital & Health Care,Mumbai,IN,51-200,
+C0407,Quartz AI Pte. Ltd.,quartzai.sg,Computer Software,Singapore,SG,201-500,2017
+C0408,Tidal Analytics Limited,tidalanalytics.com.au,,Melbourne,AU,201-500,2010
+C0409,Highline Works JSC,highlineworks.vn,Industrial Automation,HCMC,VN,201-500,
+C0410,Coral Finance Ltd,coralfinance.co.nz,Financial Technology,"Auckland, Auckland, New Zealand",NZ,51-200,2013
+C0411,Echo Data Pty Ltd,echodata.com.au,Information Technology & Services,Greater Melbourne Area,AU,201-500,2002
+C0412,Meridian Bank plc,meridianbank.co.uk,Financial Services,London,UK,51-200,2020
+C0413,Cobalt Pay Inc,cobaltpay.com,Financial Technology,"Austin, Texas, United States",US,51-200,2019
+C0414,Vertex Software NZ Ltd,vertexsoftware.co.nz,Information Technology & Services,"Wellington, New Zealand",NZ,201-500,1995
+C0415,Southern Ledger Group,southernledger.com.au,Fintech,"Sydney, New South Wales, Australia",AU,201-500,2001
+C0416,Sakura Engineering Pty Ltd,sakuraengineering.com.au,,SYD,AU,51-200,2012
+C0417,Pacific Cloud Pty. Ltd.,pacificcloud.com.au,Computer Software,Greater Brisbane Area,AU,201-500,2019
+C0418,Quartz Academy Pty Ltd,quartzacademy.com.au,Education,Greater Perth Area,AU,201-500,2020
+C0419,Meridian Engineering Pty. Ltd.,meridianengineering.com.au,,MEL,AU,51-200,1966
+C0420,Blue Living Limited,blueliving.com.au,Retail,MEL,AU,201-500,
+C0421,Lotus Advisory Pte. Ltd.,lotusadvisory.sg,Consulting,"Central Region, Singapore",SG,201-500,2000
+C0422,Sakura Pay Pte. Ltd.,sakurapay.sg,Financial Services,Singapore,SG,201-500,2017
+C0423,Summit Works Holdings,summitworks.com.au,Industrial Automation,Perth,AU,201-500,2014
+C0424,Quartz Money Holdings,quartzmoney.com.au,Financial Technology,Adelaide,AU,201-500,2016
+C0425,Vertex & Associates Pte. Ltd.,vertexassociates.sg,Management Consulting,Singapore,SG,201-500,2017
+C0426,Sandstone Clinics LLC,sandstoneclinics.com,Health Care,Greater Seattle Area,US,201-500,2022
+C0427,Blue Analytics Pty. Ltd.,blueanalytics.com.au,Computer Software,Brisbane QLD,AU,51-200,2014
+C0428,Meridian Home Holdings,meridianhome.com.au,,Adelaide SA,AU,201-500,2020
+C0429,Banksia Systems Pty. Ltd.,banksiasystems.com.au,Information Technology & Services,Brisbane QLD,AU,51-200,2005
+C0430,Jade Transport Group,jadetransport.com.au,Transportation/Trucking/Railroad,Brisbane QLD,AU,201-500,2021
+C0431,Northstar Clinics Technologies,northstarclinics.in,Hospital & Health Care,"Hyderabad, Telangana, India",IN,51-200,2011
+C0432,Southern Capital Pte. Ltd.,southerncapital.sg,Financial Technology,Singapore,SG,51-200,2001
+C0433,Northstar Analytics Group,northstaranalytics.com.au,SaaS,Brisbane QLD,AU,201-500,2005
+C0434,Basalt Resources Holdings,basaltresources.com.au,,Brisbane QLD,AU,201-500,
+C0435,Coral Manufacturing Pty Ltd,coralmanufacturing.com.au,Machinery,"Adelaide, South Australia, Australia",AU,51-200,2023
+C0436,Nimbus Care Pte. Ltd.,nimbuscare.sg,Hospital & Health Care,"Singapore, Singapore",SG,51-200,
+C0437,Wattle Mutual Limited,wattlemutual.com.au,Banking,Melbourne VIC,AU,201-500,2022
+C0438,Tidal & Associates Holdings,tidalassociates.com.au,Professional Services,Adelaide SA,AU,51-200,
+C0439,Lumen Fabrication Group,lumenfabrication.com.au,Building Materials,Adelaide,AU,201-500,2019
+C0440,Bright Manufacturing Pty. Ltd.,brightmanufacturing.com.au,Industrial Automation,"Brisbane, Queensland, Australia",AU,201-500,2010
+C0441,Cobalt Software Holdings,cobaltsoftware.com.au,SaaS,MEL,AU,201-500,2011
+C0442,PT Summit Academy,summitacademy.co.id,Education,DKI Jakarta,ID,501-1000,2017
+C0443,Coral Banking Group Limited,coralbankinggroup.com.au,,Greater Sydney Area,AU,201-500,1975
+C0444,Copper Distribution Pty. Ltd.,copperdistribution.com.au,Logistics & Supply Chain,Perth,AU,201-500,2014
+C0445,Bright Analytics K.K.,brightanalytics.jp,SaaS,東京都,JP,201-500,2014
+C0446,Silver Medical Ltd,silvermedical.co.nz,Medical Practice,"Auckland, New Zealand",NZ,51-200,
+C0447,Sandstone Distribution Holdings,sandstonedistribution.com.au,Warehousing,Greater Perth Area,AU,201-500,2018
+C0448,Bright Labs Joint Stock Company,brightlabs.vn,Software,Thành phố Hồ Chí Minh,VN,51-200,2005
+C0449,Cobalt Cloud Limited,cobaltcloud.com.au,Software,Sydney NSW,AU,201-500,2001
+C0450,Orbit Labs JSC,orbitlabs.vn,SaaS,Hà Nội,VN,51-200,2017
+C0451,Monsoon Money Limited,monsoonmoney.com.au,Payments,SYD,AU,51-200,1966
+C0452,Kestrel Fabrication Limited,kestrelfabrication.co.nz,Industrial Automation,Auckland,NZ,51-200,
+C0453,Iron Fabrication Holdings,ironfabrication.com.au,Industrial Automation,Perth,AU,201-500,2002
+C0454,Summit Co Limited,summitco.co.nz,Apparel & Fashion,Wellington,NZ,51-200,
+C0455,Lotus Living Pty. Ltd.,lotusliving.com.au,Retail Apparel,Greater Sydney Area,AU,201-500,2011
+C0456,Cobalt Freight Group,cobaltfreight.com.au,Logistics & Supply Chain,Brisbane QLD,AU,201-500,2003
+C0457,Vertex Health Pty Ltd,vertexhealth.com.au,Hospital & Health Care,"Perth, Western Australia, Australia",AU,51-200,2017
+C0458,Northstar Fabrication Tbk,northstarfabrication.co.id,Machinery,Jakarta,ID,201-500,2016
+C0459,Orbit Metals Limited,orbitmetals.com.au,Mining,"Brisbane, Queensland, Australia",AU,501-1000,1966
+C0460,Sandstone Apparel Pty. Ltd.,sandstoneapparel.com.au,Apparel & Fashion,"Adelaide, South Australia, Australia",AU,201-500,2018
+C0461,Nimbus Capital Holdings,nimbuscapital.com.au,Payments,"Melbourne, Victoria, Australia",AU,51-200,2005
+C0462,Atlas Pay Group,atlaspay.sg,Financial Services,Singapore,SG,51-200,
+C0463,Blue Mining Group,bluemining.com.au,Mining,"Perth, Western Australia, Australia",AU,51-200,2023
+C0464,Eucalypt Transport Limited,eucalypttransport.com.au,Transportation/Trucking/Railroad,"Adelaide, South Australia, Australia",AU,51-200,2020
+C0465,Summit Mutual LLC,summitmutual.com,Financial Services,"Seattle, WA",US,201-500,1996
+C0466,Clear Metals Limited,clearmetals.com.au,Mining & Metals,Greater Brisbane Area,AU,201-500,
+C0467,Lotus Finance Pte Ltd,lotusfinance.sg,Fintech,"Singapore, Singapore",SG,201-500,2018
+C0468,Kauri Grammar School plc,kaurigrammarschool.co.uk,Higher Education,London,UK,51-200,1994
+C0469,Pacific Partners Pty. Ltd.,pacificpartners.com.au,Management Consulting,Perth,AU,51-200,
+C0470,Copper Minerals Limited,copperminerals.com.au,Mining,Brisbane QLD,AU,201-500,2014
+C0471,Pinnacle Metals Pty. Ltd.,pinnaclemetals.com.au,Mining & Metals,Brisbane,AU,51-200,2022
+C0472,Tidal Transport Pty Ltd,tidaltransport.com.au,Freight & Logistics,Adelaide,AU,51-200,1983
+C0473,Sandstone Logistics Limited,sandstonelogistics.com.au,Logistics & Supply Chain,"Adelaide, South Australia, Australia",AU,201-500,1999
+C0474,Lumen Analytics Limited,lumenanalytics.co.nz,Software,"Wellington, New Zealand",NZ,51-200,1996
+C0475,Southern Partners Pty Ltd,southernpartners.com.au,Accounting,Sydney NSW,AU,201-500,2010
+C0476,Outback Co Holdings,outbackco.com.au,Retail,Sydney NSW,AU,51-200,2010
+C0477,Northstar Medical Corp,northstarmedical.com,Health Care,"Seattle, Washington, United States",US,51-200,2018
+C0478,Opal Analytics Pty Ltd,opalanalytics.com.au,Computer Software,Brisbane,AU,1001-5000,2001
+C0479,Lumen Banking Group JSC,lumenbankinggroup.vn,Banking,"Hanoi, Vietnam",VN,51-200,2015
+C0480,Harbour Medical Limited,harbourmedical.co.uk,Healthcare,"London, UK",UK,201-500,2020
+C0481,Orbit Engineering Group,orbitengineering.com.au,Building Materials,MEL,AU,501-1000,2023
+C0482,Pinnacle Capital Pte. Ltd.,pinnaclecapital.sg,Fintech,"Central Region, Singapore",SG,201-500,1999
+C0483,Jade Data Technologies,jadedata.in,SaaS,"Hyderabad, Telangana, India",IN,51-200,2020
+C0484,Wattle Transport Limited,wattletransport.com.au,,Adelaide,AU,51-200,1983
+C0485,Saltwater Hospitals Pty Ltd,saltwaterhospitals.com.au,Hospital & Health Care,Sydney,AU,51-200,
+C0486,Quartz Minerals Holdings,quartzminerals.com.au,Mining & Metals,"Brisbane, Queensland, Australia",AU,201-500,2018
+C0487,Bright & Associates Technologies,brightassociates.in,Consulting,Bengaluru,IN,201-500,2023
+C0488,Opal Digital Holdings,opaldigital.com.au,Information Technology & Services,Adelaide,AU,201-500,2023
+C0489,Summit Software Pty. Ltd.,summitsoftware.com.au,Internet,"Sydney, AU",AU,201-500,1985
+C0490,Nimbus Data Limited,nimbusdata.co.nz,Internet,"Auckland, New Zealand",NZ,51-200,
+C0491,Eucalypt Manufacturing Group,eucalyptmanufacturing.com.au,Industrial Automation,MEL,AU,201-500,2019
+C0492,Jade & Associates JSC,jadeassociates.vn,Accounting,"Hanoi, Vietnam",VN,51-200,2021
+C0493,Highline Retail Group,highlineretail.com.au,,Adelaide,AU,51-200,1993
+C0494,Kestrel Digital Group,kestreldigital.sg,Computer Software,"Singapore, Singapore",SG,51-200,1998
+C0495,Tasman Hospitals Inc,tasmanhospitals.com,Health Care,Greater Seattle Area,US,201-500,2013
+C0496,Nimbus College Group,nimbuscollege.com.au,Education,Greater Sydney Area,AU,51-200,2020
+C0497,Lumen Mutual Pte. Ltd.,lumenmutual.sg,Banking & Finance,Singapore,SG,201-500,2016
+C0498,Meridian Cloud Inc,meridiancloud.com,SaaS,"Austin, TX",US,1001-5000,2006
+C0499,Opal Manufacturing Limited,opalmanufacturing.com.au,Machinery,Adelaide,AU,201-500,2017
+C0500,Eucalypt Clinics Pte. Ltd.,eucalyptclinics.sg,,"Central Region, Singapore",SG,501-1000,
+C0501,Pacific Express Pty Ltd,pacificexpress.com.au,Warehousing,"Sydney, AU",AU,201-500,2022
+C0502,Tasman AI Group,tasmanai.com.au,Software,Brisbane,AU,201-500,1976
+C0503,Kauri Lending Pty. Ltd.,kaurilending.com.au,Financial Technology,MEL,AU,51-200,1998
+C0504,Wattle Software Pvt Ltd,wattlesoftware.in,Software,Bangalore,IN,51-200,2018
+C0505,Southern Minerals Pty. Ltd.,southernminerals.com.au,Resources,"Perth, Western Australia, Australia",AU,201-500,2002
+C0506,Opal Outfitters Limited,opaloutfitters.com.au,Consumer Goods,Melbourne VIC,AU,201-500,2005
+C0507,Lotus Bank Pty Ltd,lotusbank.com.au,Investment Banking,"Melbourne, Victoria, Australia",AU,51-200,1977
+C0508,Summit Systems Limited,summitsystems.com.au,Information Technology & Services,Greater Brisbane Area,AU,201-500,2004
+C0509,Vertex Medical Pty Ltd,vertexmedical.com.au,Health Care,Perth,AU,201-500,2016
+C0510,Silver Consulting Holdings,silverconsulting.com.au,Consulting,Perth,AU,51-200,
+C0511,Iron Systems Holdings,ironsystems.com.au,Software,Greater Melbourne Area,AU,51-200,2023
+C0512,Harvest Apparel Holdings,harvestapparel.com.au,Apparel & Fashion,Sydney,AU,51-200,2016
+C0513,Harbour Living Pty Ltd,harbourliving.com.au,Retail,Adelaide,AU,51-200,2002
+C0514,Ember Consulting Group,emberconsulting.com.au,Accounting,Sydney,AU,51-200,2022
+C0515,PT Silver Manufacturing,silvermanufacturing.co.id,Building Materials,"Jakarta, Indonesia",ID,51-200,2014
+C0516,"Banksia Care Co., Ltd.",banksiacare.jp,Medical Practice,東京都,JP,51-200,2018
+C0517,Harvest Cloud Group,harvestcloud.sg,SaaS,"Singapore, Singapore",SG,201-500,2021
+C0518,Jade Clinics LLC,jadeclinics.com,Healthcare,"San Francisco, California, United States",US,201-500,1969
+C0519,Kestrel Outfitters Pty Ltd,kestreloutfitters.com.au,Retail,"Perth, Western Australia, Australia",AU,51-200,2016

@@ -1,0 +1,304 @@
+{
+ "adapted": true,
+ "llm": true,
+ "model": "decider_jev.pkl",
+ "sources": {
+  "uk_organogram": {
+   "source": "uk_organogram",
+   "organisations": 4,
+   "records": 1459,
+   "unknown_level_share": 0.1476,
+   "summary": {
+    "records": 1459,
+    "with_true_manager": 1455,
+    "edges": 691,
+    "direct_edges": 51,
+    "indirect_edges": 640,
+    "direct_precision": 0.6471,
+    "direct_lineage_precision": 0.7843,
+    "indirect_precision": 0.3953,
+    "edge_precision": 0.424,
+    "wrong_edges": 398,
+    "wrong_per_100_people": 27.279,
+    "exact_coverage": 0.0227,
+    "lineage_coverage": 0.2014,
+    "abstained_with_true_manager": 765,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "ci95": {
+    "edge_precision": [
+     0.2197,
+     0.7465
+    ],
+    "wrong_per_100_people": [
+     9.0909,
+     36.7131
+    ],
+    "lineage_coverage": [
+     0.1037,
+     0.2692
+    ],
+    "companies": 4
+   },
+   "curve": [
+    {
+     "threshold": 0.5,
+     "edge_precision": 0.3656,
+     "lineage_coverage": 0.2598,
+     "wrong_per_100_people": 44.9623
+    },
+    {
+     "threshold": 0.6,
+     "edge_precision": 0.3766,
+     "lineage_coverage": 0.2591,
+     "wrong_per_100_people": 42.769
+    },
+    {
+     "threshold": 0.7,
+     "edge_precision": 0.3906,
+     "lineage_coverage": 0.2392,
+     "wrong_per_100_people": 37.2173
+    },
+    {
+     "threshold": 0.8,
+     "edge_precision": 0.4103,
+     "lineage_coverage": 0.1979,
+     "wrong_per_100_people": 28.3756
+    },
+    {
+     "threshold": 0.9,
+     "edge_precision": 0.4942,
+     "lineage_coverage": 0.1759,
+     "wrong_per_100_people": 17.9575
+    },
+    {
+     "threshold": 0.81,
+     "edge_precision": 0.424,
+     "lineage_coverage": 0.2014,
+     "wrong_per_100_people": 27.279
+    }
+   ],
+   "per_organisation": {
+    "Cabinet Office": {
+     "records": 423,
+     "with_true_manager": 422,
+     "edges": 205,
+     "direct_edges": 5,
+     "indirect_edges": 200,
+     "direct_precision": 0.4,
+     "direct_lineage_precision": 0.4,
+     "indirect_precision": 0.135,
+     "edge_precision": 0.1415,
+     "wrong_edges": 176,
+     "wrong_per_100_people": 41.6076,
+     "exact_coverage": 0.0047,
+     "lineage_coverage": 0.0687,
+     "abstained_with_true_manager": 218,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "Department for Education": {
+     "records": 240,
+     "with_true_manager": 239,
+     "edges": 95,
+     "direct_edges": 5,
+     "indirect_edges": 90,
+     "direct_precision": 0.8,
+     "direct_lineage_precision": 1.0,
+     "indirect_precision": 0.7111,
+     "edge_precision": 0.7263,
+     "wrong_edges": 26,
+     "wrong_per_100_people": 10.8333,
+     "exact_coverage": 0.0167,
+     "lineage_coverage": 0.2887,
+     "abstained_with_true_manager": 144,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "HM Treasury": {
+     "records": 156,
+     "with_true_manager": 155,
+     "edges": 47,
+     "direct_edges": 18,
+     "indirect_edges": 29,
+     "direct_precision": 0.6667,
+     "direct_lineage_precision": 0.6667,
+     "indirect_precision": 0.8621,
+     "edge_precision": 0.7872,
+     "wrong_edges": 10,
+     "wrong_per_100_people": 6.4103,
+     "exact_coverage": 0.0774,
+     "lineage_coverage": 0.2387,
+     "abstained_with_true_manager": 108,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "HM Revenue and Customs": {
+     "records": 640,
+     "with_true_manager": 639,
+     "edges": 344,
+     "direct_edges": 23,
+     "indirect_edges": 321,
+     "direct_precision": 0.6522,
+     "direct_lineage_precision": 0.913,
+     "indirect_precision": 0.4268,
+     "edge_precision": 0.4593,
+     "wrong_edges": 186,
+     "wrong_per_100_people": 29.0625,
+     "exact_coverage": 0.0235,
+     "lineage_coverage": 0.2473,
+     "abstained_with_true_manager": 295,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    }
+   },
+   "wrong_examples": [
+    {
+     "person": "Director of Civil Service Pay, Policy & Pensions",
+     "kind": "indirect",
+     "chosen": "Chief Executive Officer, PSFA"
+    },
+    {
+     "person": "Chief Operating Officer",
+     "kind": "direct",
+     "chosen": "Civil Service Chief Operating Officer and Cabinet Office Permanent Secretary"
+    },
+    {
+     "person": "Cross-Cutting Coordination Team Deputy Director",
+     "kind": "indirect",
+     "chosen": "Government Chief Commercial Officer"
+    },
+    {
+     "person": "DD Government Security Centres, Strategic Risk & Assurance",
+     "kind": "indirect",
+     "chosen": "EDS Director General"
+    },
+    {
+     "person": "Deputy Chief People Officer",
+     "kind": "direct",
+     "chosen": "Chief Executive Officer, PSFA"
+    },
+    {
+     "person": "Deputy Director for Digital Transformation",
+     "kind": "indirect",
+     "chosen": "EDS Director General"
+    },
+    {
+     "person": "Deputy Director - Infrastructure, Culture & Environment",
+     "kind": "indirect",
+     "chosen": "Chief Technology Officer (CTO)"
+    },
+    {
+     "person": "Deputy Director - Strategy and Planning",
+     "kind": "indirect",
+     "chosen": "EDS Director General"
+    },
+    {
+     "person": "Deputy Director, Great Britain and Northern Ireland Programme",
+     "kind": "indirect",
+     "chosen": "Chief Technology Officer (CTO)"
+    },
+    {
+     "person": "SCS1 Windsor Framework Goods Movements and Trade",
+     "kind": "indirect",
+     "chosen": "Director - Markets, Sourcing & Suppliers"
+    },
+    {
+     "person": "SCS1 Windsor Framework \n\nStrategy, Governance & Internal Market Deupty Director",
+     "kind": "indirect",
+     "chosen": "EDS Director General"
+    },
+    {
+     "person": "GSMO Deputy Director",
+     "kind": "indirect",
+     "chosen": "EDS Director General"
+    }
+   ]
+  },
+  "adventureworks": {
+   "source": "adventureworks",
+   "organisations": 1,
+   "records": 290,
+   "unknown_level_share": 0.0556,
+   "summary": {
+    "records": 290,
+    "with_true_manager": 289,
+    "edges": 226,
+    "direct_edges": 200,
+    "indirect_edges": 26,
+    "direct_precision": 0.085,
+    "direct_lineage_precision": 1.0,
+    "indirect_precision": 1.0,
+    "edge_precision": 1.0,
+    "wrong_edges": 0,
+    "wrong_per_100_people": 0.0,
+    "exact_coverage": 0.0588,
+    "lineage_coverage": 0.782,
+    "abstained_with_true_manager": 63,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "ci95": null,
+   "curve": [
+    {
+     "threshold": 0.5,
+     "edge_precision": 0.9094,
+     "lineage_coverage": 0.7993,
+     "wrong_per_100_people": 7.931
+    },
+    {
+     "threshold": 0.6,
+     "edge_precision": 0.983,
+     "lineage_coverage": 0.7993,
+     "wrong_per_100_people": 1.3793
+    },
+    {
+     "threshold": 0.7,
+     "edge_precision": 0.983,
+     "lineage_coverage": 0.7993,
+     "wrong_per_100_people": 1.3793
+    },
+    {
+     "threshold": 0.8,
+     "edge_precision": 1.0,
+     "lineage_coverage": 0.782,
+     "wrong_per_100_people": 0.0
+    },
+    {
+     "threshold": 0.9,
+     "edge_precision": 1.0,
+     "lineage_coverage": 0.7612,
+     "wrong_per_100_people": 0.0
+    },
+    {
+     "threshold": 0.81,
+     "edge_precision": 1.0,
+     "lineage_coverage": 0.782,
+     "wrong_per_100_people": 0.0
+    }
+   ],
+   "per_organisation": {
+    "Adventure Works Cycles": {
+     "records": 290,
+     "with_true_manager": 289,
+     "edges": 226,
+     "direct_edges": 200,
+     "indirect_edges": 26,
+     "direct_precision": 0.085,
+     "direct_lineage_precision": 1.0,
+     "indirect_precision": 1.0,
+     "edge_precision": 1.0,
+     "wrong_edges": 0,
+     "wrong_per_100_people": 0.0,
+     "exact_coverage": 0.0588,
+     "lineage_coverage": 0.782,
+     "abstained_with_true_manager": 63,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    }
+   },
+   "wrong_examples": []
+  }
+ }
+}

@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#0969da"
+
+[server]
+maxUploadSize = 20
+# the app only reads these folders; watching them locks files on Windows while run.py rewrites them
+folderWatchBlacklist = ["data", "docs", "models", "reports"]
+
+[browser]
+gatherUsageStats = false

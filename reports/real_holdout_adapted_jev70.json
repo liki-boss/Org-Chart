@@ -1,0 +1,330 @@
+{
+ "adapted": true,
+ "llm": true,
+ "model": "decider_jev70.pkl",
+ "sources": {
+  "uk_organogram": {
+   "source": "uk_organogram",
+   "organisations": 4,
+   "records": 1459,
+   "unknown_level_share": 0.1585,
+   "summary": {
+    "records": 1459,
+    "with_true_manager": 1455,
+    "edges": 659,
+    "direct_edges": 40,
+    "indirect_edges": 619,
+    "direct_precision": 0.625,
+    "direct_lineage_precision": 0.8,
+    "indirect_precision": 0.4911,
+    "edge_precision": 0.5099,
+    "wrong_edges": 323,
+    "wrong_per_100_people": 22.1385,
+    "exact_coverage": 0.0172,
+    "lineage_coverage": 0.2309,
+    "abstained_with_true_manager": 796,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "ci95": {
+    "edge_precision": [
+     0.3878,
+     0.7742
+    ],
+    "wrong_per_100_people": [
+     7.0707,
+     29.5279
+    ],
+    "lineage_coverage": [
+     0.1213,
+     0.303
+    ],
+    "companies": 4
+   },
+   "curve": [
+    {
+     "threshold": 0.5,
+     "edge_precision": 0.4113,
+     "lineage_coverage": 0.2598,
+     "wrong_per_100_people": 37.0802
+    },
+    {
+     "threshold": 0.6,
+     "edge_precision": 0.5,
+     "lineage_coverage": 0.2529,
+     "wrong_per_100_people": 25.2228
+    },
+    {
+     "threshold": 0.7,
+     "edge_precision": 0.5123,
+     "lineage_coverage": 0.244,
+     "wrong_per_100_people": 23.1666
+    },
+    {
+     "threshold": 0.8,
+     "edge_precision": 0.4877,
+     "lineage_coverage": 0.2048,
+     "wrong_per_100_people": 21.4531
+    },
+    {
+     "threshold": 0.9,
+     "edge_precision": 0.4857,
+     "lineage_coverage": 0.1629,
+     "wrong_per_100_people": 17.2036
+    },
+    {
+     "threshold": 0.78,
+     "edge_precision": 0.5099,
+     "lineage_coverage": 0.2309,
+     "wrong_per_100_people": 22.1385
+    }
+   ],
+   "per_organisation": {
+    "Cabinet Office": {
+     "records": 423,
+     "with_true_manager": 422,
+     "edges": 135,
+     "direct_edges": 7,
+     "indirect_edges": 128,
+     "direct_precision": 0.4286,
+     "direct_lineage_precision": 0.4286,
+     "indirect_precision": 0.2969,
+     "edge_precision": 0.3037,
+     "wrong_edges": 94,
+     "wrong_per_100_people": 22.2222,
+     "exact_coverage": 0.0071,
+     "lineage_coverage": 0.0972,
+     "abstained_with_true_manager": 287,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "Department for Education": {
+     "records": 240,
+     "with_true_manager": 239,
+     "edges": 85,
+     "direct_edges": 6,
+     "indirect_edges": 79,
+     "direct_precision": 0.6667,
+     "direct_lineage_precision": 1.0,
+     "indirect_precision": 0.7722,
+     "edge_precision": 0.7882,
+     "wrong_edges": 18,
+     "wrong_per_100_people": 7.5,
+     "exact_coverage": 0.0167,
+     "lineage_coverage": 0.2803,
+     "abstained_with_true_manager": 154,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "HM Treasury": {
+     "records": 156,
+     "with_true_manager": 155,
+     "edges": 39,
+     "direct_edges": 12,
+     "indirect_edges": 27,
+     "direct_precision": 0.6667,
+     "direct_lineage_precision": 0.6667,
+     "indirect_precision": 0.7778,
+     "edge_precision": 0.7436,
+     "wrong_edges": 10,
+     "wrong_per_100_people": 6.4103,
+     "exact_coverage": 0.0516,
+     "lineage_coverage": 0.1871,
+     "abstained_with_true_manager": 116,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    },
+    "HM Revenue and Customs": {
+     "records": 640,
+     "with_true_manager": 639,
+     "edges": 400,
+     "direct_edges": 15,
+     "indirect_edges": 385,
+     "direct_precision": 0.6667,
+     "direct_lineage_precision": 1.0,
+     "indirect_precision": 0.4779,
+     "edge_precision": 0.4975,
+     "wrong_edges": 201,
+     "wrong_per_100_people": 31.4062,
+     "exact_coverage": 0.0156,
+     "lineage_coverage": 0.3114,
+     "abstained_with_true_manager": 239,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    }
+   },
+   "wrong_examples": [
+    {
+     "person": "Director of Civil Service Pay, Policy & Pensions",
+     "kind": "indirect",
+     "chosen": "Chief Executive Officer, PSFA"
+    },
+    {
+     "person": "Chief Operating Officer",
+     "kind": "direct",
+     "chosen": "Civil Service Chief Operating Officer and Cabinet Office Permanent Secretary"
+    },
+    {
+     "person": "Deputy Chief People Officer",
+     "kind": "direct",
+     "chosen": "Chief Executive Officer, PSFA"
+    },
+    {
+     "person": "Deputy Director - Infrastructure, Culture & Environment",
+     "kind": "indirect",
+     "chosen": "Chief Technology Officer (CTO)"
+    },
+    {
+     "person": "Deputy Director - Economy and Innovation",
+     "kind": "indirect",
+     "chosen": "Chief Technology Officer (CTO)"
+    },
+    {
+     "person": "Deputy Director - Parliamentary Business & Legislation & Central Secretariat",
+     "kind": "indirect",
+     "chosen": "Director General, Propriety & Ethics"
+    },
+    {
+     "person": "Deputy Director, Great Britain and Northern Ireland Programme",
+     "kind": "indirect",
+     "chosen": "Chief Technology Officer (CTO)"
+    },
+    {
+     "person": "SCS1 Windsor Framework Goods Movements and Trade",
+     "kind": "indirect",
+     "chosen": "Director - Markets, Sourcing & Suppliers"
+    },
+    {
+     "person": "Chief People Officer",
+     "kind": "direct",
+     "chosen": "Chief Executive Officer, PSFA"
+    },
+    {
+     "person": "Director - Domestic Affairs",
+     "kind": "indirect",
+     "chosen": "Chief Executive Officer, PSFA"
+    },
+    {
+     "person": "Director of Recruitment",
+     "kind": "indirect",
+     "chosen": "Chief Executive Officer, PSFA"
+    },
+    {
+     "person": "Director CS Employee Experience and People Performance",
+     "kind": "indirect",
+     "chosen": "Chief Executive Officer, PSFA"
+    }
+   ]
+  },
+  "adventureworks": {
+   "source": "adventureworks",
+   "organisations": 1,
+   "records": 290,
+   "unknown_level_share": 0.0571,
+   "summary": {
+    "records": 290,
+    "with_true_manager": 289,
+    "edges": 227,
+    "direct_edges": 203,
+    "indirect_edges": 24,
+    "direct_precision": 0.0837,
+    "direct_lineage_precision": 0.9951,
+    "indirect_precision": 0.8333,
+    "edge_precision": 0.978,
+    "wrong_edges": 5,
+    "wrong_per_100_people": 1.7241,
+    "exact_coverage": 0.0588,
+    "lineage_coverage": 0.7682,
+    "abstained_with_true_manager": 62,
+    "nontree_records": 0,
+    "nontree_correctly_excluded": 0
+   },
+   "ci95": null,
+   "curve": [
+    {
+     "threshold": 0.5,
+     "edge_precision": 0.8821,
+     "lineage_coverage": 0.8028,
+     "wrong_per_100_people": 10.6897
+    },
+    {
+     "threshold": 0.6,
+     "edge_precision": 0.9134,
+     "lineage_coverage": 0.8028,
+     "wrong_per_100_people": 7.5862
+    },
+    {
+     "threshold": 0.7,
+     "edge_precision": 0.9277,
+     "lineage_coverage": 0.7993,
+     "wrong_per_100_people": 6.2069
+    },
+    {
+     "threshold": 0.8,
+     "edge_precision": 0.9956,
+     "lineage_coverage": 0.782,
+     "wrong_per_100_people": 0.3448
+    },
+    {
+     "threshold": 0.9,
+     "edge_precision": 0.9955,
+     "lineage_coverage": 0.7682,
+     "wrong_per_100_people": 0.3448
+    },
+    {
+     "threshold": 0.78,
+     "edge_precision": 0.978,
+     "lineage_coverage": 0.7682,
+     "wrong_per_100_people": 1.7241
+    }
+   ],
+   "per_organisation": {
+    "Adventure Works Cycles": {
+     "records": 290,
+     "with_true_manager": 289,
+     "edges": 227,
+     "direct_edges": 203,
+     "indirect_edges": 24,
+     "direct_precision": 0.0837,
+     "direct_lineage_precision": 0.9951,
+     "indirect_precision": 0.8333,
+     "edge_precision": 0.978,
+     "wrong_edges": 5,
+     "wrong_per_100_people": 1.7241,
+     "exact_coverage": 0.0588,
+     "lineage_coverage": 0.7682,
+     "abstained_with_true_manager": 62,
+     "nontree_records": 0,
+     "nontree_correctly_excluded": 0
+    }
+   },
+   "wrong_examples": [
+    {
+     "person": "Document Control Manager",
+     "kind": "direct",
+     "chosen": "Vice President of Engineering"
+    },
+    {
+     "person": "Sales Representative",
+     "kind": "indirect",
+     "chosen": "North American Sales Manager"
+    },
+    {
+     "person": "Sales Representative",
+     "kind": "indirect",
+     "chosen": "North American Sales Manager"
+    },
+    {
+     "person": "Sales Representative",
+     "kind": "indirect",
+     "chosen": "North American Sales Manager"
+    },
+    {
+     "person": "Sales Representative",
+     "kind": "indirect",
+     "chosen": "North American Sales Manager"
+    }
+   ]
+  }
+ }
+}
