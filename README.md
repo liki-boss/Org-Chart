@@ -1,6 +1,6 @@
 # Org Chart Inference
 
-**Live app:** {{APP_URL}}
+**Live app:** <https://org-chart-inference.streamlit.app/>
 
 Turn a flat list of people and job titles into an org chart, with a confidence on every reporting line. When the
 engine can't tell who someone's manager is, it says so instead of guessing, because for a sales team a wrong line is
