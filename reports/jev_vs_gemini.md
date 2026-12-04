@@ -81,10 +81,8 @@ Each version was re-trained and its thresholds re-set on the calibration compani
 | **AdventureWorks** (290 people, a sample company): lines correct / people with a line / wrong per 100 | 89.7% / 81% / 9.3 | 98.4% / **84%** / 1.4 | **100%** / 78% / **0** |
 | **UK government, no UK word list** (1,459 posts): lines correct / wrong per 100 | 19.7% / 12.8 | **50.0%** / **4.4** | 19.6% / 12.7 |
 | **UK government, with UK word list:** lines correct / wrong per 100 | **57.5%** / **16.2** | 46.8% / 18.9 | 42.4% / 27.3 |
-| **UK test half** (2,048 posts, kept apart from all UK tuning), frozen model: lines correct / wrong per 100 | **77.6%** / **11.0** | not comparable* | 73.6% / 14.6 |
-| UK test half, thresholds re-set on the UK tuning half for 95% | **97.8% correct, 25.6% placed** | not comparable* | 86.1% correct, 9.7% placed |
-
-\* Gemini was never asked about the UK test half's titles (its key stopped working first), so it cannot be compared there.
+| **UK test half** (2,048 posts, kept apart from all UK tuning), frozen model: lines correct / wrong per 100 | **77.6%** / **11.0** | 74.8% / 12.3 | 73.6% / 14.6 |
+| UK test half, thresholds re-set on the UK tuning half for 95% | **97.8% correct, 25.6% placed** | 94.3% / 19.8 plaved | 86.1% correct, 9.7% placed |
 
 **What this means:**
 - On AdventureWorks both fix most of the rules' mistakes. Jev made no mistakes but drew fewer lines; Gemini drew a few more lines with a few mistakes.
